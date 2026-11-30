@@ -88,7 +88,7 @@ Runtime folders retain existing paths so local environments and scripts continue
 
 ## Validation and limits
 
-Latest executed checks: **89 Python tests, 27 frontend tests and the production build passed**. These verify implementation behavior, not field accuracy. From the application folder:
+Latest executed checks: **89 Python tests, 29 frontend tests and the production build passed**. These verify implementation behavior, not field accuracy. From the application folder:
 
 ```powershell
 & '.\.venv\Scripts\python.exe' -m pytest tests -q

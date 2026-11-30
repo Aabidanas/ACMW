@@ -1,6 +1,6 @@
 import React from 'react';
 import {minutes, statusText, sunRange} from './model.js';
-import {sunlightPercentages, assessWalkingTradeoff} from './walk.js';
+import {sunlightPercentages, sunlightShareLabel, assessWalkingTradeoff} from './walk.js';
 import Icon from './Icons.jsx';
 import WalkPlayback from './WalkPlayback.jsx';
 
@@ -19,7 +19,7 @@ export default function JourneyResults({view, date, onRouteHover, metricCRS, onW
     : tradeoff.decision === 'no_difference' ? 'No difference — keep the shortest'
     : tradeoff.decision === 'worthwhile' ? 'Worth the extra walk'
     : tradeoff.decision === 'keep_shortest' ? 'Keep the shortest route'
-    : tradeoff.decision === 'insufficient_data' ? 'Not enough data to judge'
+    : tradeoff.decision === 'insufficient_data' ? 'Shade benefit unclear — keep the shortest'
     : ['no_feasible_arrival','no_feasible_departure'].includes(status) ? statusText(status) : 'No route fits your limits';
   return <section className="results" aria-label="Journey results">
     {baseline && <div className="floating-comparison">
@@ -29,7 +29,7 @@ export default function JourneyResults({view, date, onRouteHover, metricCRS, onW
         onPointerLeave={event => {if (!event.currentTarget.contains(document.activeElement)) onRouteHover?.(null);}}
         onFocus={() => onRouteHover?.(key)}
         onBlur={event => {if (!event.currentTarget.matches(':hover')) onRouteHover?.(null);}}>
-        <span className={`comparison-swatch ${key}`}/><strong>{label}</strong><b>{minutes(route.walking_time_s)}</b><span>{percentages[`${key === 'shortest' ? 'baseline' : 'alternative'}Share`] !== null ? `≈${Math.round(percentages[`${key === 'shortest' ? 'baseline' : 'alternative'}Share`])}% sun` : 'Partial estimate'}<small>{sunRange(route)} range</small></span>
+        <span className={`comparison-swatch ${key}`}/><strong>{label}</strong><b>{minutes(route.walking_time_s)}</b><span title={route.unmodelled_path_time_s>.001?'Whole-walk sunlight range, including sections with unknown exposure.':undefined}>{sunlightShareLabel(route,percentages[`${key === 'shortest' ? 'baseline' : 'alternative'}Share`])}<small>{sunRange(route)} range</small></span>
       </div>)}
     </div>}
     {showReduction && <div className={`reduction-summary${percentages.reduction < 0 ? ' increased-sun' : ''}`}>

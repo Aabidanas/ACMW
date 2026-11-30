@@ -108,3 +108,5 @@ Navigation and the enabled Find my route action also provide230ms warm glass-lik
 Header navigation now contains only Home and Explore Routes. Both directions were browser-checked after removing the How It Works and Urban Impact header entries; production build passed.
 
 Final header correction: the logo returns home. The explorer has no redundant Home/Explore Routes controls; Explore Routes remains on the homepage. Coverage uses an opaque warm-white background with dark olive text for day/night contrast. Build and both navigation directions were browser-checked.
+
+Partial exposure display: incomplete routes show whole-walk sunlight percentage ranges calculated from the existing conditional sunlight bounds. Percentages round outward and retain unknown exposure in the interval. A single improvement percentage remains suppressed when sections are unmodelled. The compact verdict says Shade benefit unclear—keep the shortest. Missing/invalid bounds show Exposure unavailable.29frontend tests and build passed, plus a retained real partial-route check.

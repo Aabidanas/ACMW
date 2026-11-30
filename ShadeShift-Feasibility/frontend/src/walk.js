@@ -104,6 +104,18 @@ export function sunlightPercentages(baseline, alternative) {
     reason: !eligible ? 'incomplete' : first <= .001 ? 'zero_baseline' : 'estimated'};
 }
 
+// Partial exposure keeps a range instead of implying a known point estimate.
+export function sunlightShareLabel(route, estimatedShare) {
+  if (Number.isFinite(estimatedShare)) return `≈${Math.round(estimatedShare)}% sun`;
+  const walk=route?.walking_time_s, bounds=route?.sun_time_bounds_s;
+  if (!Number.isFinite(walk) || walk<=0 || !bounds
+    || ![bounds.lower,bounds.upper].every(Number.isFinite)
+    || bounds.lower<0 || bounds.upper<bounds.lower || bounds.upper>walk+.001) return 'Exposure unavailable';
+  // Bounds include the unknown sections, so this remains a whole-walk range.
+  const lower=Math.floor(100*bounds.lower/walk),upper=Math.ceil(Math.min(100,100*bounds.upper/walk));
+  return `${lower}–${upper}% sun`;
+}
+
 // A transparent walking preference heuristic; independent of evidence confidence.
 export function assessWalkingTradeoff(baseline, alternative, options = {}) {
   const blocked = ['no_feasible_arrival','no_feasible_departure'].includes(options.status);

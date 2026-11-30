@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {LatestQueue, api} from '../src/api.js';
 import {arrivalText, assumedSunTime, buildingName, dubaiFields, dubaiISO, instantInDubai, isHeightUnknown, journeyQuery, routeView, sameDayDeadline, sunRange, withinBoundary} from '../src/model.js';
 import {districtPlaces, searchPlaces, mapSelection, mapEndpoint} from '../src/places.js';
-import {detourMessage, hasNearbyScreeningPath, longestSunnyStretch, sameShortestPath, sunlightPercentages, assessWalkingTradeoff} from '../src/walk.js';
+import {detourMessage, hasNearbyScreeningPath, longestSunnyStretch, sameShortestPath, sunlightPercentages, sunlightShareLabel, assessWalkingTradeoff} from '../src/walk.js';
 import proj4 from 'proj4';
 
 const tick = () => new Promise(resolve => setTimeout(resolve, 0));
@@ -48,6 +48,18 @@ test('percentages never hide structural unknowns or divide by zero at night', ()
   assert.equal(sunlightPercentages(partial,route).baselineShare,null);
   assert.equal(sunlightPercentages(partial,route).reduction,null);
   assert.equal(sunlightPercentages(null,route).reduction,null);
+});
+test('partial percentage ranges include unknown exposure and round outwards',()=>{
+  const route={walking_time_s:2706,unmodelled_path_time_s:240,partial_modelled_unshaded_time_s:1200,sun_time_bounds_s:{lower:966,upper:1602}};
+  assert.equal(sunlightShareLabel(route,null),'35–60% sun');
+  assert.equal(sunlightPercentages(route,route).reduction,null);
+  assert.equal(sunlightShareLabel(route,44.35),'≈44% sun');
+  assert.equal(sunlightShareLabel({...route,sun_time_bounds_s:{lower:0,upper:2706}},null),'0–100% sun');
+});
+test('invalid or missing sunlight bounds never fabricate a percentage',()=>{
+  assert.equal(sunlightShareLabel(null,null),'Exposure unavailable');
+  for(const bounds of [{lower:100,upper:50},{lower:-1,upper:30},{lower:0,upper:601},{lower:0,upper:NaN}])
+    assert.equal(sunlightShareLabel({walking_time_s:600,sun_time_bounds_s:bounds},null),'Exposure unavailable');
 });
 test('access suggestions survive API errors for explicit endpoint selection', async () => {
   const details = [{endpoint:'origin', suggested_access_point:{coordinate:[55.26,25.19]}}];
