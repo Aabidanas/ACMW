@@ -6,3 +6,6 @@ __pycache__/
 # Local review captures and document rendering scratch files
 .impeccable/review/
 tmp/
+
+# Presentation chart-workbook staging
+.chart-data-*/
