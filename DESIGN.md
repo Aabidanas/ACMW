@@ -293,3 +293,5 @@ December1 route hover: shortest/alternative result rows now subtly highlight the
 ## Optional walk playback
 
 The existing comparison panel includes a compact Animate walk button. Controls expand only after activation. The original generated rounded figure follows the real timed route geometry using fractional pixel positioning. Its colour reflects the same predicted exposure as the textual readout: amber for modelled sunlight, olive for shade, charcoal for unknown/night. The gentle gait pauses without restarting its phase. Reduced-motion preference uses manual steps without gait or colour transitions. Existing map-time preview and layout remain unchanged.
+
+Planner heading refinement: Plan a walk uses the existing self-hosted Newsreader at650weight, optical sizing, -.025em tracking and deep olive #24351a. Existing responsive sizes and surrounding layout stay intact.

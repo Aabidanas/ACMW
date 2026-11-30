@@ -9,7 +9,7 @@
 .explorer-page .city-map{background:var(--map-wash)}
 .explorer-page .map-panel:after{content:'';position:absolute;inset:0;z-index:400;pointer-events:none;background:linear-gradient(90deg,#f4e7d4c7 0%,#f4e7d422 29%,transparent 44%),linear-gradient(0deg,#f2e2ca95,transparent 24%,transparent 83%,#f7ebdb60)}
 .explorer-page .journey-panel{position:absolute;top:48px;left:24px;bottom:172px;width:344px;z-index:500;padding:32px 28px 23px;overflow:auto;border:1px solid #fffaf0c7;border-radius:72px 100px 58px 38px;background:linear-gradient(115deg,#fff6e9eb,#f7e8d6d9);box-shadow:var(--panel-shadow);scrollbar-width:thin;scrollbar-color:#c3b496 transparent;backdrop-filter:blur(9px)}
-.explorer-page .panel-intro h1{font-family:Newsreader,Georgia,serif;font-size:42px;font-weight:500;line-height:1.05;letter-spacing:-.03em;margin:3px 0 11px}
+.explorer-page .panel-intro h1{font-family:Newsreader,Georgia,serif;font-size:42px;font-weight:650;font-optical-sizing:auto;line-height:1.08;letter-spacing:-.025em;color:#24351a;margin:3px 0 11px}
 .explorer-page .panel-intro>p{font-size:13px;line-height:1.65;margin-bottom:22px}
 .explorer-page .places{background:#fff9efb8;border-color:#fff9f0;border-radius:23px;box-shadow:none}
 .explorer-page .place-field{padding:14px 12px}.explorer-page .place-content>input{font-weight:500;font-size:14px}
