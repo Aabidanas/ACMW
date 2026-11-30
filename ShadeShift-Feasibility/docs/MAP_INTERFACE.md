@@ -106,3 +106,5 @@ Night styling follows the actual displayed shadow state. Night uses a slate map,
 Navigation and the enabled Find my route action also provide230ms warm glass-like hover/focus feedback. Fine-pointer hover adds a1px route-button lift. Disabled actions stay still and reduced-motion settings remove transitions. These are visual changes only; API contracts and calculations remain unchanged.
 
 Header navigation now contains only Home and Explore Routes. Both directions were browser-checked after removing the How It Works and Urban Impact header entries; production build passed.
+
+Final header correction: the logo returns home. The explorer has no redundant Home/Explore Routes controls; Explore Routes remains on the homepage. Coverage uses an opaque warm-white background with dark olive text for day/night contrast. Build and both navigation directions were browser-checked.

@@ -357,8 +357,7 @@ export default function App() {
   return <div id="home" className={`app-shell ${exploring ? 'explorer-page' : 'landing-page'}${exploring && isNight ? ' is-night' : ''}`}>
     <a className="skip-link" href="#main-content">Skip to content</a>
     <header className="app-header"><a className="brand" href="#home" aria-label="ShadeShift home" onClick={() => setExploring(false)}>shadeshift<span className="brand-dot">.</span></a>
-      <nav className="main-nav" aria-label="Main navigation"><a href="#home" onClick={() => setExploring(false)} aria-current={!exploring ? 'page' : undefined}>Home</a></nav>
-      <button type="button" className="header-explore" aria-current={exploring ? 'page' : undefined} onClick={() => openExplorer()}>Explore Routes <Icon name="arrow" size={17}/></button></header>
+      {!exploring && <button type="button" className="header-explore" onClick={() => openExplorer()}>Explore Routes <Icon name="arrow" size={17}/></button>}</header>
     {!exploring && <Home coverage={coverage} context={context} buildings={buildings} places={places} queue={queue} onExplore={openExplorer} onAbout={() => setAbout(true)} bootError={bootError}/>}
     <main id={exploring ? 'main-content' : undefined} tabIndex={-1} hidden={!exploring} className={`workspace${plannerCollapsed ? ' planner-collapsed' : ''}`}>
       <aside className="journey-panel" aria-label="Journey planner">

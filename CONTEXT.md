@@ -14,6 +14,8 @@
 
 ### Current handoff at a glance
 
+December 1 header/coverage correction: owner removed the redundant Explore Routes button from the explorer, then removed the Home link because the logo already returns home. Explorer header now shows the home-linked ShadeShift logo only; the homepage retains its Explore Routes action. Coverage label uses opaque warm white with dark olive text for readable6.57km² coverage in day/night. Production build passed; background browser verified logo-to-home and homepage-to-explorer navigation, absent redundant links and opaque label colours. This supersedes the earlier two-link navigation decision.
+
 December 1 final navigation simplification: owner removed How It Works and Urban Impact header tabs, retaining only Home and Explore Routes. The route button now consistently reads Explore Routes and marks its active page. Existing homepage content and explanation dialog remain available outside the removed navigation tabs. Production build and background browser Home/explorer switching passed.
 
 December 1 night/hover publication: owner explicitly authorised pushing the completed night map, planner spacing fix and glass hover feedback. README, design reference and map guide describe the implemented behavior and existing verification. Includes no dataset/cache uploads, backend changes or new accuracy claims.

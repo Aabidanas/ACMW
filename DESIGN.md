@@ -305,4 +305,6 @@ The displayed shadow response's night state controls the explorer palette. Slate
 
 Detour spacing: keep16px below the slider on short desktop layouts and18px otherwise. The route action uses relative positioning with bottom:auto, avoiding the old sticky button's inherited10px upward offset.
 
-Header navigation: Home and Explore Routes only. Removed How It Works and Urban Impact header entries at the owner's request. Preserve the existing homepage content, routing controls and Home hover feedback.
+Header navigation: use the ShadeShift logo as the home link. The explorer has no redundant Home or Explore Routes control. The homepage retains Explore Routes. Preserve homepage content and routing controls.
+
+Coverage label: opaque warm white #fffdf7, dark olive #35451f,11px semibold text and6px corners. It remains readable on both daytime and nighttime maps.
