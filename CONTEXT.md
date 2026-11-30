@@ -10,9 +10,15 @@
 **Pilot:** Full mapped Business Bay community 346, Dubai, UAE; 6.5748 km² from OSM relation 18471755. This is a mapped reference boundary, not cadastral certification. See the executed district report for coverage and unsupported cases.  
 **Submission deadline:** December 1, 2026, 08:00 UAE time (UTC+4).
 
-**Last reconciled:** December 1, 2026, for walk-animation implementation and GitHub handoff. Earlier dated implementation records remain historical.
+**Last reconciled:** December 1, 2026, for nighttime styling, planner spacing and GitHub handoff. Earlier dated implementation records remain historical.
 
 ### Current handoff at a glance
+
+December 1 night/hover publication: owner explicitly authorised pushing the completed night map, planner spacing fix and glass hover feedback. README, design reference and map guide describe the implemented behavior and existing verification. Includes no dataset/cache uploads, backend changes or new accuracy claims.
+
+December 1 nighttime map and spacing: owner authorised the proposed night palette and requested more space between detour slider and Find my route. Night mode follows the displayed shadow result state, not a fixed clock hour. Existing map vectors switch to slate ground, dark water and muted buildings, with brighter route colours, cream controls, a moon icon and the existing Night/no-direct-sunlight label. Pending/unsupported shadow results do not invent night state. Existing layers recolour in place without camera or routing changes. Fixed an inherited bottom10px offset on the route button that had pulled it toward the slider; actual slider-to-button gap now16px on a720px desktop and18px on mobile. Arrival submit bottom648px remains above legend top658px; page height stays720px.27frontend tests and build passed. Background browser checked day/night switching, selected22:00 and mobile width with no console errors.
+
+December 1 hover refinement: owner requested smooth minimal glass-like feedback on Find my route and Home/How It Works/Urban Impact. Added230ms warm translucent highlights, a restrained1px lift on the enabled route action, and matching keyboard-focus feedback. Active navigation underline and existing layout/actions remain intact. Pointer hover is limited to fine pointers; disabled controls do not animate. Reduced-motion preference removes transitions/movement. Production build passed; background browser verified focus glass styles, no console errors and720px page height with the route action still fitting. No routing/data changes.
 
 December 1 heading refinement: owner requested a bolder, better-looking Plan a walk heading during the GitHub push. Refined the existing self-hosted Newsreader to650weight with optical sizing, slightly more open tracking and deep olive text. Heading size and planner structure remain stable. Build passed; browser confirmed650weight, no heading overflow and no console errors. Animation source/docs were published in8dcd481; this heading and updated design notes follow in the same handoff.
 

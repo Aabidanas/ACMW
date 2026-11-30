@@ -295,3 +295,12 @@ December1 route hover: shortest/alternative result rows now subtly highlight the
 The existing comparison panel includes a compact Animate walk button. Controls expand only after activation. The original generated rounded figure follows the real timed route geometry using fractional pixel positioning. Its colour reflects the same predicted exposure as the textual readout: amber for modelled sunlight, olive for shade, charcoal for unknown/night. The gentle gait pauses without restarting its phase. Reduced-motion preference uses manual steps without gait or colour transitions. Existing map-time preview and layout remain unchanged.
 
 Planner heading refinement: Plan a walk uses the existing self-hosted Newsreader at650weight, optical sizing, -.025em tracking and deep olive #24351a. Existing responsive sizes and surrounding layout stay intact.
+
+Navigation and Find my route use restrained230ms glass-like hover/focus feedback. Warm translucent highlights sit behind the label; the route action lifts1px on fine-pointer hover. Keep the active underline, contrast, dimensions and existing behavior. Touch has no sticky hover treatment, and reduced-motion mode keeps immediate static feedback.
+
+
+## Night map
+
+The displayed shadow response's night state controls the explorer palette. Slate #273640 ground, dark water and muted blue-grey building vectors distinguish night. Routes brighten to amber #f4b85e and sage #c3d8a0. Cream panels remain familiar and the map-time control shows a crescent moon alongside the existing night status. Recolour existing vectors without camera movement. Daylight/unsupported/pending states retain the daylight palette. Reduced-motion rules remove the background fade.
+
+Detour spacing: keep16px below the slider on short desktop layouts and18px otherwise. The route action uses relative positioning with bottom:auto, avoiding the old sticky button's inherited10px upward offset.

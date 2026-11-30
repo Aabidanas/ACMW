@@ -4,6 +4,7 @@ export default function Icon({name, size = 24, ...props}) {
   const paths = {
     arrow: <path d="M4 12h16m-6-6 6 6-6 6"/>,
     play: <path d="m9 5 11 7-11 7Z"/>,
+    moon: <path d="M20.7 13.1A8.8 8.8 0 0 1 10.9 3.3a8.8 8.8 0 1 0 9.8 9.8Z"/>,
     route: <><path d="M7 5h7a4 4 0 0 1 0 8H9a4 4 0 0 0 0 8h8"/><circle cx="6" cy="5" r="2"/><circle cx="18" cy="21" r="2"/></>,
     buildings: <><path d="M3 22V10l7-3v15M10 22V5l7-3v20M17 22V9l4 2v11"/></>,
     sun: <><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></>,

@@ -17,7 +17,7 @@ function popup(properties) {
   node.append(text); return node;
 }
 
-export default function CityMap({coverage, context, buildings, labels, shadows, origin, destination, detected, picking, onPick, view, focus, stretch, fitToken, emphasizedRoute, walkerRef}) {
+export default function CityMap({coverage, context, buildings, labels, shadows, origin, destination, detected, picking, onPick, view, focus, stretch, fitToken, emphasizedRoute, walkerRef, night=false}) {
   const host = useRef(null), map = useRef(null), layers = useRef({}), pickRef = useRef(onPick), pickingRef = useRef(picking);
   const routeBounds = useRef(null);
   pickRef.current = onPick; pickingRef.current = picking;
@@ -144,9 +144,9 @@ export default function CityMap({coverage, context, buildings, labels, shadows, 
   }, [focus]);
   useLayoutEffect(() => {
     const group = L.featureGroup();
-    const addRoute = (route, style) => { if (route?.geometry) L.geoJSON(route.geometry, {pane: 'routes', interactive: false, style}).addTo(group); };
-    addRoute(view?.baseline, {color: '#d99c3a', weight: 6, dashArray: '9 8', opacity: 1});
-    addRoute(view?.alternative, {color: '#35451f', weight: 4, opacity: 1});
+    const addRoute = (route, style, routeRole) => { if (route?.geometry) L.geoJSON(route.geometry, {pane: 'routes', interactive: false, style,routeRole}).addTo(group); };
+    addRoute(view?.baseline, {color: '#d99c3a', weight: 6, dashArray: '9 8', opacity: 1},'shortest');
+    addRoute(view?.alternative, {color: '#35451f', weight: 4, opacity: 1},'alternative');
     replace('routes', group);
     routeBounds.current = group.getLayers().length ? group.getBounds() : null;
     fitRoutes();
@@ -230,5 +230,16 @@ export default function CityMap({coverage, context, buildings, labels, shadows, 
     m.on('moveend zoomend resize', renderLabels);
     return () => {m.off('moveend zoomend resize', renderLabels); group.remove();};
   }, [labels, view, origin, destination, picking, shadows]);
-  return <div ref={host} className={`city-map ${picking ? 'is-picking' : ''}`} aria-label="Business Bay map. Choose places in the journey panel or pick points on the map." />;
+  useEffect(()=>{
+    // Recolour existing vectors without rebuilding geometry or changing the camera.
+    const palette=night?{water:'#172c3b',waterEdge:'#35505b',road:'#74838a',known:'#69777e',unknown:'#46565f',edge:'#91a09f',boundary:'#a8b8b1',shortest:'#f4b85e',alternative:'#c3d8a0'}
+      :{water:'#cbd6c8',waterEdge:'#b6c5b4',road:'#d9cbb7',known:'#dfd0b9',unknown:'#b8b7ae',edge:'#f9f3e7',boundary:'#68756C',shortest:'#d99c3a',alternative:'#35451f'};
+    layers.current.water?.setStyle({color:palette.waterEdge,fillColor:palette.water});
+    layers.current.roads?.setStyle({color:palette.road});
+    layers.current.buildings?.setStyle(f=>({color:palette.edge,fillColor:f.properties.height_m==null?palette.unknown:palette.known}));
+    layers.current.boundary?.setStyle({color:palette.boundary});
+    layers.current.routes?.eachLayer(layer=>layer.setStyle({color:palette[layer.options.routeRole]}));
+    layers.current['route-emphasis']?.setStyle({color:palette[emphasizedRoute==='shortest'?'shortest':'alternative']});
+  },[night,context,buildings,labels,coverage,fitToken,view,emphasizedRoute]);
+  return <div ref={host} className={`city-map ${picking ? 'is-picking' : ''}`} aria-label={`Business Bay map${night?' at night':''}. Choose places in the journey panel or pick points on the map.`} />;
 }

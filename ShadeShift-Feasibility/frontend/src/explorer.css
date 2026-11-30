@@ -222,3 +222,33 @@
 .walk-marker[data-exposure=sun] .walk-figure img{filter:sepia(1) saturate(3) hue-rotate(-12deg) brightness(1.5)}
 @keyframes walk-step{0%,100%{transform:rotate(-.7deg) translateY(0)}25%{transform:rotate(0deg) translateY(-.8px)}50%{transform:rotate(.7deg) translateY(0)}75%{transform:rotate(0deg) translateY(-.8px)}}
 @media(prefers-reduced-motion:reduce){.walk-marker .walk-figure{animation:none!important}.walk-marker .walk-figure img{transition:none}}
+
+/* Small glass surfaces acknowledge interaction without moving the layout. */
+.main-nav :is(a,button){isolation:isolate;transition:color .22s ease-out}
+.main-nav :is(a,button)::before{content:'';position:absolute;inset:5px -14px;border-radius:12px;z-index:-1;pointer-events:none;background:linear-gradient(135deg,#fffdf6b8,#e6e9d466);box-shadow:inset 0 1px 0 #ffffffd9,0 5px 14px #35451f0d;backdrop-filter:blur(10px) saturate(1.15);opacity:0;transform:translateY(1px) scale(.97);transition:opacity .23s ease-out,transform .23s cubic-bezier(.16,1,.3,1)}
+.main-nav :is(a,button):focus-visible::before{opacity:1;transform:translateY(0) scale(1)}
+.explorer-page .find-button{position:relative;bottom:auto;isolation:isolate;overflow:hidden;transition:transform .23s cubic-bezier(.16,1,.3,1),box-shadow .23s ease-out,background-color .23s ease-out}
+.explorer-page .find-button::before{content:'';position:absolute;inset:0;border-radius:inherit;z-index:-1;pointer-events:none;background:linear-gradient(120deg,#ffffff30,transparent 55%,#ffffff0d);box-shadow:inset 0 1px 0 #ffffff70,inset 0 -1px 0 #ffffff12;opacity:0;transition:opacity .23s ease-out}
+.explorer-page .find-button:focus-visible:not(:disabled)::before{opacity:1}
+.explorer-page .find-button:focus-visible:not(:disabled){box-shadow:0 7px 18px #35451f26;outline:2px solid #95651b;outline-offset:3px}
+@media(hover:hover) and (pointer:fine){
+ .main-nav :is(a,button):hover::before{opacity:1;transform:translateY(0) scale(1)}
+ .explorer-page .find-button:hover:not(:disabled){transform:translateY(-1px);box-shadow:0 7px 18px #35451f26}
+ .explorer-page .find-button:hover:not(:disabled)::before{opacity:1}
+ .explorer-page .find-button:active:not(:disabled){transform:translateY(0);box-shadow:0 3px 9px #35451f1a}
+}
+@media(prefers-reduced-motion:reduce){.main-nav :is(a,button)::before,.explorer-page .find-button{transform:none!important;transition:none!important}.main-nav :is(a,button),.explorer-page .find-button::before{transition:none!important}}
+
+/* Night follows the returned solar state, while cream controls stay familiar. */
+.explorer-page .city-map{transition:background-color .45s ease-out}
+.explorer-page.is-night .workspace,.explorer-page.is-night .map-panel,.explorer-page.is-night .city-map{background:#273640}
+.explorer-page.is-night .map-panel::after{background:linear-gradient(90deg,#23323d80,transparent 38%),linear-gradient(0deg,#17263080,transparent 27%,transparent 83%,#26374350)}
+.explorer-page.is-night .map-heading h2{color:#f7f1e7}.explorer-page.is-night .map-heading h2 span{color:#d2dcd7}
+.explorer-page.is-night .map-credit{color:#d2dcd7}
+.explorer-page.is-night .dial-label svg{color:#435a70}
+.explorer-page.is-night .building-label button{background:#f3f0e6ed;color:#263a37}
+.explorer-page.is-night .map-legend .route-line{border-color:#c3d8a0}.explorer-page.is-night .map-legend .route-dash{border-color:#f4b85e}
+.explorer-page.is-night .walk-figure{filter:drop-shadow(0 2px 3px #e9efe380)}
+.explorer-page .journey-panel .detour-slider{display:block;width:100%;margin:4px 0 18px}
+@media(min-width:1001px) and (max-height:820px){.explorer-page .journey-panel .detour-slider{margin-bottom:16px}}
+@media(prefers-reduced-motion:reduce){.explorer-page .city-map{transition:none}}

@@ -140,6 +140,7 @@ export default function App() {
   const invalidDeadline = mode === 'arrive' && deadline && scheduledStart && deadline <= timing.time;
   const recoveryTimestamp = unsupportedStart ? startISO : unsupportedPreview ? previewISO : unsupportedWalk ? departure : null;
   const displayedShadows = comparison?.rows?.[comparison.mapIndex]?.shadows || preview?.result;
+  const isNight = displayedShadows?.state === 'night';
   const displayTime = comparison?.rows?.[comparison.mapIndex]?.departure || previewISO;
   const shadowStatus = displayedShadows?.state === 'night' ? 'Night · no direct sunlight'
     : displayedShadows ? `Shadows sampled at ${clock(displayedShadows.solar.timestamp)} UAE`
@@ -353,7 +354,7 @@ export default function App() {
     window.scrollTo({top:0,behavior:'instant'});
   }
 
-  return <div id="home" className={`app-shell ${exploring ? 'explorer-page' : 'landing-page'}`}>
+  return <div id="home" className={`app-shell ${exploring ? 'explorer-page' : 'landing-page'}${exploring && isNight ? ' is-night' : ''}`}>
     <a className="skip-link" href="#main-content">Skip to content</a>
     <header className="app-header"><a className="brand" href="#home" aria-label="ShadeShift home" onClick={() => setExploring(false)}>shadeshift<span className="brand-dot">.</span></a>
       <nav className="main-nav" aria-label="Main navigation"><a href="#home" onClick={() => setExploring(false)} aria-current={!exploring ? 'page' : undefined}>Home</a><button type="button" onClick={() => setAbout(true)}>How It Works</button><a href="#urban-impact" onClick={() => setExploring(false)}>Urban Impact</a></nav>
@@ -421,7 +422,7 @@ export default function App() {
       <div className="map-tools-column">
         <div className="sun-dial">
           <button type="button" className="dial-top dial-button" aria-expanded={dialOpen} aria-controls="dial-slider" onClick={() => setDialOpen(open => !open)}>
-            <span className="dial-label"><Sun small/> MAP TIME</span><span className="shadow-status" aria-live="polite">{shadowStatus}</span><strong>{time}<small>UAE</small><Icon name="chevron" size={16}/></strong>
+            <span className="dial-label">{isNight ? <Icon name="moon" size={20}/> : <Sun small/>} MAP TIME</span><span className="shadow-status" aria-live="polite">{shadowStatus}</span><strong>{time}<small>UAE</small><Icon name="chevron" size={16}/></strong>
           </button>
           <div id="dial-slider" hidden={!dialOpen}>
             <input type="range" aria-label="Sun dial time" aria-valuetext={`${dialTime} UAE${unsupportedPreview ? ', unsupported' : ''}`} min="0" max="1439" step="1" value={sliderMinute} onChange={e => previewTime(Number(e.target.value))}/>
@@ -437,7 +438,7 @@ export default function App() {
       </div>}
       </div>
       <section className={`map-panel${dialOpen ? ' dial-open' : ''}`} aria-label="Living map">
-        {exploring && <CityMap walkerRef={walker} emphasizedRoute={routeHover && routeHover.view === view ? routeHover.key : null} coverage={coverage} context={context} buildings={buildings} labels={places} shadows={displayedShadows}
+        {exploring && <CityMap night={isNight} walkerRef={walker} emphasizedRoute={routeHover && routeHover.view === view ? routeHover.key : null} coverage={coverage} context={context} buildings={buildings} labels={places} shadows={displayedShadows}
           origin={origin} destination={destination} detected={detected} picking={picking} onPick={pick} view={view} focus={focus} stretch={stretches[stretchKey]?.geometry} fitToken={fitToken}/>}
         <div className="map-heading"><h2>Business Bay<span>Dubai, United Arab Emirates</span></h2><span className="map-coverage">{coverage ? `${coverage.metadata.summary.boundary_area_km2.toFixed(2)} km² coverage` : 'Loading map…'}</span></div>
         <div className="map-actions"><button type="button" title="Fit district" aria-label="Fit Business Bay district" onClick={() => setFitToken(n => n + 1)}><Icon name="fit" size={21}/></button><span className="north" title="North up">N<Icon name="compass" size={23}/></span></div>

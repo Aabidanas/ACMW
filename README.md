@@ -14,7 +14,7 @@ The pilot covers the full mapped **6.57 km² Business Bay community 346**. It ac
 
 ## Implemented features
 
-- React/Leaflet map with named place/building selection and time-dependent predicted shadows.
+- React/Leaflet map with named place/building selection and time-dependent predicted shadows. Night mode follows the calculated sun state, with a slate map, brighter routes and a moon indicator.
 - Shortest walk versus an evaluated alternative, with walking times, estimated sunlight percentages and exposure bounds.
 - Optional walk simulation with a smooth moving figure, timed exposure state and assumed-sun counter. The figure turns amber in modelled sunlight, green in shade and charcoal for unknown exposure or night.
 - Hard detour constraints, unsupported/no-improvement states and bounded arrival/departure search in the backend.
