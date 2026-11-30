@@ -2,6 +2,7 @@ import React, {useEffect, useLayoutEffect, useRef} from 'react';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import {buildingName} from './model.js';
+import walkerImage from './assets/walker.png';
 
 const swap = ([lon, lat]) => [lat, lon];
 function popup(properties) {
@@ -16,7 +17,7 @@ function popup(properties) {
   node.append(text); return node;
 }
 
-export default function CityMap({coverage, context, buildings, labels, shadows, origin, destination, detected, picking, onPick, view, focus, stretch, fitToken, emphasizedRoute}) {
+export default function CityMap({coverage, context, buildings, labels, shadows, origin, destination, detected, picking, onPick, view, focus, stretch, fitToken, emphasizedRoute, walkerRef}) {
   const host = useRef(null), map = useRef(null), layers = useRef({}), pickRef = useRef(onPick), pickingRef = useRef(picking);
   const routeBounds = useRef(null);
   pickRef.current = onPick; pickingRef.current = picking;
@@ -61,6 +62,35 @@ export default function CityMap({coverage, context, buildings, labels, shadows, 
     if (!map.current) return;
     layers.current[name]?.remove(); layers.current[name] = layer; layer?.addTo(map.current);
   };
+  useEffect(() => {
+    if (!map.current || !walkerRef) return;
+    const m=map.current;
+    let marker=null;
+    const positionPrecisely=()=>{
+      if(!marker?.getElement())return;
+      // Leaflet rounds ordinary markers to whole pixels. Keep the moving
+      // figure at its fractional projected position for continuous travel.
+      const point=m.project(marker.getLatLng(),m.getZoom()).subtract(m.getPixelOrigin());
+      L.DomUtil.setPosition(marker.getElement(),point);
+    };
+    walkerRef.current=frame=>{
+      if(!frame){marker?.remove();marker=null;return;}
+      if(!marker){
+        const figure=document.createElement('span');figure.className='walk-figure';
+        const img=document.createElement('img');img.src=walkerImage;img.alt='';img.draggable=false;figure.append(img);
+        marker=L.marker(swap(frame.coordinate),{icon:L.divIcon({className:'walk-marker',html:figure,iconSize:[44,52],iconAnchor:[22,49]}),
+          interactive:false,keyboard:false,zIndexOffset:1200}).addTo(map.current);
+      }
+      marker.setLatLng(swap(frame.coordinate));
+      positionPrecisely();
+      const element=marker.getElement();
+      element?.classList.toggle('is-walking',Boolean(frame.moving));
+      // Unknown exposure stays neutral rather than suggesting sun or shade.
+      if(element)element.dataset.exposure=['sun','shade','night'].includes(frame.category)?frame.category:'unknown';
+    };
+    m.on('zoomend moveend resize',positionPrecisely);
+    return()=>{m.off('zoomend moveend resize',positionPrecisely);walkerRef.current=null;marker?.remove();};
+  },[walkerRef,view]);
   useEffect(() => {
     if (!coverage || !map.current) return;
     const b = L.geoJSON(coverage.boundary, {pane: 'boundary', interactive: false, style: {color: '#68756C', weight: 1.4, dashArray: '5 7', fill: false}});

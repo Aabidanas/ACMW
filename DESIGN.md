@@ -288,3 +288,8 @@ December1 percentage/status correction: owner clarified that the percentage summ
 December1 planner-spacing polish: owner requested slightly more breathing room without enlarging the map overlay. Increased field padding and small group gaps; planner width remains344px at1280px. Short-screen arrival mode keeps compact spacing so submit and legend still fit. Production build passed;1280×720 browser check confirmed pageheight720,departsubmitbottom554,arrivesubmitbottom651 andlegendtop658. CSS-only change; no engine/data changes.
 
 December1 route hover: shortest/alternative result rows now subtly highlight their respective mapped geometry on pointer hover or keyboard focus. Highlight uses a pointer-transparent SVG emphasis layer at9px, retaining amber dash/forest identity; clearing hover/focus restores the map. No rerouting/API calculation or map refit is triggered, and emphasis is tied to its result view to avoid stale routes.22Node tests and production build passed; browser keyboard focus verified amber/green9px paths and zero emphasis paths after blur, with no console errors.
+
+
+## Optional walk playback
+
+The existing comparison panel includes a compact Animate walk button. Controls expand only after activation. The original generated rounded figure follows the real timed route geometry using fractional pixel positioning. Its colour reflects the same predicted exposure as the textual readout: amber for modelled sunlight, olive for shade, charcoal for unknown/night. The gentle gait pauses without restarting its phase. Reduced-motion preference uses manual steps without gait or colour transitions. Existing map-time preview and layout remain unchanged.

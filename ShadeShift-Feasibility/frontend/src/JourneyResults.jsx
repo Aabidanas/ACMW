@@ -2,11 +2,12 @@ import React from 'react';
 import {minutes, statusText, sunRange} from './model.js';
 import {sunlightPercentages, assessWalkingTradeoff} from './walk.js';
 import Icon from './Icons.jsx';
+import WalkPlayback from './WalkPlayback.jsx';
 
 export const sunAssumption = 'Assumed sun exposure where building heights are unknown.';
 export const isUnsupportedDaylight = code => code === 'unsupported_low_sun' || code === 'unsupported_cache_boundary';
 
-export default function JourneyResults({view, date, onRouteHover}) {
+export default function JourneyResults({view, date, onRouteHover, metricCRS, onWalkFrame, active}) {
   if (!view) return null;
   const {baseline, alternative, status, raw} = view;
   const percentages = sunlightPercentages(baseline, alternative);
@@ -36,5 +37,6 @@ export default function JourneyResults({view, date, onRouteHover}) {
       <p>{extraWalking > 3 ? `+${minutes(extraWalking)}` : 'Same walking time'} for <strong>≈{Math.round(Math.abs(percentages.reduction))}% {percentages.reduction > 0 ? 'less' : 'more'}</strong> estimated direct sunlight.</p>
     </div>}
     <p className="decision-status" role="status" title={tradeoff.confidence === 'low' ? 'Estimated trade-off; low confidence because building heights are unknown.' : 'Decision based on estimated sunlight and walking time.'}>{message}</p>
+    <WalkPlayback view={view} metricCRS={metricCRS} onFrame={onWalkFrame} active={active}/>
   </section>;
 }

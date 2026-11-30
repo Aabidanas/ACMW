@@ -105,7 +105,7 @@ export default function App() {
     return () => removeEventListener('hashchange', navigate);
   }, []);
   const [queue] = useState(() => new LatestQueue());
-  const dialog = useRef(null), locationRequest = useRef(0);
+  const dialog = useRef(null), locationRequest = useRef(0), walker = useRef(null);
 
   const places = useMemo(() => districtPlaces(buildings, context?.places, coverage?.boundary.geometry), [buildings, context, coverage]);
   const minimumSun = coverage?.limits.min_solar_elevation_deg ?? 25;
@@ -430,13 +430,14 @@ export default function App() {
         </div>
       {view && <div className="journey-outcome" aria-label="Route comparison panel">
           <JourneyResults view={view} date={date} onRouteHover={key => setRouteHover(key ? {view,key} : null)} minimumSun={minimumSun} stretches={stretches} stretchKey={stretchKey}
+            metricCRS={coverage?.metadata.metric_crs} onWalkFrame={frame=>walker.current?.(frame)} active={exploring}
             onToggleStretch={toggleStretch}
             comparison={comparison} onCompare={compareLater} onToggleShadows={mapIndex => setCompared({...comparison, mapIndex})}
             onInspectDeparture={iso => {updateTiming(dubaiFields(iso)); setMode('depart');}}/>
       </div>}
       </div>
       <section className={`map-panel${dialOpen ? ' dial-open' : ''}`} aria-label="Living map">
-        {exploring && <CityMap emphasizedRoute={routeHover && routeHover.view === view ? routeHover.key : null} coverage={coverage} context={context} buildings={buildings} labels={places} shadows={displayedShadows}
+        {exploring && <CityMap walkerRef={walker} emphasizedRoute={routeHover && routeHover.view === view ? routeHover.key : null} coverage={coverage} context={context} buildings={buildings} labels={places} shadows={displayedShadows}
           origin={origin} destination={destination} detected={detected} picking={picking} onPick={pick} view={view} focus={focus} stretch={stretches[stretchKey]?.geometry} fitToken={fitToken}/>}
         <div className="map-heading"><h2>Business Bay<span>Dubai, United Arab Emirates</span></h2><span className="map-coverage">{coverage ? `${coverage.metadata.summary.boundary_area_km2.toFixed(2)} km² coverage` : 'Loading map…'}</span></div>
         <div className="map-actions"><button type="button" title="Fit district" aria-label="Fit Business Bay district" onClick={() => setFitToken(n => n + 1)}><Icon name="fit" size={21}/></button><span className="north" title="North up">N<Icon name="compass" size={23}/></span></div>

@@ -16,6 +16,7 @@ The pilot covers the full mapped **6.57 km² Business Bay community 346**. It ac
 
 - React/Leaflet map with named place/building selection and time-dependent predicted shadows.
 - Shortest walk versus an evaluated alternative, with walking times, estimated sunlight percentages and exposure bounds.
+- Optional walk simulation with a smooth moving figure, timed exposure state and assumed-sun counter. The figure turns amber in modelled sunlight, green in shade and charcoal for unknown exposure or night.
 - Hard detour constraints, unsupported/no-improvement states and bounded arrival/departure search in the backend.
 - Cached district vectors; no Google Maps API, live map tiles, external geocoder or LLM is required at runtime.
 
@@ -87,7 +88,7 @@ Runtime folders retain existing paths so local environments and scripts continue
 
 ## Validation and limits
 
-Latest executed checks: **89 Python tests, 22 frontend tests and the production build passed**. These verify implementation behavior, not field accuracy. From the application folder:
+Latest executed checks: **89 Python tests, 27 frontend tests and the production build passed**. These verify implementation behavior, not field accuracy. From the application folder:
 
 ```powershell
 & '.\.venv\Scripts\python.exe' -m pytest tests -q
