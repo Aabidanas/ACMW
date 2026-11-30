@@ -14,6 +14,8 @@
 
 ### Current handoff at a glance
 
+December 1 final navigation simplification: owner removed How It Works and Urban Impact header tabs, retaining only Home and Explore Routes. The route button now consistently reads Explore Routes and marks its active page. Existing homepage content and explanation dialog remain available outside the removed navigation tabs. Production build and background browser Home/explorer switching passed.
+
 December 1 night/hover publication: owner explicitly authorised pushing the completed night map, planner spacing fix and glass hover feedback. README, design reference and map guide describe the implemented behavior and existing verification. Includes no dataset/cache uploads, backend changes or new accuracy claims.
 
 December 1 nighttime map and spacing: owner authorised the proposed night palette and requested more space between detour slider and Find my route. Night mode follows the displayed shadow result state, not a fixed clock hour. Existing map vectors switch to slate ground, dark water and muted buildings, with brighter route colours, cream controls, a moon icon and the existing Night/no-direct-sunlight label. Pending/unsupported shadow results do not invent night state. Existing layers recolour in place without camera or routing changes. Fixed an inherited bottom10px offset on the route button that had pulled it toward the slider; actual slider-to-button gap now16px on a720px desktop and18px on mobile. Arrival submit bottom648px remains above legend top658px; page height stays720px.27frontend tests and build passed. Background browser checked day/night switching, selected22:00 and mobile width with no console errors.

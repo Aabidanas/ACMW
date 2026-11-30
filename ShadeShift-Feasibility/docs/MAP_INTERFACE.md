@@ -104,3 +104,5 @@ Playback refinement: fractional projected pixels remove whole-pixel stepping. Th
 Night styling follows the actual displayed shadow state. Night uses a slate map, dark water, muted buildings, brighter route strokes and a moon icon; the cream controls and explicit night message remain. Style changes recolour existing layers without refitting or changing route calculations. A fixed button offset was removed so the detour slider has16-18px clearance above Find my route.27frontend tests/build and day/night,720px desktop arrival-layout and390px mobile browser checks passed.
 
 Navigation and the enabled Find my route action also provide230ms warm glass-like hover/focus feedback. Fine-pointer hover adds a1px route-button lift. Disabled actions stay still and reduced-motion settings remove transitions. These are visual changes only; API contracts and calculations remain unchanged.
+
+Header navigation now contains only Home and Explore Routes. Both directions were browser-checked after removing the How It Works and Urban Impact header entries; production build passed.

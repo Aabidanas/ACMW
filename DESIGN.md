@@ -304,3 +304,5 @@ Navigation and Find my route use restrained230ms glass-like hover/focus feedback
 The displayed shadow response's night state controls the explorer palette. Slate #273640 ground, dark water and muted blue-grey building vectors distinguish night. Routes brighten to amber #f4b85e and sage #c3d8a0. Cream panels remain familiar and the map-time control shows a crescent moon alongside the existing night status. Recolour existing vectors without camera movement. Daylight/unsupported/pending states retain the daylight palette. Reduced-motion rules remove the background fade.
 
 Detour spacing: keep16px below the slider on short desktop layouts and18px otherwise. The route action uses relative positioning with bottom:auto, avoiding the old sticky button's inherited10px upward offset.
+
+Header navigation: Home and Explore Routes only. Removed How It Works and Urban Impact header entries at the owner's request. Preserve the existing homepage content, routing controls and Home hover feedback.
