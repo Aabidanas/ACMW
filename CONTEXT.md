@@ -17,7 +17,7 @@
 - **Implemented:** full mapped Business Bay data package, solar/shadow engine, constrained route comparison, bounded departure search, partial exposure/uncertainty, FastAPI backend and React/Leaflet map connected to real calculations.
 - **Latest recorded checks:** 74 Python tests and six frontend Node tests passed; production build passed. Real HTTP and background browser checks passed for the cases described in `ShadeShift-Feasibility/MAP_INTERFACE.md`. Counts of 35, 46 and 73 elsewhere are historical stage results.
 - **Critical result:** all 15 formerly rejected route/time cases now return partial results. Across the same 27 evaluated cases: 20 uncertain trade-offs, two partial shortest fallbacks and five no-improvements. None establishes a positive sunlight reduction through separated conditional bounds.
-- **Still needed:** targeted accuracy/access verification, remaining interaction/device QA, team repository and portable data setup, pitch/submission preparation. No public deployment, final pitch or repository sharing has been completed by this chat.
+- **Still needed:** targeted accuracy/access verification, remaining interaction/device QA, team branch/data handoff, portable setup and pitch/submission preparation. Project source has been pushed to ACMW; no public app deployment, final pitch or organiser submission has been completed by this chat.
 - **Communication preference:** brief updates and compact tool output. Keep browser checks in the background; do not show previews or screenshots unless requested.
 - **Read next:** `ShadeShift-Feasibility/MAP_INTERFACE.md`, `BACKEND_API.md`, `PARTIAL_EXPOSURE.md`, `DISTRICT_DATA_REPORT.md`. Sections 9 and 13 below provide team ownership, setup, interfaces and handoff details.
 
@@ -596,3 +596,5 @@ Latest recorded evidence: `outputs/reports/map_api_tests.xml` (74 tests, zero fa
 - No invitations, issues, PRs, public deployment or organiser submission were sent. Team member GitHub handles and exact roles remain to be supplied.
 
 - Source upload authorised November 30, 2026: user requested pushing all files to ACMW. File review found 177 eligible files (about 14.6 MB) before adding the root README, no credential-pattern matches and no pre-existing remote refs. Required local geographic assets remain ignored and are not included in the source upload.
+
+- Successful source push recorded November 30, 2026: initial commit 80f55a7 (Build ShadeShift Business Bay sunlight planning prototype) uploaded 178 project files to Aabidanas/ACMW main. Git reported a successful new main branch and configured origin/main tracking. Source, documentation, tests and retained reports/maps are included; ignored raw/prepared geographic datasets, caches, .venv, node_modules and generated frontend builds remain local. Account connection, repository upload and public app deployment are separate; only the first two are completed.
