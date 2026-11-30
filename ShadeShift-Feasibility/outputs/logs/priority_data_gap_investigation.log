@@ -1,0 +1,364 @@
+{
+  "status": "trade_off_uncertain",
+  "profiles": [
+    {
+      "route": "shortest",
+      "snapshot_unknown_m": 595.0,
+      "maximum_simultaneous_unresolved_influences": 4,
+      "contributing_features": 13
+    },
+    {
+      "route": "alternative",
+      "snapshot_unknown_m": 285.0,
+      "maximum_simultaneous_unresolved_influences": 4,
+      "contributing_features": 11
+    }
+  ],
+  "top_buildings": [
+    {
+      "building_id": "way/1528707146",
+      "name": "Bugatti Residences",
+      "height_m": NaN,
+      "height_source": "unknown",
+      "shadow_role": "parent_outline_only",
+      "quality_flags": "[\"unknown\", \"parent_podium_remainder_unmodelled\"]",
+      "in_district": true,
+      "coordinate": [
+        55.26540210330242,
+        25.187694475743918
+      ],
+      "route_contributions": [
+        {
+          "route": "shortest",
+          "potential_influence_m": 130.0,
+          "sole_unresolved_influence_m": 75.0
+        },
+        {
+          "route": "alternative",
+          "potential_influence_m": 40.0,
+          "sole_unresolved_influence_m": 40.0
+        }
+      ],
+      "total_potential_m": 170.0,
+      "total_sole_influence_m": 115.0,
+      "cached_source_tags": {
+        "building": "construction",
+        "check_date": "2026-06-12",
+        "construction": "apartments",
+        "name": "Bugatti Residences",
+        "operator": "Binghatti"
+      }
+    },
+    {
+      "building_id": "way/723560004",
+      "name": null,
+      "height_m": 67.2,
+      "height_source": "osm_floor_estimate",
+      "shadow_role": "parent_outline_only",
+      "quality_flags": "[\"osm_floor_estimate\", \"parent_podium_remainder_unmodelled\"]",
+      "in_district": true,
+      "coordinate": [
+        55.266853401713675,
+        25.18862833796372
+      ],
+      "route_contributions": [
+        {
+          "route": "shortest",
+          "potential_influence_m": 5.0,
+          "sole_unresolved_influence_m": 0.0
+        },
+        {
+          "route": "alternative",
+          "potential_influence_m": 130.0,
+          "sole_unresolved_influence_m": 55.0
+        }
+      ],
+      "total_potential_m": 135.0,
+      "total_sole_influence_m": 55.0,
+      "cached_source_tags": {
+        "addr:housenumber": "5-7",
+        "addr:street": "Al A'amal Street",
+        "building": "office",
+        "building:levels": "21",
+        "start_date": "2020"
+      }
+    },
+    {
+      "building_id": "way/1527622190",
+      "name": null,
+      "height_m": 89.60000000000001,
+      "height_source": "osm_floor_estimate",
+      "shadow_role": "parent_outline_only",
+      "quality_flags": "[\"osm_floor_estimate\", \"parent_podium_remainder_unmodelled\"]",
+      "in_district": true,
+      "coordinate": [
+        55.262454982236896,
+        25.187222865727335
+      ],
+      "route_contributions": [
+        {
+          "route": "shortest",
+          "potential_influence_m": 115.0,
+          "sole_unresolved_influence_m": 20.0
+        },
+        {
+          "route": "alternative",
+          "potential_influence_m": 35.0,
+          "sole_unresolved_influence_m": 20.0
+        }
+      ],
+      "total_potential_m": 150.0,
+      "total_sole_influence_m": 40.0,
+      "cached_source_tags": {
+        "building": "commercial",
+        "building:levels": "28"
+      }
+    },
+    {
+      "building_id": "way/1576020499",
+      "name": null,
+      "height_m": NaN,
+      "height_source": "unknown",
+      "shadow_role": "extruded_footprint",
+      "quality_flags": "[\"unknown\", \"part_base_height_assumed_ground\", \"duplicate_height_conflict\"]",
+      "in_district": true,
+      "coordinate": [
+        55.263777565194985,
+        25.18590509801676
+      ],
+      "route_contributions": [
+        {
+          "route": "shortest",
+          "potential_influence_m": 25.0,
+          "sole_unresolved_influence_m": 0.0
+        },
+        {
+          "route": "alternative",
+          "potential_influence_m": 20.0,
+          "sole_unresolved_influence_m": 15.0
+        }
+      ],
+      "total_potential_m": 45.0,
+      "total_sole_influence_m": 15.0,
+      "cached_source_tags": {
+        "building:levels": "3",
+        "building:part": "yes",
+        "height": "15",
+        "start_date": "2013"
+      }
+    },
+    {
+      "building_id": "way/1526417641",
+      "name": "Chic Tower",
+      "height_m": 22.400000000000002,
+      "height_source": "osm_floor_estimate",
+      "shadow_role": "extruded_footprint",
+      "quality_flags": "[\"osm_floor_estimate\"]",
+      "in_district": true,
+      "coordinate": [
+        55.26139451898648,
+        25.183514577135156
+      ],
+      "route_contributions": [
+        {
+          "route": "shortest",
+          "potential_influence_m": 265.0,
+          "sole_unresolved_influence_m": 0.0
+        },
+        {
+          "route": "alternative",
+          "potential_influence_m": 20.0,
+          "sole_unresolved_influence_m": 0.0
+        }
+      ],
+      "total_potential_m": 285.0,
+      "total_sole_influence_m": 0.0,
+      "cached_source_tags": {
+        "building": "construction",
+        "building:levels": "7",
+        "check_date": "2026-06-05",
+        "construction": "residential",
+        "name": "Chic Tower",
+        "roof:shape": "flat"
+      }
+    },
+    {
+      "building_id": "way/1329005885",
+      "name": "Damac Zada Tower",
+      "height_m": 110.0,
+      "height_source": "osm_explicit",
+      "shadow_role": "parent_outline_only",
+      "quality_flags": "[\"height_unverified_osm\", \"parent_podium_remainder_unmodelled\"]",
+      "in_district": true,
+      "coordinate": [
+        55.261678998685234,
+        25.184628626272865
+      ],
+      "route_contributions": [
+        {
+          "route": "shortest",
+          "potential_influence_m": 145.0,
+          "sole_unresolved_influence_m": 0.0
+        },
+        {
+          "route": "alternative",
+          "potential_influence_m": 65.0,
+          "sole_unresolved_influence_m": 0.0
+        }
+      ],
+      "total_potential_m": 210.0,
+      "total_sole_influence_m": 0.0,
+      "cached_source_tags": {
+        "building": "apartments",
+        "height": "110",
+        "name:en": "Damac Zada Tower",
+        "start_date": "2023"
+      }
+    }
+  ],
+  "structures": [
+    {
+      "osm_way_id": 1414376402,
+      "source_tags": {
+        "bicycle": "yes",
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1"
+      },
+      "start": [
+        55.2896121,
+        25.1906243
+      ],
+      "end": [
+        55.2881193,
+        25.1920691
+      ],
+      "length_m": 224.49287087811777,
+      "affected_pair_indices": [
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "osm_way_id": 700932965,
+      "source_tags": {
+        "covered": "yes",
+        "highway": "footway",
+        "public_transport": "platform",
+        "railway": "platform"
+      },
+      "start": [
+        55.260638,
+        25.1915971
+      ],
+      "end": [
+        55.2600787,
+        25.1909943
+      ],
+      "length_m": 87.38797594253198,
+      "affected_pair_indices": [
+        3
+      ]
+    },
+    {
+      "osm_way_id": 700932964,
+      "source_tags": {
+        "covered": "yes",
+        "highway": "footway"
+      },
+      "start": [
+        55.2601292,
+        25.1910488
+      ],
+      "end": [
+        55.2600429,
+        25.1910189
+      ],
+      "length_m": 12.678285461243323,
+      "affected_pair_indices": [
+        3
+      ]
+    },
+    {
+      "osm_way_id": 700932961,
+      "source_tags": {
+        "covered": "yes",
+        "highway": "steps"
+      },
+      "start": [
+        55.2600864,
+        25.1910356
+      ],
+      "end": [
+        55.2600583,
+        25.1910037
+      ],
+      "length_m": 4.528622845563546,
+      "affected_pair_indices": [
+        3
+      ]
+    },
+    {
+      "osm_way_id": 700932963,
+      "source_tags": {
+        "covered": "yes",
+        "highway": "footway"
+      },
+      "start": [
+        55.2600583,
+        25.1910037
+      ],
+      "end": [
+        55.2601543,
+        25.1909054
+      ],
+      "length_m": 16.33514933329299,
+      "affected_pair_indices": [
+        3
+      ]
+    },
+    {
+      "osm_way_id": 1414376399,
+      "source_tags": {
+        "bicycle": "yes",
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1"
+      },
+      "start": [
+        55.2879685,
+        25.1917864
+      ],
+      "end": [
+        55.2892586,
+        25.1904927
+      ],
+      "length_m": 198.47046363110087,
+      "affected_pair_indices": [
+        3
+      ]
+    },
+    {
+      "osm_way_id": 470187163,
+      "source_tags": {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "surface": "paving_stones"
+      },
+      "start": [
+        55.2541219,
+        25.1846565
+      ],
+      "end": [
+        55.2558166,
+        25.1865036
+      ],
+      "length_m": 266.54162133219126,
+      "affected_pair_indices": [
+        6
+      ]
+    }
+  ]
+}

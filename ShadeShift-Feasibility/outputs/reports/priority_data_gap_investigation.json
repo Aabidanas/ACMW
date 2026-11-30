@@ -1,0 +1,1908 @@
+{
+  "reference_departure": "2026-11-30T12:00:00+04:00",
+  "comparison_status": "trade_off_uncertain",
+  "analysis": "Static representative noon snapshot; five-metre midpoint samples, not time-dependent route exposure or predicted benefit from resolving a feature.",
+  "profiles": [
+    {
+      "route": "shortest",
+      "snapshot_unknown_m": 595.0,
+      "maximum_simultaneous_unresolved_influences": 4,
+      "contributing_features": 13
+    },
+    {
+      "route": "alternative",
+      "snapshot_unknown_m": 285.0,
+      "maximum_simultaneous_unresolved_influences": 4,
+      "contributing_features": 11
+    }
+  ],
+  "ranked_buildings": [
+    {
+      "building_id": "way/1528707146",
+      "name": "Bugatti Residences",
+      "height_m": null,
+      "height_source": "unknown",
+      "shadow_role": "parent_outline_only",
+      "quality_flags": "[\"unknown\", \"parent_podium_remainder_unmodelled\"]",
+      "in_district": true,
+      "coordinate": [
+        55.26540210330242,
+        25.187694475743918
+      ],
+      "route_contributions": [
+        {
+          "route": "shortest",
+          "potential_influence_m": 130.0,
+          "sole_unresolved_influence_m": 75.0
+        },
+        {
+          "route": "alternative",
+          "potential_influence_m": 40.0,
+          "sole_unresolved_influence_m": 40.0
+        }
+      ],
+      "total_potential_m": 170.0,
+      "total_sole_influence_m": 115.0,
+      "cached_source_tags": {
+        "building": "construction",
+        "check_date": "2026-06-12",
+        "construction": "apartments",
+        "name": "Bugatti Residences",
+        "operator": "Binghatti"
+      }
+    },
+    {
+      "building_id": "way/723560004",
+      "name": null,
+      "height_m": 67.2,
+      "height_source": "osm_floor_estimate",
+      "shadow_role": "parent_outline_only",
+      "quality_flags": "[\"osm_floor_estimate\", \"parent_podium_remainder_unmodelled\"]",
+      "in_district": true,
+      "coordinate": [
+        55.266853401713675,
+        25.18862833796372
+      ],
+      "route_contributions": [
+        {
+          "route": "shortest",
+          "potential_influence_m": 5.0,
+          "sole_unresolved_influence_m": 0.0
+        },
+        {
+          "route": "alternative",
+          "potential_influence_m": 130.0,
+          "sole_unresolved_influence_m": 55.0
+        }
+      ],
+      "total_potential_m": 135.0,
+      "total_sole_influence_m": 55.0,
+      "cached_source_tags": {
+        "addr:housenumber": "5-7",
+        "addr:street": "Al A'amal Street",
+        "building": "office",
+        "building:levels": "21",
+        "start_date": "2020"
+      }
+    },
+    {
+      "building_id": "way/1527622190",
+      "name": null,
+      "height_m": 89.60000000000001,
+      "height_source": "osm_floor_estimate",
+      "shadow_role": "parent_outline_only",
+      "quality_flags": "[\"osm_floor_estimate\", \"parent_podium_remainder_unmodelled\"]",
+      "in_district": true,
+      "coordinate": [
+        55.262454982236896,
+        25.187222865727335
+      ],
+      "route_contributions": [
+        {
+          "route": "shortest",
+          "potential_influence_m": 115.0,
+          "sole_unresolved_influence_m": 20.0
+        },
+        {
+          "route": "alternative",
+          "potential_influence_m": 35.0,
+          "sole_unresolved_influence_m": 20.0
+        }
+      ],
+      "total_potential_m": 150.0,
+      "total_sole_influence_m": 40.0,
+      "cached_source_tags": {
+        "building": "commercial",
+        "building:levels": "28"
+      }
+    },
+    {
+      "building_id": "way/1576020499",
+      "name": null,
+      "height_m": null,
+      "height_source": "unknown",
+      "shadow_role": "extruded_footprint",
+      "quality_flags": "[\"unknown\", \"part_base_height_assumed_ground\", \"duplicate_height_conflict\"]",
+      "in_district": true,
+      "coordinate": [
+        55.263777565194985,
+        25.18590509801676
+      ],
+      "route_contributions": [
+        {
+          "route": "shortest",
+          "potential_influence_m": 25.0,
+          "sole_unresolved_influence_m": 0.0
+        },
+        {
+          "route": "alternative",
+          "potential_influence_m": 20.0,
+          "sole_unresolved_influence_m": 15.0
+        }
+      ],
+      "total_potential_m": 45.0,
+      "total_sole_influence_m": 15.0,
+      "cached_source_tags": {
+        "building:levels": "3",
+        "building:part": "yes",
+        "height": "15",
+        "start_date": "2013"
+      }
+    },
+    {
+      "building_id": "way/1526417641",
+      "name": "Chic Tower",
+      "height_m": 22.400000000000002,
+      "height_source": "osm_floor_estimate",
+      "shadow_role": "extruded_footprint",
+      "quality_flags": "[\"osm_floor_estimate\"]",
+      "in_district": true,
+      "coordinate": [
+        55.26139451898648,
+        25.183514577135156
+      ],
+      "route_contributions": [
+        {
+          "route": "shortest",
+          "potential_influence_m": 265.0,
+          "sole_unresolved_influence_m": 0.0
+        },
+        {
+          "route": "alternative",
+          "potential_influence_m": 20.0,
+          "sole_unresolved_influence_m": 0.0
+        }
+      ],
+      "total_potential_m": 285.0,
+      "total_sole_influence_m": 0.0,
+      "cached_source_tags": {
+        "building": "construction",
+        "building:levels": "7",
+        "check_date": "2026-06-05",
+        "construction": "residential",
+        "name": "Chic Tower",
+        "roof:shape": "flat"
+      }
+    },
+    {
+      "building_id": "way/1329005885",
+      "name": "Damac Zada Tower",
+      "height_m": 110.0,
+      "height_source": "osm_explicit",
+      "shadow_role": "parent_outline_only",
+      "quality_flags": "[\"height_unverified_osm\", \"parent_podium_remainder_unmodelled\"]",
+      "in_district": true,
+      "coordinate": [
+        55.261678998685234,
+        25.184628626272865
+      ],
+      "route_contributions": [
+        {
+          "route": "shortest",
+          "potential_influence_m": 145.0,
+          "sole_unresolved_influence_m": 0.0
+        },
+        {
+          "route": "alternative",
+          "potential_influence_m": 65.0,
+          "sole_unresolved_influence_m": 0.0
+        }
+      ],
+      "total_potential_m": 210.0,
+      "total_sole_influence_m": 0.0,
+      "cached_source_tags": {
+        "building": "apartments",
+        "height": "110",
+        "name:en": "Damac Zada Tower",
+        "start_date": "2023"
+      }
+    },
+    {
+      "building_id": "way/532828992",
+      "name": "Park Lane Tower",
+      "height_m": 150.0,
+      "height_source": "osm_explicit",
+      "shadow_role": "parent_outline_only",
+      "quality_flags": "[\"height_unverified_osm\", \"parent_podium_remainder_unmodelled\"]",
+      "in_district": true,
+      "coordinate": [
+        55.26177517113469,
+        25.185461156334778
+      ],
+      "route_contributions": [
+        {
+          "route": "shortest",
+          "potential_influence_m": 135.0,
+          "sole_unresolved_influence_m": 0.0
+        },
+        {
+          "route": "alternative",
+          "potential_influence_m": 65.0,
+          "sole_unresolved_influence_m": 0.0
+        }
+      ],
+      "total_potential_m": 200.0,
+      "total_sole_influence_m": 0.0,
+      "cached_source_tags": {
+        "building": "commercial",
+        "building:levels": "34",
+        "height": "150",
+        "name": "Park Lane Tower",
+        "name:en": "Park Lane Tower",
+        "start_date": "2016",
+        "wikidata": "Q16251624",
+        "wikipedia": "en:Park Lane Tower"
+      }
+    },
+    {
+      "building_id": "way/1527242507",
+      "name": "One River Point",
+      "height_m": 3.2,
+      "height_source": "osm_floor_estimate",
+      "shadow_role": "parent_outline_only",
+      "quality_flags": "[\"osm_floor_estimate\", \"parent_podium_remainder_unmodelled\"]",
+      "in_district": true,
+      "coordinate": [
+        55.26114569947886,
+        25.18173341105358
+      ],
+      "route_contributions": [
+        {
+          "route": "shortest",
+          "potential_influence_m": 200.0,
+          "sole_unresolved_influence_m": 0.0
+        }
+      ],
+      "total_potential_m": 200.0,
+      "total_sole_influence_m": 0.0,
+      "cached_source_tags": {
+        "building": "construction",
+        "building:levels": "1",
+        "check_date": "2026-06-05",
+        "construction": "residential",
+        "name": "One River Point"
+      }
+    },
+    {
+      "building_id": "way/1526438740",
+      "name": "Polaris",
+      "height_m": 105.60000000000001,
+      "height_source": "osm_floor_estimate",
+      "shadow_role": "extruded_footprint",
+      "quality_flags": "[\"osm_floor_estimate\"]",
+      "in_district": true,
+      "coordinate": [
+        55.262288229650196,
+        25.186472959193498
+      ],
+      "route_contributions": [
+        {
+          "route": "shortest",
+          "potential_influence_m": 95.0,
+          "sole_unresolved_influence_m": 0.0
+        },
+        {
+          "route": "alternative",
+          "potential_influence_m": 20.0,
+          "sole_unresolved_influence_m": 0.0
+        }
+      ],
+      "total_potential_m": 115.0,
+      "total_sole_influence_m": 0.0,
+      "cached_source_tags": {
+        "building": "construction",
+        "building:levels": "33",
+        "check_date": "2026-06-05",
+        "construction": "commercial",
+        "name": "Polaris",
+        "note": "final height 35 lvl, construction on hold 2026 06"
+      }
+    },
+    {
+      "building_id": "way/1145554034",
+      "name": "Peninsula One",
+      "height_m": null,
+      "height_source": "unknown",
+      "shadow_role": "extruded_footprint",
+      "quality_flags": "[\"unknown\"]",
+      "in_district": true,
+      "coordinate": [
+        55.26628423036074,
+        25.18469037672259
+      ],
+      "route_contributions": [
+        {
+          "route": "shortest",
+          "potential_influence_m": 100.0,
+          "sole_unresolved_influence_m": 0.0
+        }
+      ],
+      "total_potential_m": 100.0,
+      "total_sole_influence_m": 0.0,
+      "cached_source_tags": {
+        "building": "yes",
+        "building:facade:colour": "#d48c6c",
+        "name:en": "Peninsula One",
+        "roof:colour": "#a0a0a0"
+      }
+    },
+    {
+      "building_id": "way/1528954672",
+      "name": null,
+      "height_m": null,
+      "height_source": "unknown",
+      "shadow_role": "extruded_footprint",
+      "quality_flags": "[\"unknown\"]",
+      "in_district": true,
+      "coordinate": [
+        55.26597558888392,
+        25.185107632534713
+      ],
+      "route_contributions": [
+        {
+          "route": "shortest",
+          "potential_influence_m": 85.0,
+          "sole_unresolved_influence_m": 0.0
+        }
+      ],
+      "total_potential_m": 85.0,
+      "total_sole_influence_m": 0.0,
+      "cached_source_tags": {
+        "building": "commercial",
+        "building:facade:colour": "#d48c6c",
+        "roof:colour": "#a0a0a0"
+      }
+    },
+    {
+      "building_id": "way/1526417650",
+      "name": "Four The Offices",
+      "height_m": 32.0,
+      "height_source": "osm_explicit",
+      "shadow_role": "extruded_footprint",
+      "quality_flags": "[\"height_unverified_osm\"]",
+      "in_district": true,
+      "coordinate": [
+        55.26754202751221,
+        25.185052280551854
+      ],
+      "route_contributions": [
+        {
+          "route": "alternative",
+          "potential_influence_m": 75.0,
+          "sole_unresolved_influence_m": 0.0
+        }
+      ],
+      "total_potential_m": 75.0,
+      "total_sole_influence_m": 0.0,
+      "cached_source_tags": {
+        "alt_name": "Peninsula Four - The Offices",
+        "building": "construction",
+        "building:colour": "#606060",
+        "building:levels": "8",
+        "building:material": "glass",
+        "check_date": "2026-07-05",
+        "construction": "commercial",
+        "height": "32",
+        "name": "Four The Offices",
+        "roof:colour": "#a0a0a0",
+        "roof:material": "concrete",
+        "roof:shape": "flat"
+      }
+    },
+    {
+      "building_id": "way/1532722100",
+      "name": "Symphony Tower",
+      "height_m": null,
+      "height_source": "unknown",
+      "shadow_role": "extruded_footprint",
+      "quality_flags": "[\"unknown\", \"duplicate_height_conflict\"]",
+      "in_district": true,
+      "coordinate": [
+        55.26765903740559,
+        25.186709408454327
+      ],
+      "route_contributions": [
+        {
+          "route": "alternative",
+          "potential_influence_m": 45.0,
+          "sole_unresolved_influence_m": 0.0
+        }
+      ],
+      "total_potential_m": 45.0,
+      "total_sole_influence_m": 0.0,
+      "cached_source_tags": {
+        "building": "yes",
+        "building:levels": "20",
+        "height": "70",
+        "name": "Symphony Tower",
+        "name:en": "Symphony Tower",
+        "start_date": "2018"
+      }
+    },
+    {
+      "building_id": "way/1478520269",
+      "name": "Two",
+      "height_m": 130.0,
+      "height_source": "osm_explicit",
+      "shadow_role": "parent_outline_only",
+      "quality_flags": "[\"height_unverified_osm\", \"parent_podium_remainder_unmodelled\"]",
+      "in_district": true,
+      "coordinate": [
+        55.26650061347001,
+        25.185674061000423
+      ],
+      "route_contributions": [
+        {
+          "route": "shortest",
+          "potential_influence_m": 35.0,
+          "sole_unresolved_influence_m": 0.0
+        }
+      ],
+      "total_potential_m": 35.0,
+      "total_sole_influence_m": 0.0,
+      "cached_source_tags": {
+        "alt_name": "Peninsula Two",
+        "building": "apartments",
+        "building:levels": "35",
+        "height": "130",
+        "name": "Two"
+      }
+    },
+    {
+      "building_id": "way/1527242510",
+      "name": "DG1 Living",
+      "height_m": 73.60000000000001,
+      "height_source": "osm_floor_estimate",
+      "shadow_role": "parent_outline_only",
+      "quality_flags": "[\"osm_floor_estimate\", \"parent_podium_remainder_unmodelled\"]",
+      "in_district": true,
+      "coordinate": [
+        55.263891001147584,
+        25.181194158890502
+      ],
+      "route_contributions": [
+        {
+          "route": "shortest",
+          "potential_influence_m": 25.0,
+          "sole_unresolved_influence_m": 0.0
+        }
+      ],
+      "total_potential_m": 25.0,
+      "total_sole_influence_m": 0.0,
+      "cached_source_tags": {
+        "building": "construction",
+        "building:levels": "23",
+        "check_date": "2026-06-07",
+        "construction": "residential",
+        "name": "DG1 Living",
+        "opening_date": "2027-04-30"
+      }
+    },
+    {
+      "building_id": "way/1526417643",
+      "name": "BBAY Substation",
+      "height_m": 6.4,
+      "height_source": "osm_floor_estimate",
+      "shadow_role": "parent_outline_only",
+      "quality_flags": "[\"osm_floor_estimate\", \"parent_podium_remainder_unmodelled\"]",
+      "in_district": true,
+      "coordinate": [
+        55.26366237487725,
+        25.18507641972399
+      ],
+      "route_contributions": [
+        {
+          "route": "alternative",
+          "potential_influence_m": 5.0,
+          "sole_unresolved_influence_m": 0.0
+        }
+      ],
+      "total_potential_m": 5.0,
+      "total_sole_influence_m": 0.0,
+      "cached_source_tags": {
+        "building": "service",
+        "building:levels": "2",
+        "name": "BBAY Substation",
+        "roof:shape": "flat"
+      }
+    }
+  ],
+  "structures": [
+    {
+      "osm_way_id": 1414376402,
+      "source_tags": {
+        "bicycle": "yes",
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1"
+      },
+      "start": [
+        55.2896121,
+        25.1906243
+      ],
+      "end": [
+        55.2881193,
+        25.1920691
+      ],
+      "length_m": 224.49287087811777,
+      "affected_pair_indices": [
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "osm_way_id": 700932965,
+      "source_tags": {
+        "covered": "yes",
+        "highway": "footway",
+        "public_transport": "platform",
+        "railway": "platform"
+      },
+      "start": [
+        55.260638,
+        25.1915971
+      ],
+      "end": [
+        55.2600787,
+        25.1909943
+      ],
+      "length_m": 87.38797594253198,
+      "affected_pair_indices": [
+        3
+      ]
+    },
+    {
+      "osm_way_id": 700932964,
+      "source_tags": {
+        "covered": "yes",
+        "highway": "footway"
+      },
+      "start": [
+        55.2601292,
+        25.1910488
+      ],
+      "end": [
+        55.2600429,
+        25.1910189
+      ],
+      "length_m": 12.678285461243323,
+      "affected_pair_indices": [
+        3
+      ]
+    },
+    {
+      "osm_way_id": 700932961,
+      "source_tags": {
+        "covered": "yes",
+        "highway": "steps"
+      },
+      "start": [
+        55.2600864,
+        25.1910356
+      ],
+      "end": [
+        55.2600583,
+        25.1910037
+      ],
+      "length_m": 4.528622845563546,
+      "affected_pair_indices": [
+        3
+      ]
+    },
+    {
+      "osm_way_id": 700932963,
+      "source_tags": {
+        "covered": "yes",
+        "highway": "footway"
+      },
+      "start": [
+        55.2600583,
+        25.1910037
+      ],
+      "end": [
+        55.2601543,
+        25.1909054
+      ],
+      "length_m": 16.33514933329299,
+      "affected_pair_indices": [
+        3
+      ]
+    },
+    {
+      "osm_way_id": 1414376399,
+      "source_tags": {
+        "bicycle": "yes",
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1"
+      },
+      "start": [
+        55.2879685,
+        25.1917864
+      ],
+      "end": [
+        55.2892586,
+        25.1904927
+      ],
+      "length_m": 198.47046363110087,
+      "affected_pair_indices": [
+        3
+      ]
+    },
+    {
+      "osm_way_id": 470187163,
+      "source_tags": {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "surface": "paving_stones"
+      },
+      "start": [
+        55.2541219,
+        25.1846565
+      ],
+      "end": [
+        55.2558166,
+        25.1865036
+      ],
+      "length_m": 266.54162133219126,
+      "affected_pair_indices": [
+        6
+      ]
+    }
+  ],
+  "sidewalk_corridors_by_actual_usage": [
+    {
+      "osm_way_id": 687249649,
+      "name": "Unnamed",
+      "source_geometry_length_m": 3021.607117965188,
+      "actual_used_m_by_pair": {
+        "3": 2476.1721209770258,
+        "5": 2268.1325870263936
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 4744.304708003419
+    },
+    {
+      "osm_way_id": 501767470,
+      "name": "Canal Walk",
+      "source_geometry_length_m": 4843.788489710115,
+      "actual_used_m_by_pair": {
+        "1": 1154.4862879331001,
+        "2": 1154.4862879331001
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 2308.9725758662003
+    },
+    {
+      "osm_way_id": 966086792,
+      "name": "Unnamed",
+      "source_geometry_length_m": 575.9098466178352,
+      "actual_used_m_by_pair": {
+        "1": 246.16317152841327,
+        "2": 246.16317152841327,
+        "4": 575.909846617835,
+        "7": 575.909846617835
+      },
+      "affected_pairs": 4,
+      "total_traversed_m": 1644.1460362924965
+    },
+    {
+      "osm_way_id": 1089875142,
+      "name": "Unnamed",
+      "source_geometry_length_m": 635.1078405321986,
+      "actual_used_m_by_pair": {
+        "4": 635.1078405321988,
+        "7": 635.1078405321988
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 1270.2156810643976
+    },
+    {
+      "osm_way_id": 173629172,
+      "name": "Marasi Drive",
+      "source_geometry_length_m": 582.8204659774866,
+      "actual_used_m_by_pair": {
+        "1": 582.8204659774866,
+        "2": 582.8204659774866
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 1165.6409319549732
+    },
+    {
+      "osm_way_id": 542011220,
+      "name": "Al Mustaqbal Street",
+      "source_geometry_length_m": 788.7469192073457,
+      "actual_used_m_by_pair": {
+        "1": 520.7836877015984,
+        "2": 520.7836877015984
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 1041.5673754031968
+    },
+    {
+      "osm_way_id": 985030438,
+      "name": "Marasi Drive",
+      "source_geometry_length_m": 262.8325841273932,
+      "actual_used_m_by_pair": {
+        "1": 262.8325841273932,
+        "2": 262.8325841273932
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 525.6651682547864
+    },
+    {
+      "osm_way_id": 637607073,
+      "name": "Unnamed",
+      "source_geometry_length_m": 174.58606217816603,
+      "actual_used_m_by_pair": {
+        "1": 174.58606217816603,
+        "4": 174.58606217816603,
+        "7": 174.58606217816603
+      },
+      "affected_pairs": 3,
+      "total_traversed_m": 523.7581865344981
+    },
+    {
+      "osm_way_id": 1468489807,
+      "name": "Unnamed",
+      "source_geometry_length_m": 200.4981757368787,
+      "actual_used_m_by_pair": {
+        "3": 200.4981757368787,
+        "5": 200.4981757368787
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 400.9963514737574
+    },
+    {
+      "osm_way_id": 614866474,
+      "name": "Unnamed",
+      "source_geometry_length_m": 197.18048934747077,
+      "actual_used_m_by_pair": {
+        "1": 197.18048934747077,
+        "2": 197.18048934747077
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 394.36097869494154
+    },
+    {
+      "osm_way_id": 484101152,
+      "name": "Al Mustaqbal Street",
+      "source_geometry_length_m": 688.0322202072244,
+      "actual_used_m_by_pair": {
+        "0": 392.38475162729964
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 392.38475162729964
+    },
+    {
+      "osm_way_id": 483740525,
+      "name": "Marasi Drive",
+      "source_geometry_length_m": 786.4952484496273,
+      "actual_used_m_by_pair": {
+        "4": 192.85386558257755,
+        "7": 192.85386558257755
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 385.7077311651551
+    },
+    {
+      "osm_way_id": 637291392,
+      "name": "Unnamed",
+      "source_geometry_length_m": 314.62643201007126,
+      "actual_used_m_by_pair": {
+        "1": 109.87188310938964,
+        "2": 109.87188310938964,
+        "6": 156.7650065726582
+      },
+      "affected_pairs": 3,
+      "total_traversed_m": 376.5087727914375
+    },
+    {
+      "osm_way_id": 973204272,
+      "name": "Unnamed",
+      "source_geometry_length_m": 186.7957103057742,
+      "actual_used_m_by_pair": {
+        "2": 186.7957103057742,
+        "3": 186.7957103057742
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 373.5914206115484
+    },
+    {
+      "osm_way_id": 598330277,
+      "name": "Unnamed",
+      "source_geometry_length_m": 163.92835704952307,
+      "actual_used_m_by_pair": {
+        "1": 163.92835704952307,
+        "2": 163.92835704952307
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 327.85671409904614
+    },
+    {
+      "osm_way_id": 1156477609,
+      "name": "Unnamed",
+      "source_geometry_length_m": 101.46804672628693,
+      "actual_used_m_by_pair": {
+        "3": 101.46804672628691,
+        "5": 101.46804672628693,
+        "6": 101.46804672628691
+      },
+      "affected_pairs": 3,
+      "total_traversed_m": 304.40414017886076
+    },
+    {
+      "osm_way_id": 1368995413,
+      "name": "Unnamed",
+      "source_geometry_length_m": 93.53576859479122,
+      "actual_used_m_by_pair": {
+        "1": 93.53576859479122,
+        "4": 93.53576859479122,
+        "7": 93.53576859479122
+      },
+      "affected_pairs": 3,
+      "total_traversed_m": 280.6073057843737
+    },
+    {
+      "osm_way_id": 699500413,
+      "name": "Unnamed",
+      "source_geometry_length_m": 185.62773364175916,
+      "actual_used_m_by_pair": {
+        "1": 88.62227574132241,
+        "4": 88.62227574132241,
+        "7": 88.62227574132241
+      },
+      "affected_pairs": 3,
+      "total_traversed_m": 265.8668272239672
+    },
+    {
+      "osm_way_id": 1092998657,
+      "name": "Unnamed",
+      "source_geometry_length_m": 258.16390705265087,
+      "actual_used_m_by_pair": {
+        "6": 237.83356342358803
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 237.83356342358803
+    },
+    {
+      "osm_way_id": 1156476386,
+      "name": "Al Khaleej Al Tejari 1 Street",
+      "source_geometry_length_m": 76.57246863214138,
+      "actual_used_m_by_pair": {
+        "0": 76.57246863214138,
+        "3": 76.57246863214138,
+        "5": 76.57246863214138
+      },
+      "affected_pairs": 3,
+      "total_traversed_m": 229.71740589642414
+    },
+    {
+      "osm_way_id": 500204317,
+      "name": "Marasi Drive",
+      "source_geometry_length_m": 107.49618380690687,
+      "actual_used_m_by_pair": {
+        "1": 107.49618380690687,
+        "2": 107.49618380690687
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 214.99236761381374
+    },
+    {
+      "osm_way_id": 695710298,
+      "name": "Unnamed",
+      "source_geometry_length_m": 352.30946511604225,
+      "actual_used_m_by_pair": {
+        "3": 107.245339863577,
+        "5": 107.24533986357702
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 214.49067972715403
+    },
+    {
+      "osm_way_id": 496994605,
+      "name": "Unnamed",
+      "source_geometry_length_m": 280.8934561158636,
+      "actual_used_m_by_pair": {
+        "6": 204.27312502072766
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 204.27312502072766
+    },
+    {
+      "osm_way_id": 648208835,
+      "name": "Unnamed",
+      "source_geometry_length_m": 144.80427781456768,
+      "actual_used_m_by_pair": {
+        "1": 68.79681719583057,
+        "2": 68.79681719583057,
+        "4": 30.61926332454195,
+        "7": 30.61926332454195
+      },
+      "affected_pairs": 4,
+      "total_traversed_m": 198.83216104074504
+    },
+    {
+      "osm_way_id": 483740519,
+      "name": "Marasi Drive",
+      "source_geometry_length_m": 97.55375343869493,
+      "actual_used_m_by_pair": {
+        "1": 97.55375343869493,
+        "2": 97.55375343869493
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 195.10750687738985
+    },
+    {
+      "osm_way_id": 1096970806,
+      "name": "Unnamed",
+      "source_geometry_length_m": 131.4051135482213,
+      "actual_used_m_by_pair": {
+        "1": 64.2968632818566,
+        "4": 64.2968632818566,
+        "7": 64.2968632818566
+      },
+      "affected_pairs": 3,
+      "total_traversed_m": 192.89058984556982
+    },
+    {
+      "osm_way_id": 484081125,
+      "name": "Unnamed",
+      "source_geometry_length_m": 196.77034025857262,
+      "actual_used_m_by_pair": {
+        "3": 39.20952905677561,
+        "5": 39.20952905677561,
+        "6": 108.93152007137627
+      },
+      "affected_pairs": 3,
+      "total_traversed_m": 187.35057818492749
+    },
+    {
+      "osm_way_id": 697803608,
+      "name": "Unnamed",
+      "source_geometry_length_m": 185.74360788726636,
+      "actual_used_m_by_pair": {
+        "0": 185.74360788726636
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 185.74360788726636
+    },
+    {
+      "osm_way_id": 483740536,
+      "name": "Marasi Drive",
+      "source_geometry_length_m": 180.01225654743152,
+      "actual_used_m_by_pair": {
+        "7": 178.4989582434864
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 178.4989582434864
+    },
+    {
+      "osm_way_id": 474628194,
+      "name": "Unnamed",
+      "source_geometry_length_m": 172.04382777542116,
+      "actual_used_m_by_pair": {
+        "6": 172.0438277754212
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 172.0438277754212
+    },
+    {
+      "osm_way_id": 382042524,
+      "name": "Unnamed",
+      "source_geometry_length_m": 183.32759574772265,
+      "actual_used_m_by_pair": {
+        "6": 161.73295435513427
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 161.73295435513427
+    },
+    {
+      "osm_way_id": 483740551,
+      "name": "Marasi Drive",
+      "source_geometry_length_m": 79.88717414663819,
+      "actual_used_m_by_pair": {
+        "1": 79.88717414663819,
+        "2": 79.88717414663819
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 159.77434829327638
+    },
+    {
+      "osm_way_id": 254244748,
+      "name": "Unnamed",
+      "source_geometry_length_m": 158.1144630589485,
+      "actual_used_m_by_pair": {
+        "6": 158.21446068438206
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 158.21446068438206
+    },
+    {
+      "osm_way_id": 176079094,
+      "name": "Al A'amal Street",
+      "source_geometry_length_m": 347.11157590026266,
+      "actual_used_m_by_pair": {
+        "6": 157.98286198448722
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 157.98286198448722
+    },
+    {
+      "osm_way_id": 474627999,
+      "name": "Unnamed",
+      "source_geometry_length_m": 365.49756381126724,
+      "actual_used_m_by_pair": {
+        "6": 155.96842787968183
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 155.96842787968183
+    },
+    {
+      "osm_way_id": 483740524,
+      "name": "Marasi Drive",
+      "source_geometry_length_m": 205.98263841797424,
+      "actual_used_m_by_pair": {
+        "4": 77.65378536169361,
+        "7": 77.65378536169361
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 155.30757072338722
+    },
+    {
+      "osm_way_id": 982180142,
+      "name": "Unnamed",
+      "source_geometry_length_m": 156.95711776380583,
+      "actual_used_m_by_pair": {
+        "6": 148.88744922920569
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 148.88744922920569
+    },
+    {
+      "osm_way_id": 333210074,
+      "name": "Al Asayel Street",
+      "source_geometry_length_m": 213.85306272240598,
+      "actual_used_m_by_pair": {
+        "1": 49.34993912663833,
+        "4": 49.34993912663833,
+        "7": 49.34993912663833
+      },
+      "affected_pairs": 3,
+      "total_traversed_m": 148.049817379915
+    },
+    {
+      "osm_way_id": 981022909,
+      "name": "Unnamed",
+      "source_geometry_length_m": 180.16875082407284,
+      "actual_used_m_by_pair": {
+        "0": 134.72216568574297
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 134.72216568574297
+    },
+    {
+      "osm_way_id": 1093799802,
+      "name": "Unnamed",
+      "source_geometry_length_m": 685.1051107833879,
+      "actual_used_m_by_pair": {
+        "5": 126.31575420706328
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 126.31575420706328
+    },
+    {
+      "osm_way_id": 484081109,
+      "name": "Al Khaleej Al Tejari 1 Street",
+      "source_geometry_length_m": 180.03644375940473,
+      "actual_used_m_by_pair": {
+        "3": 62.314439875049516,
+        "5": 62.314439875049516
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 124.62887975009903
+    },
+    {
+      "osm_way_id": 614559002,
+      "name": "Unnamed",
+      "source_geometry_length_m": 103.24754874742968,
+      "actual_used_m_by_pair": {
+        "1": 58.52788868827806,
+        "2": 58.52788868827806
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 117.05577737655612
+    },
+    {
+      "osm_way_id": 971987302,
+      "name": "Unnamed",
+      "source_geometry_length_m": 143.1311044580797,
+      "actual_used_m_by_pair": {
+        "6": 116.66893835657581
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 116.66893835657581
+    },
+    {
+      "osm_way_id": 242526544,
+      "name": "Al A'amal Street",
+      "source_geometry_length_m": 347.9264379991336,
+      "actual_used_m_by_pair": {
+        "6": 116.27031956089775
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 116.27031956089775
+    },
+    {
+      "osm_way_id": 475035459,
+      "name": "Unnamed",
+      "source_geometry_length_m": 57.28541467056489,
+      "actual_used_m_by_pair": {
+        "3": 57.4851762564299,
+        "5": 57.48517625642991
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 114.97035251285982
+    },
+    {
+      "osm_way_id": 1156477611,
+      "name": "Unnamed",
+      "source_geometry_length_m": 53.01777858033641,
+      "actual_used_m_by_pair": {
+        "3": 38.081086859418576,
+        "5": 38.081086859418576,
+        "6": 38.081086859418576
+      },
+      "affected_pairs": 3,
+      "total_traversed_m": 114.24326057825573
+    },
+    {
+      "osm_way_id": 475035469,
+      "name": "Unnamed",
+      "source_geometry_length_m": 157.12983613208144,
+      "actual_used_m_by_pair": {
+        "5": 111.71259756998577
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 111.71259756998577
+    },
+    {
+      "osm_way_id": 966086793,
+      "name": "Unnamed",
+      "source_geometry_length_m": 179.11516942513924,
+      "actual_used_m_by_pair": {
+        "1": 27.838710856890664,
+        "2": 27.838710856890664,
+        "4": 27.838710856890664,
+        "7": 27.838710856890664
+      },
+      "affected_pairs": 4,
+      "total_traversed_m": 111.35484342756266
+    },
+    {
+      "osm_way_id": 173629167,
+      "name": "Al Khaleej Al Tejari 1 Street",
+      "source_geometry_length_m": 55.33870181280596,
+      "actual_used_m_by_pair": {
+        "3": 55.438692153885874,
+        "5": 55.438692153885874
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 110.87738430777175
+    },
+    {
+      "osm_way_id": 495953110,
+      "name": "Unnamed",
+      "source_geometry_length_m": 203.8290447403258,
+      "actual_used_m_by_pair": {
+        "5": 108.1730560488175
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 108.1730560488175
+    },
+    {
+      "osm_way_id": 382042540,
+      "name": "Al Khaleej Al Tejari 1 Street",
+      "source_geometry_length_m": 50.36874866130572,
+      "actual_used_m_by_pair": {
+        "3": 50.468747363482215,
+        "5": 50.468747363482215
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 100.93749472696443
+    },
+    {
+      "osm_way_id": 966087504,
+      "name": "Unnamed",
+      "source_geometry_length_m": 116.00639074756478,
+      "actual_used_m_by_pair": {
+        "1": 48.30500311098408,
+        "2": 48.30500311098408
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 96.61000622196816
+    },
+    {
+      "osm_way_id": 821152053,
+      "name": "Unnamed",
+      "source_geometry_length_m": 230.47030681359522,
+      "actual_used_m_by_pair": {
+        "6": 95.75949349656234
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 95.75949349656234
+    },
+    {
+      "osm_way_id": 614866467,
+      "name": "Unnamed",
+      "source_geometry_length_m": 47.790390359966395,
+      "actual_used_m_by_pair": {
+        "1": 47.790390359966395,
+        "2": 47.790390359966395
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 95.58078071993279
+    },
+    {
+      "osm_way_id": 973204265,
+      "name": "Unnamed",
+      "source_geometry_length_m": 71.8250580429859,
+      "actual_used_m_by_pair": {
+        "2": 47.40205210389398,
+        "3": 47.40205210389398
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 94.80410420778796
+    },
+    {
+      "osm_way_id": 527273619,
+      "name": "Unnamed",
+      "source_geometry_length_m": 91.84048698752045,
+      "actual_used_m_by_pair": {
+        "4": 46.564549453421094,
+        "7": 45.27593753409935
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 91.84048698752045
+    },
+    {
+      "osm_way_id": 1156476385,
+      "name": "Al Khaleej Al Tejari 1 Street",
+      "source_geometry_length_m": 45.783572238095125,
+      "actual_used_m_by_pair": {
+        "3": 45.783572238095125,
+        "5": 45.783572238095125
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 91.56714447619025
+    },
+    {
+      "osm_way_id": 484081090,
+      "name": "Al Khaleej Al Tejari 1 Street",
+      "source_geometry_length_m": 42.36866109236782,
+      "actual_used_m_by_pair": {
+        "3": 42.46854095692069,
+        "5": 42.46854095692069
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 84.93708191384138
+    },
+    {
+      "osm_way_id": 1301269961,
+      "name": "Unnamed",
+      "source_geometry_length_m": 155.0093914660397,
+      "actual_used_m_by_pair": {
+        "6": 81.21636219347924
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 81.21636219347924
+    },
+    {
+      "osm_way_id": 484081086,
+      "name": "Al Mustaqbal Street",
+      "source_geometry_length_m": 374.1902355247462,
+      "actual_used_m_by_pair": {
+        "6": 78.20104293274177
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 78.20104293274177
+    },
+    {
+      "osm_way_id": 382042534,
+      "name": "Unnamed",
+      "source_geometry_length_m": 76.42769229465935,
+      "actual_used_m_by_pair": {
+        "6": 76.42769229465935
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 76.42769229465935
+    },
+    {
+      "osm_way_id": 484081114,
+      "name": "Al Khaleej Al Tejari 1 Street",
+      "source_geometry_length_m": 56.80652653885808,
+      "actual_used_m_by_pair": {
+        "3": 38.06259986311651,
+        "5": 38.06259986311651
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 76.12519972623302
+    },
+    {
+      "osm_way_id": 254244754,
+      "name": "Unnamed",
+      "source_geometry_length_m": 291.7265139643385,
+      "actual_used_m_by_pair": {
+        "6": 75.74407395079481
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 75.74407395079481
+    },
+    {
+      "osm_way_id": 973204267,
+      "name": "Unnamed",
+      "source_geometry_length_m": 48.153702242883185,
+      "actual_used_m_by_pair": {
+        "2": 37.117650045173995,
+        "3": 37.117650045173995
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 74.23530009034799
+    },
+    {
+      "osm_way_id": 409860283,
+      "name": "Unnamed",
+      "source_geometry_length_m": 158.93328479141232,
+      "actual_used_m_by_pair": {
+        "4": 74.01028066858208
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 74.01028066858208
+    },
+    {
+      "osm_way_id": 382042511,
+      "name": "Unnamed",
+      "source_geometry_length_m": 68.81781695216296,
+      "actual_used_m_by_pair": {
+        "0": 24.403343384081264,
+        "3": 24.403343384081264,
+        "5": 24.403343384081268
+      },
+      "affected_pairs": 3,
+      "total_traversed_m": 73.2100301522438
+    },
+    {
+      "osm_way_id": 484081124,
+      "name": "Unnamed",
+      "source_geometry_length_m": 72.0984219856104,
+      "actual_used_m_by_pair": {
+        "6": 72.0984219856104
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 72.0984219856104
+    },
+    {
+      "osm_way_id": 614559000,
+      "name": "Unnamed",
+      "source_geometry_length_m": 60.54165563753286,
+      "actual_used_m_by_pair": {
+        "1": 35.96779895547486,
+        "2": 35.96779895547486
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 71.93559791094972
+    },
+    {
+      "osm_way_id": 260461299,
+      "name": "Unnamed",
+      "source_geometry_length_m": 53.88637012584396,
+      "actual_used_m_by_pair": {
+        "1": 23.62211427422378,
+        "4": 23.62211427422378,
+        "7": 23.62211427422378
+      },
+      "affected_pairs": 3,
+      "total_traversed_m": 70.86634282267134
+    },
+    {
+      "osm_way_id": 1156477610,
+      "name": "Unnamed",
+      "source_geometry_length_m": 22.536017783219773,
+      "actual_used_m_by_pair": {
+        "3": 22.536017783219773,
+        "5": 22.536017783219773,
+        "6": 22.536017783219773
+      },
+      "affected_pairs": 3,
+      "total_traversed_m": 67.60805334965931
+    },
+    {
+      "osm_way_id": 1301269962,
+      "name": "Unnamed",
+      "source_geometry_length_m": 143.35339995703808,
+      "actual_used_m_by_pair": {
+        "6": 61.23694806863578
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 61.23694806863578
+    },
+    {
+      "osm_way_id": 274572542,
+      "name": "Al Khaleej Al Tejari 1 Street",
+      "source_geometry_length_m": 30.303398316471352,
+      "actual_used_m_by_pair": {
+        "3": 30.40339701876817,
+        "5": 30.40339701876817
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 60.80679403753634
+    },
+    {
+      "osm_way_id": 254362268,
+      "name": "Al A'amal Street",
+      "source_geometry_length_m": 796.9770949358124,
+      "actual_used_m_by_pair": {
+        "1": 29.876019728171322,
+        "2": 29.876019728171322
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 59.752039456342644
+    },
+    {
+      "osm_way_id": 495953111,
+      "name": "Unnamed",
+      "source_geometry_length_m": 150.4589259074059,
+      "actual_used_m_by_pair": {
+        "3": 56.76346970427668
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 56.76346970427668
+    },
+    {
+      "osm_way_id": 260461296,
+      "name": "Unnamed",
+      "source_geometry_length_m": 18.726216030951992,
+      "actual_used_m_by_pair": {
+        "1": 18.28806946362605,
+        "4": 18.28806946362605,
+        "7": 18.28806946362605
+      },
+      "affected_pairs": 3,
+      "total_traversed_m": 54.864208390878154
+    },
+    {
+      "osm_way_id": 1070349084,
+      "name": "Unnamed",
+      "source_geometry_length_m": 51.77227724616502,
+      "actual_used_m_by_pair": {
+        "6": 51.77227724616502
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 51.77227724616502
+    },
+    {
+      "osm_way_id": 496994618,
+      "name": "Unnamed",
+      "source_geometry_length_m": 146.04766702245232,
+      "actual_used_m_by_pair": {
+        "6": 51.45809780656305
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 51.45809780656305
+    },
+    {
+      "osm_way_id": 484101112,
+      "name": "Unnamed",
+      "source_geometry_length_m": 142.76008993265663,
+      "actual_used_m_by_pair": {
+        "0": 51.43991652210488
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 51.43991652210488
+    },
+    {
+      "osm_way_id": 981232530,
+      "name": "Unnamed",
+      "source_geometry_length_m": 120.01832130334216,
+      "actual_used_m_by_pair": {
+        "6": 48.14479638279575
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 48.14479638279575
+    },
+    {
+      "osm_way_id": 483730644,
+      "name": "Al A'amal Street",
+      "source_geometry_length_m": 45.84979470095333,
+      "actual_used_m_by_pair": {
+        "4": 45.94979404738338
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 45.94979404738338
+    },
+    {
+      "osm_way_id": 321648743,
+      "name": "Al Asayel Street",
+      "source_geometry_length_m": 124.92811384706715,
+      "actual_used_m_by_pair": {
+        "1": 15.304699574310497,
+        "4": 15.304699574310497,
+        "7": 15.304699574310497
+      },
+      "affected_pairs": 3,
+      "total_traversed_m": 45.91409872293149
+    },
+    {
+      "osm_way_id": 1530374499,
+      "name": "Marasi Drive",
+      "source_geometry_length_m": 35.92375725982626,
+      "actual_used_m_by_pair": {
+        "1": 22.68286467205311,
+        "2": 22.68286467205311
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 45.36572934410622
+    },
+    {
+      "osm_way_id": 382055250,
+      "name": "Unnamed",
+      "source_geometry_length_m": 44.59308270313121,
+      "actual_used_m_by_pair": {
+        "0": 44.59308270313121
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 44.59308270313121
+    },
+    {
+      "osm_way_id": 981022910,
+      "name": "Unnamed",
+      "source_geometry_length_m": 44.001009641625,
+      "actual_used_m_by_pair": {
+        "0": 44.00100964162499
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 44.00100964162499
+    },
+    {
+      "osm_way_id": 1066369693,
+      "name": "Canal Walk",
+      "source_geometry_length_m": 1508.246927389819,
+      "actual_used_m_by_pair": {
+        "3": 20.18348770018643,
+        "5": 20.18348770018643
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 40.36697540037286
+    },
+    {
+      "osm_way_id": 483730642,
+      "name": "Al A'amal Street",
+      "source_geometry_length_m": 38.82039426319225,
+      "actual_used_m_by_pair": {
+        "4": 39.020391287854494
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 39.020391287854494
+    },
+    {
+      "osm_way_id": 1454180959,
+      "name": "Unnamed",
+      "source_geometry_length_m": 38.190885638439504,
+      "actual_used_m_by_pair": {
+        "6": 38.190885638439504
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 38.190885638439504
+    },
+    {
+      "osm_way_id": 1088743339,
+      "name": "Unnamed",
+      "source_geometry_length_m": 37.71220984018269,
+      "actual_used_m_by_pair": {
+        "6": 37.71220984018268
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 37.71220984018268
+    },
+    {
+      "osm_way_id": 484081116,
+      "name": "Al A'amal Street",
+      "source_geometry_length_m": 148.40809376187707,
+      "actual_used_m_by_pair": {
+        "6": 33.053900312410654
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 33.053900312410654
+    },
+    {
+      "osm_way_id": 1530374502,
+      "name": "Marasi Drive",
+      "source_geometry_length_m": 14.380183059671081,
+      "actual_used_m_by_pair": {
+        "1": 14.380183059671081,
+        "2": 14.380183059671081
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 28.760366119342162
+    },
+    {
+      "osm_way_id": 1156476387,
+      "name": "Unnamed",
+      "source_geometry_length_m": 14.168850368754832,
+      "actual_used_m_by_pair": {
+        "3": 14.268732089989378,
+        "5": 14.268732089989378
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 28.537464179978755
+    },
+    {
+      "osm_way_id": 981232552,
+      "name": "Unnamed",
+      "source_geometry_length_m": 204.60440193736852,
+      "actual_used_m_by_pair": {
+        "6": 27.78708272533349
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 27.78708272533349
+    },
+    {
+      "osm_way_id": 474131739,
+      "name": "Dubai Water Canal 1 Street",
+      "source_geometry_length_m": 280.8794925794193,
+      "actual_used_m_by_pair": {
+        "6": 27.54893277883479
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 27.54893277883479
+    },
+    {
+      "osm_way_id": 829790133,
+      "name": "Unnamed",
+      "source_geometry_length_m": 1020.5533904279768,
+      "actual_used_m_by_pair": {
+        "4": 26.418332988666577
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 26.418332988666577
+    },
+    {
+      "osm_way_id": 382042542,
+      "name": "Al Khaleej Al Tejari 1 Street",
+      "source_geometry_length_m": 13.039160233153936,
+      "actual_used_m_by_pair": {
+        "3": 13.039160233153936,
+        "5": 13.039160233153936
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 26.078320466307872
+    },
+    {
+      "osm_way_id": 254244743,
+      "name": "Unnamed",
+      "source_geometry_length_m": 22.84547623912558,
+      "actual_used_m_by_pair": {
+        "6": 22.84547623912558
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 22.84547623912558
+    },
+    {
+      "osm_way_id": 699977949,
+      "name": "Unnamed",
+      "source_geometry_length_m": 21.746840156727,
+      "actual_used_m_by_pair": {
+        "0": 21.746840156727
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 21.746840156727
+    },
+    {
+      "osm_way_id": 496994604,
+      "name": "Unnamed",
+      "source_geometry_length_m": 21.144083294510914,
+      "actual_used_m_by_pair": {
+        "6": 21.144083294510914
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 21.144083294510914
+    },
+    {
+      "osm_way_id": 1088743342,
+      "name": "Unnamed",
+      "source_geometry_length_m": 20.060318955767872,
+      "actual_used_m_by_pair": {
+        "6": 20.060318955767872
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 20.060318955767872
+    },
+    {
+      "osm_way_id": 1528427990,
+      "name": "Unnamed",
+      "source_geometry_length_m": 144.48335508294122,
+      "actual_used_m_by_pair": {
+        "3": 19.804046944068418
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 19.804046944068418
+    },
+    {
+      "osm_way_id": 1530629894,
+      "name": "Unnamed",
+      "source_geometry_length_m": 9.834306509789723,
+      "actual_used_m_by_pair": {
+        "2": 9.834306509789723,
+        "3": 9.834306509789723
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 19.668613019579446
+    },
+    {
+      "osm_way_id": 1088743340,
+      "name": "Unnamed",
+      "source_geometry_length_m": 18.542315004405843,
+      "actual_used_m_by_pair": {
+        "6": 18.542315004405843
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 18.542315004405843
+    },
+    {
+      "osm_way_id": 1530629895,
+      "name": "Unnamed",
+      "source_geometry_length_m": 9.092540582111049,
+      "actual_used_m_by_pair": {
+        "2": 9.092540582111049,
+        "3": 9.092540582111049
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 18.185081164222098
+    },
+    {
+      "osm_way_id": 1454180952,
+      "name": "Unnamed",
+      "source_geometry_length_m": 17.64696688515841,
+      "actual_used_m_by_pair": {
+        "6": 17.746964510491807
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 17.746964510491807
+    },
+    {
+      "osm_way_id": 613151780,
+      "name": "Al A'amal Street",
+      "source_geometry_length_m": 15.074764087482638,
+      "actual_used_m_by_pair": {
+        "4": 15.274666953578354
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 15.274666953578354
+    },
+    {
+      "osm_way_id": 1352271242,
+      "name": "Unnamed",
+      "source_geometry_length_m": 293.1254541838035,
+      "actual_used_m_by_pair": {
+        "3": 6.481341796711387,
+        "5": 6.481341796711387
+      },
+      "affected_pairs": 2,
+      "total_traversed_m": 12.962683593422774
+    },
+    {
+      "osm_way_id": 496994617,
+      "name": "Unnamed",
+      "source_geometry_length_m": 10.977374718679995,
+      "actual_used_m_by_pair": {
+        "6": 10.977374718679995
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 10.977374718679995
+    },
+    {
+      "osm_way_id": 1527772958,
+      "name": "Unnamed",
+      "source_geometry_length_m": 10.959623691127824,
+      "actual_used_m_by_pair": {
+        "6": 10.959623691127824
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 10.959623691127824
+    },
+    {
+      "osm_way_id": 80529434,
+      "name": "Unnamed",
+      "source_geometry_length_m": 585.1770189500706,
+      "actual_used_m_by_pair": {
+        "0": 9.01116893312478
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 9.01116893312478
+    },
+    {
+      "osm_way_id": 1301269960,
+      "name": "Unnamed",
+      "source_geometry_length_m": 6.800198250480112,
+      "actual_used_m_by_pair": {
+        "6": 6.800198250480112
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 6.800198250480112
+    },
+    {
+      "osm_way_id": 1096663541,
+      "name": "Unnamed",
+      "source_geometry_length_m": 92.16314558335735,
+      "actual_used_m_by_pair": {
+        "0": 5.075098627442932
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 5.075098627442932
+    },
+    {
+      "osm_way_id": 1088458062,
+      "name": "Unnamed",
+      "source_geometry_length_m": 4.265685578613416,
+      "actual_used_m_by_pair": {
+        "6": 4.265685578613416
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 4.265685578613416
+    },
+    {
+      "osm_way_id": 693359236,
+      "name": "Unnamed",
+      "source_geometry_length_m": 70.18228532701188,
+      "actual_used_m_by_pair": {
+        "6": 3.156047735479873
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 3.156047735479873
+    },
+    {
+      "osm_way_id": 1454180957,
+      "name": "Unnamed",
+      "source_geometry_length_m": 22.796818832388695,
+      "actual_used_m_by_pair": {
+        "6": 2.635336481669034
+      },
+      "affected_pairs": 1,
+      "total_traversed_m": 2.635336481669034
+    }
+  ],
+  "uncertainty_model": "Declared 1000m ceiling potential-influence envelopes, not guessed actual heights or predicted shadows.",
+  "checks": [
+    "Per-feature sampled union equals cached unknown influence outside modelled shade",
+    "Per-pair attributed sidewalk length does not exceed source-way length"
+  ],
+  "production_asset_changes": 0,
+  "shadow_cache_stats": {
+    "hits": 388,
+    "disk_hits": 3,
+    "computed": 0,
+    "compute_seconds": 0.0
+  }
+}

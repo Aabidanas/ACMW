@@ -11,6 +11,7 @@ A sunlight-focused walking-journey prototype for the full mapped Business Bay di
 - [Backend API](ShadeShift-Feasibility/BACKEND_API.md): endpoints, requests and responses.
 - [Teammate backend/data setup](ShadeShift-Feasibility/TEAM_BACKEND_SETUP.md): install the separate local data ZIP, verify it and test a fresh backend.
 - [Current uncertainty evaluation](ShadeShift-Feasibility/PARTIAL_EXPOSURE.md).
+- [Priority data-gap investigation](ShadeShift-Feasibility/DATA_GAP_INVESTIGATION.md): ranked building/podium, bridge/access and actual-used sidewalk review targets.
 - [District data audit](ShadeShift-Feasibility/DISTRICT_DATA_REPORT.md) and [source attribution/licences](ShadeShift-Feasibility/DATA_SOURCES.md).
 
 ## Architecture and intelligence
