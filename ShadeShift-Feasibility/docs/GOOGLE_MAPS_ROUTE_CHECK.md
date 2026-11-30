@@ -18,10 +18,10 @@ The numerical 3.69-minute sunlight reduction remains a model result, not a field
 
 ## Captured evidence
 
-- [P3 roadside](outputs/maps/google_maps_evidence/P3_south_jan2026.jpg)
-- [P3 local crossing](outputs/maps/google_maps_evidence/P3_crossing_jan2026.jpg)
-- [P4 forecourt](outputs/maps/google_maps_evidence/P4_forecourt_jan2023.jpg)
-- [P4 roadside](outputs/maps/google_maps_evidence/P4_roadside_jan2023.jpg)
-- [P5 approach](outputs/maps/google_maps_evidence/P5_approach_feb2026.jpg)
+- [P3 roadside](../outputs/maps/google_maps_evidence/P3_south_jan2026.jpg)
+- [P3 local crossing](../outputs/maps/google_maps_evidence/P3_crossing_jan2026.jpg)
+- [P4 forecourt](../outputs/maps/google_maps_evidence/P4_forecourt_jan2023.jpg)
+- [P4 roadside](../outputs/maps/google_maps_evidence/P4_roadside_jan2023.jpg)
+- [P5 approach](../outputs/maps/google_maps_evidence/P5_approach_feb2026.jpg)
 
-Exact observed Street View URLs are retained in [the JSON record](outputs/reports/google_maps_route_check.json). Screenshots retain Google attribution and capture dates. No Google map data was scraped or redistributed as a geographic dataset.
+Exact observed Street View URLs are retained in [the JSON record](../outputs/reports/google_maps_route_check.json). Screenshots retain Google attribution and capture dates. No Google map data was scraped or redistributed as a geographic dataset.

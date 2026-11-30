@@ -1,0 +1,42 @@
+{
+  "sample_http": 200,
+  "sample_runtime_s": 4.76,
+  "status": "trade_off_uncertain",
+  "recommendation_is_null": true,
+  "baseline": {
+    "walking_time_s": 807.5008458190314,
+    "partial_modelled_unshaded_time_s": 501.0171052016535,
+    "sun_outside_unknown_envelope_s": 38.293550916004875,
+    "height_unknown_time_s": 462.7235542856487,
+    "sun_time_bounds_s": {
+      "lower": 38.293550916004875,
+      "upper": 501.0171052016535
+    },
+    "unmodelled_path_time_s": 0.0,
+    "sidewalk_alignment_unverified_time_s": 761.3026567697593
+  },
+  "alternative": {
+    "walking_time_s": 834.9078494585654,
+    "partial_modelled_unshaded_time_s": 245.85795293481857,
+    "sun_outside_unknown_envelope_s": 40.29287295078286,
+    "height_unknown_time_s": 205.56507998403572,
+    "sun_time_bounds_s": {
+      "lower": 40.29287295078286,
+      "upper": 245.8579529348186
+    },
+    "unmodelled_path_time_s": 0.0,
+    "sidewalk_alignment_unverified_time_s": 774.3767034461375
+  },
+  "percentage": 50.928231714591135,
+  "candidate_invariants_passed": 9,
+  "low_sun": {
+    "http": 422,
+    "state": null,
+    "error": "unsupported_low_sun"
+  },
+  "night": {
+    "http": 200,
+    "state": "night",
+    "error": null
+  }
+}

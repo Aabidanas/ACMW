@@ -113,4 +113,4 @@ Primary assets: `data/processed/district/boundary.geojson`, `building_acquisitio
 
 OSM: © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright), live API snapshot collected November 30, 2026. Boundary is an OSM mapped administrative reference, not a certified government boundary. GBA: Zhu et al. (2025), [official split release](https://github.com/zhu-xlab/GlobalBuildingAtlas), reused cached `e055_n30_e060_n25` files; ODbL polygon component with CC BY-NC 4.0 LoD1 predicted heights. CRS verified as source EPSG:3857 then metric EPSG:32640. Mixed derived-database distribution implications remain unresolved; do not relicense these data as unrestricted code. Raw and processed datasets are Git-ignored. The manifest hashes actual asset contents; original small-area reports remain intact and clearly scoped.
 
-![District-wide coverage](outputs/maps/business_bay_district_coverage.png)
+![District-wide coverage](../outputs/maps/business_bay_district_coverage.png)

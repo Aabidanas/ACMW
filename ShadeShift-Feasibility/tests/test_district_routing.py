@@ -33,7 +33,8 @@ def test_disconnected_components_return_error(router):
     with pytest.raises(RoutingError,match='No connected'):router.route(coord(20),coord(310,50))
 def test_outside_and_far_snap_rejected(router):
     with pytest.raises(RoutingError,match='outside'):router.route(coord(500),coord(10))
-    with pytest.raises(RoutingError,match='No eligible'):router.route(coord(50,90),coord(10),max_snap_m=20)
+    with pytest.raises(RoutingError) as error:router.route(coord(50,90),coord(10),max_snap_m=20)
+    assert error.value.code=='no_nearby_path'
 def test_mapped_water_endpoint_rejected(router):
     router.water=box(325040,2787010,325060,2787030)
     with pytest.raises(RoutingError,match='mapped water'):router.route(coord(50,20),coord(10))
@@ -42,3 +43,41 @@ def test_edge_splitting_does_not_invent_reverse_oneway_path(router):
     router.edges=ox.graph_to_gdfs(router.graph,nodes=False)
     assert router.route(coord(5),coord(195))['distance_m']==pytest.approx(190,abs=.001)
     with pytest.raises(RoutingError,match='No connected'):router.route(coord(195),coord(5))
+
+def test_36_point_3_m_gap_routes_between_mapped_points_without_counting_connector(router):
+    r=router.route(coord(50,36.3),coord(190))
+    assert r['origin_access_point']['off_network_distance_m']==pytest.approx(36.3,abs=.001)
+    assert r['origin_access_point']['access_adjusted'] is True
+    assert r['distance_m']==pytest.approx(140,abs=.001)
+    assert r['origin_access_point']['last_metre_connection']=='unverified_not_included'
+
+def test_distant_points_need_explicit_suggested_access_selection(router):
+    with pytest.raises(RoutingError) as error:router.prepare(coord(50,90),coord(190),max_snap_m=50)
+    assert error.value.code=='no_nearby_path'
+    detail=error.value.details[0]
+    assert detail['endpoint']=='origin'
+    assert detail['suggested_access_point']['off_network_distance_m']==pytest.approx(90,abs=.001)
+
+def test_nearby_candidate_search_does_not_associate_across_water(router):
+    router.water=box(324900,2787005,325400,2787015)
+    with pytest.raises(RoutingError) as error:router.prepare(coord(50,20),coord(190))
+    assert error.value.code=='no_nearby_path'
+
+def test_point_on_mapped_bridge_is_not_rejected_as_open_water(router):
+    router.water=box(325040,2786998,325060,2787002)
+    for u,v in [(0,1),(1,0)]:
+        for edge in router.graph[u][v].values():edge['bridge']='yes'
+    router.edges=ox.graph_to_gdfs(router.graph,nodes=False)
+    assert router.route(coord(50),coord(190))['distance_m']==pytest.approx(140,abs=.001)
+
+def test_small_isolated_nearest_path_can_fall_back_to_nearby_connected_path(router):
+    G=router.graph
+    for i,(x,y) in enumerate([(325040,2787005),(325060,2787005)],10):G.add_node(i,x=x,y=y)
+    for u,v in [(10,11),(11,10)]:
+        line=LineString([(G.nodes[u]['x'],G.nodes[u]['y']),(G.nodes[v]['x'],G.nodes[v]['y'])])
+        G.add_edge(u,v,length=line.length,geometry=line,quality_flags='[]',exposure_supported=True,osmid=999)
+    router.edges=ox.graph_to_gdfs(G,nodes=False)
+    r=router.route(coord(50,6),coord(190))
+    assert r['origin_access_point']['selection']=='nearby_connected_mapped_point'
+    assert r['origin_access_point']['off_network_distance_m']==pytest.approx(6,abs=.001)
+    assert r['distance_m']==pytest.approx(140,abs=.001)

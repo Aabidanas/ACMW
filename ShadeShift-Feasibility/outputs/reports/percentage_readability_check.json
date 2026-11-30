@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-30",
+  "scope": "Computed route percentages, explanation, readability and planner flow",
+  "sample": {
+    "headline": "approximately51%less estimatedsun",
+    "duration_reduction_percent": 50.9,
+    "shortest_share_percent_rounded": 62,
+    "alternative_share_percent_rounded": 29,
+    "displayed_estimated_sun_minutes": [
+      8.4,
+      4.1
+    ],
+    "displayed_modelled_sun_minutes": [
+      0.6,
+      0.7
+    ],
+    "displayed_assumed_sun_minutes": [
+      7.7,
+      3.4
+    ],
+    "warning": "Point estimate mostly changes assumed sunlight due unknown heights; overlapping ranges keep recommendation uncertain"
+  },
+  "percentage_rules": [
+    "absolute sunlight-duration denominator, not reduction in routefractions",
+    "suppress for structuralunmodelled,missingorzero baseline",
+    "negativechanges show increase",
+    "infeasible states retain unavailableheadline"
+  ],
+  "validation": {
+    "frontend_tests_passed": 19,
+    "production_build": "passed",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        900,
+        900
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "desktop_planner_overflow_y": "visible",
+    "desktop_inner_scroll_px": 0,
+    "why_font_px": 14,
+    "arrival_plan": "12:00 earliest,12:30 deadline,0wait evaluated and retained no-recommendation uncertainty",
+    "horizontal_overflow": false,
+    "browser_console_errors": [],
+    "expanded_card_bottom": 1512.48,
+    "dial_top": 1564.48,
+    "finish_review": "pass at reviewed scope",
+    "detector_findings": []
+  },
+  "limits": [
+    "normal page scrolling may be needed on short screens or expanded details",
+    "no new field verification or backend/data changes",
+    "local source/build only; not pushed"
+  ]
+}

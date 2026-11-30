@@ -13,7 +13,7 @@ The ZIP contains seven required prepared assets, the existing structure-review f
 
 ## Participant 2: install and run on Windows
 
-Obtain the code from `https://github.com/Aabidanas/ACMW` and the two handoff files from Participant 1. Use the latest source version containing `scripts/handoff_data.py`. Install Python 3.12 if absent. Open PowerShell in the repository's `ShadeShift-Feasibility/` folder.
+Obtain the code from `https://github.com/Aabidanas/hah26-LaunchPad` and the two handoff files from Participant 1. Use the latest source version containing `scripts/handoff_data.py`. Install Python 3.12 if absent. Open PowerShell in the repository's `ShadeShift-Feasibility/` folder.
 
 Create your own environment once:
 

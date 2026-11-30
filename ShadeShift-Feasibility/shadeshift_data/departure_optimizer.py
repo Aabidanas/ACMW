@@ -17,10 +17,11 @@ def optimise_departure(engine,origin,destination,earliest_departure,arrival_dead
         times.append(current);current+=datetime.timedelta(seconds=step_seconds)
     if times[-1]<latest:times.append(latest)
     if len(times)>25:raise SunlightError('too_many_departures','At most 25 departure candidates; increase step or reduce the waiting window')
-    evaluated=[];earliest_baseline=None;best=None
+    evaluated=[];earliest_baseline=None;best=None;access={}
     for dt in times:
         try:
             result=engine.compare(origin,destination,dt,max_detour_seconds,deadline)
+            access={key:result[key] for key in ("origin_access_point","destination_access_point") if key in result}
             if dt==earliest:earliest_baseline=result.get('baseline')
             route=result.get('recommendation') or result.get('candidate_for_review')
             if route is None:evaluated.append(dict(departure=dt.isoformat(),status=result['status']));continue
@@ -33,4 +34,4 @@ def optimise_departure(engine,origin,destination,earliest_departure,arrival_dead
     if best and earliest_baseline and earliest_baseline.get('modelled_sun_time_s') is not None and best['route'].get('modelled_sun_time_s') is not None:reduction=earliest_baseline['modelled_sun_time_s']-best['route']['modelled_sun_time_s']
     uncertain=bool(best and (best['route']['unknown_time_s']>1e-6 or best['comparison_certainty']=='overlapping_model_conditioned_bounds'))
     if best and best['waiting_time_s']>0 and any(row.get('objective_lower',float('inf'))<=best['objective'] for row in evaluated if row['departure']!=best['departure']):uncertain=True
-    return dict(status=('departure_trade_off_uncertain' if uncertain else 'recommendation_found') if best else 'no_feasible_departure',earliest_departure=earliest.isoformat(),arrival_deadline=deadline.isoformat(),latest_evaluated_departure=latest.isoformat(),max_wait_seconds=max_wait_seconds,max_detour_seconds=max_detour_seconds,step_seconds=step_seconds,waiting_penalty=waiting_penalty,objective_definition='sun_time_bounds_s.upper + waiting_penalty * waiting_time_s',recommendation=None if uncertain else best,candidate_for_review=best if uncertain else None,earliest_shortest_baseline=earliest_baseline,modelled_sun_reduction_vs_earliest_shortest_s=reduction,departures=evaluated,search_scope='bounded evaluated departures/candidates; model-conditioned uncertainty remains explicit',runtime_s=time.perf_counter()-start)
+    return dict(**access,status=('departure_trade_off_uncertain' if uncertain else 'recommendation_found') if best else 'no_feasible_departure',earliest_departure=earliest.isoformat(),arrival_deadline=deadline.isoformat(),latest_evaluated_departure=latest.isoformat(),max_wait_seconds=max_wait_seconds,max_detour_seconds=max_detour_seconds,step_seconds=step_seconds,waiting_penalty=waiting_penalty,objective_definition='sun_time_bounds_s.upper + waiting_penalty * waiting_time_s',recommendation=None if uncertain else best,candidate_for_review=best if uncertain else None,earliest_shortest_baseline=earliest_baseline,modelled_sun_reduction_vs_earliest_shortest_s=reduction,departures=evaluated,search_scope='bounded evaluated departures/candidates; model-conditioned uncertainty remains explicit',runtime_s=time.perf_counter()-start)

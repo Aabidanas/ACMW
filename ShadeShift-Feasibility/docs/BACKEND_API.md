@@ -59,7 +59,7 @@ Paste this into `/api/routes/compare` in the documentation:
 }
 ```
 
-Optional `arrival_deadline` is another offset-aware ISO timestamp. API detour limits are 0–1,800 seconds; default 120. The `screening` graph includes flagged road-centre-line geometry. `mapped_paths` uses separately mapped pedestrian geometry and can return no path because coverage is fragmented. Snapping is bounded at 35 m and never invents last-metre connectors.
+Optional `arrival_deadline` is another offset-aware ISO timestamp. API detour limits are 0–1,800 seconds; default 120. The `screening` graph includes flagged road-centre-line geometry. `mapped_paths` uses separately mapped pedestrian geometry and can return no path because coverage is fragmented. Access association is bounded at 100 m, with explicit unverified gaps excluded from time/exposure. Up to six nearby candidates (within 25 m of the nearest eligible distance) are tried for connectivity. GPS accuracy remains limited to 35 m. See `ACCESS_ROUTING_FIX.md`; historical dataset metadata may still record the former 35 m policy.
 
 `result` retains the existing engine fields: `baseline`, `candidates`, `balanced`, `best_evaluated_candidate`, `mapped_geometry_preferred_alternative`, access points, route GeoJSON, duration, exposure fingerprints, height provenance, bounds, detour and certainty. These are not filtered into invented summaries. See [PARTIAL_EXPOSURE.md](PARTIAL_EXPOSURE.md) for exact exposure semantics.
 
@@ -117,3 +117,5 @@ A real Uvicorn server on `127.0.0.1:8000` also returned HTTP 200 for health, Swa
 ```
 
 Evidence: `outputs/reports/api_tests.xml`, `api_smoke_check.json`, `api_http_check.json`, `api_route_example.json`, `api_departure_example.json`, `api_shadow_example.json` and `api_openapi.json`. These are executed observations and retained examples, never production response fixtures. The next step is the map and journey controls using this API. The existing geometry, access and height-verification limitations remain.
+
+Access fields include `requested_coordinate`, `coordinate`, `off_network_distance_m`, `access_adjusted`, `selection`, `snap_limit_m` and `last_metre_connection`. Departure responses also retain these fields. For `no_nearby_path`, optional `error.details[]` contains `endpoint` and `suggested_access_point`; choosing that point requires an explicit user action. Suggestions are searched only within 250 m, within the boundary and without crossing mapped water.

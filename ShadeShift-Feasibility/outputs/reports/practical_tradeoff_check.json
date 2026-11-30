@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-01",
+  "rule": {
+    "minimum_saved_s": 60,
+    "minimum_reduction_pct": 15,
+    "saved_s_must_cover_extra_walking_s": true
+  },
+  "confidence": "separate from worthwhileness;low if >50%of either sunlight estimate is assumed because heights unknown",
+  "preserved": [
+    "structural unknowns",
+    "zero baseline handling",
+    "deadline/detour feasibility",
+    "backend nullrecommendations and certainty"
+  ],
+  "tests_passed": 21,
+  "build": "passed",
+  "real_sample": "Worth the extra walk \u00b7 estimated;4.3minestimatedsun saved for0.5minextra walk;lowconfidence",
+  "browser": {
+    "page_height": 720,
+    "results_bottom": 649.75,
+    "legend_bottom": 691,
+    "console_errors": []
+  },
+  "limits": "Preferenceheuristic only;no fieldverification,newdata,backend rankingchangeorGitHubpush"
+}

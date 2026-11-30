@@ -69,7 +69,7 @@ def create_app(data_dir=None, service_factory=DistrictService):
 
     @app.exception_handler(RoutingError)
     async def routing_error(request, exc):
-        return error(request, 422, exc.code, str(exc))
+        return error(request, 422, exc.code, str(exc), exc.details)
 
     @app.exception_handler(EngineBusy)
     async def busy(request, exc):

@@ -62,6 +62,19 @@ def test_coverage_contract_and_health_remain_available_while_busy(client, servic
     assert body['result']['coordinate_order'] == 'longitude,latitude'
     assert body['result']['boundary']['geometry']['type'] == 'Polygon'
     assert body['result']['limits']['max_departures'] == 25
+    assert body['result']['limits']['max_snap_m'] == 100
+    assert body['result']['limits']['max_location_accuracy_m'] == 35
+
+
+def test_access_suggestion_survives_http_error(client, service, monkeypatch):
+    from shadeshift_data.routing import RoutingError
+    details = [dict(endpoint='origin', suggested_access_point=dict(coordinate=[55.26, 25.19], off_network_distance_m=120))]
+    def unavailable(*args, **kwargs):
+        raise RoutingError('Choose a mapped access point', 'no_nearby_path', details)
+    monkeypatch.setattr(service.engines['screening'], 'compare', unavailable)
+    response = client.post('/api/routes/compare', json=journey())
+    assert response.status_code == 422
+    assert response.json()['error']['details'] == details
 
 
 @pytest.mark.parametrize('patch', [

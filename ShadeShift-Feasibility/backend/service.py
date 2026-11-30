@@ -61,7 +61,9 @@ class DistrictService:
             units={'distance': 'metres', 'duration': 'seconds', 'solar_angles': 'degrees'},
             supported_modes=['screening', 'mapped_paths'],
             limits=dict(max_detour_seconds=1800, max_wait_seconds=7200, max_departures=25,
-                        step_seconds=[60, 900], max_paths_per_strategy=3, max_snap_m=35,
+                        step_seconds=[60, 900], max_paths_per_strategy=3,
+                        max_snap_m=self.engines['screening'].router.default_max_snap_m,
+                        preferred_snap_m=35, max_location_accuracy_m=35,
                         min_solar_elevation_deg=self.shadows.minimum, shadow_bucket_seconds=self.shadows.bucket_seconds),
             structure_review=self.engines['screening'].structure_review,
             limitations=[

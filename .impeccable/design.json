@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T19:57:48.983629+00:00",
+  "title": "Design System: ShadeShift",
+  "extensions": {
+    "colorMeta": {
+      "forest": {
+        "role": "primary",
+        "displayName": "Atlas Forest",
+        "tonalRamp": [
+          "oklch(15% 0.06306 128.00)",
+          "oklch(26% 0.06306 128.00)",
+          "oklch(38% 0.06306 128.00)",
+          "oklch(49% 0.06306 128.00)",
+          "oklch(61% 0.06306 128.00)",
+          "oklch(72% 0.06306 128.00)",
+          "oklch(84% 0.06306 128.00)",
+          "oklch(95% 0.06306 128.00)"
+        ]
+      },
+      "deep": {
+        "role": "primary",
+        "displayName": "Deep Olive",
+        "tonalRamp": [
+          "oklch(15% 0.05096 134.78)",
+          "oklch(26% 0.05096 134.78)",
+          "oklch(38% 0.05096 134.78)",
+          "oklch(49% 0.05096 134.78)",
+          "oklch(61% 0.05096 134.78)",
+          "oklch(72% 0.05096 134.78)",
+          "oklch(84% 0.05096 134.78)",
+          "oklch(95% 0.05096 134.78)"
+        ]
+      },
+      "shade": {
+        "role": "primary",
+        "displayName": "Building Shade Green",
+        "tonalRamp": [
+          "oklch(15% 0.09392 138.56)",
+          "oklch(26% 0.09392 138.56)",
+          "oklch(38% 0.09392 138.56)",
+          "oklch(49% 0.09392 138.56)",
+          "oklch(61% 0.09392 138.56)",
+          "oklch(72% 0.09392 138.56)",
+          "oklch(84% 0.09392 138.56)",
+          "oklch(95% 0.09392 138.56)"
+        ]
+      },
+      "amber": {
+        "role": "secondary",
+        "displayName": "Sunlight Amber",
+        "tonalRamp": [
+          "oklch(15% 0.13292 78.23)",
+          "oklch(26% 0.13292 78.23)",
+          "oklch(38% 0.13292 78.23)",
+          "oklch(49% 0.13292 78.23)",
+          "oklch(61% 0.13292 78.23)",
+          "oklch(72% 0.13292 78.23)",
+          "oklch(84% 0.13292 78.23)",
+          "oklch(95% 0.13292 78.23)"
+        ]
+      },
+      "amber-dark": {
+        "role": "secondary",
+        "displayName": "Ochre Ink",
+        "tonalRamp": [
+          "oklch(15% 0.10534 72.80)",
+          "oklch(26% 0.10534 72.80)",
+          "oklch(38% 0.10534 72.80)",
+          "oklch(49% 0.10534 72.80)",
+          "oklch(61% 0.10534 72.80)",
+          "oklch(72% 0.10534 72.80)",
+          "oklch(84% 0.10534 72.80)",
+          "oklch(95% 0.10534 72.80)"
+        ]
+      },
+      "ivory": {
+        "role": "neutral",
+        "displayName": "Warm Ivory",
+        "tonalRamp": [
+          "oklch(15% 0.01476 80.71)",
+          "oklch(26% 0.01476 80.71)",
+          "oklch(38% 0.01476 80.71)",
+          "oklch(49% 0.01476 80.71)",
+          "oklch(61% 0.01476 80.71)",
+          "oklch(72% 0.01476 80.71)",
+          "oklch(84% 0.01476 80.71)",
+          "oklch(95% 0.01476 80.71)"
+        ]
+      },
+      "sand": {
+        "role": "neutral",
+        "displayName": "Sandstone",
+        "tonalRamp": [
+          "oklch(15% 0.03325 74.77)",
+          "oklch(26% 0.03325 74.77)",
+          "oklch(38% 0.03325 74.77)",
+          "oklch(49% 0.03325 74.77)",
+          "oklch(61% 0.03325 74.77)",
+          "oklch(72% 0.03325 74.77)",
+          "oklch(84% 0.03325 74.77)",
+          "oklch(95% 0.03325 74.77)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper Cream",
+        "tonalRamp": [
+          "oklch(15% 0.01141 84.58)",
+          "oklch(26% 0.01141 84.58)",
+          "oklch(38% 0.01141 84.58)",
+          "oklch(49% 0.01141 84.58)",
+          "oklch(61% 0.01141 84.58)",
+          "oklch(72% 0.01141 84.58)",
+          "oklch(84% 0.01141 84.58)",
+          "oklch(95% 0.01141 84.58)"
+        ]
+      },
+      "field": {
+        "role": "neutral",
+        "displayName": "Field Ivory",
+        "tonalRamp": [
+          "oklch(15% 0.00818 91.48)",
+          "oklch(26% 0.00818 91.48)",
+          "oklch(38% 0.00818 91.48)",
+          "oklch(49% 0.00818 91.48)",
+          "oklch(61% 0.00818 91.48)",
+          "oklch(72% 0.00818 91.48)",
+          "oklch(84% 0.00818 91.48)",
+          "oklch(95% 0.00818 91.48)"
+        ]
+      },
+      "grey": {
+        "role": "neutral",
+        "displayName": "Unknown Stone",
+        "tonalRamp": [
+          "oklch(15% 0.01259 101.54)",
+          "oklch(26% 0.01259 101.54)",
+          "oklch(38% 0.01259 101.54)",
+          "oklch(49% 0.01259 101.54)",
+          "oklch(61% 0.01259 101.54)",
+          "oklch(72% 0.01259 101.54)",
+          "oklch(84% 0.01259 101.54)",
+          "oklch(95% 0.01259 101.54)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Charcoal Olive",
+        "tonalRamp": [
+          "oklch(15% 0.01412 131.76)",
+          "oklch(26% 0.01412 131.76)",
+          "oklch(38% 0.01412 131.76)",
+          "oklch(49% 0.01412 131.76)",
+          "oklch(61% 0.01412 131.76)",
+          "oklch(72% 0.01412 131.76)",
+          "oklch(84% 0.01412 131.76)",
+          "oklch(95% 0.01412 131.76)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Quiet Olive Grey",
+        "tonalRamp": [
+          "oklch(15% 0.01948 125.58)",
+          "oklch(26% 0.01948 125.58)",
+          "oklch(38% 0.01948 125.58)",
+          "oklch(49% 0.01948 125.58)",
+          "oklch(61% 0.01948 125.58)",
+          "oklch(72% 0.01948 125.58)",
+          "oklch(84% 0.01948 125.58)",
+          "oklch(95% 0.01948 125.58)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Paper Edge",
+        "tonalRamp": [
+          "oklch(15% 0.02174 85.95)",
+          "oklch(26% 0.02174 85.95)",
+          "oklch(38% 0.02174 85.95)",
+          "oklch(49% 0.02174 85.95)",
+          "oklch(61% 0.02174 85.95)",
+          "oklch(72% 0.02174 85.95)",
+          "oklch(84% 0.02174 85.95)",
+          "oklch(95% 0.02174 85.95)"
+        ]
+      },
+      "map-wash": {
+        "role": "neutral",
+        "displayName": "Map Parchment",
+        "tonalRamp": [
+          "oklch(15% 0.029 77)",
+          "oklch(26% 0.029 77)",
+          "oklch(38% 0.029 77)",
+          "oklch(49% 0.029 77)",
+          "oklch(61% 0.029 77)",
+          "oklch(72% 0.029 77)",
+          "oklch(84% 0.029 77)",
+          "oklch(95% 0.029 77)"
+        ]
+      },
+      "floating-surface": {
+        "role": "neutral",
+        "displayName": "Translucent Parchment",
+        "tonalRamp": [
+          "oklch(15% 0.022 77 / 0.91)",
+          "oklch(26% 0.022 77 / 0.91)",
+          "oklch(38% 0.022 77 / 0.91)",
+          "oklch(49% 0.022 77 / 0.91)",
+          "oklch(61% 0.022 77 / 0.91)",
+          "oklch(72% 0.022 77 / 0.91)",
+          "oklch(84% 0.022 77 / 0.91)",
+          "oklch(95% 0.022 77 / 0.91)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Responsive homepage headline."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Pilot narrative section heading."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Journey planner title."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Narrative paragraph role; controls use denser scales."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Spaced short section captions."
+      },
+      "explorer-heading": {
+        "displayName": "Explorer heading",
+        "purpose": "Newsreader planner heading; homepage keeps Manrope."
+      },
+      "explorer-action": {
+        "displayName": "Explorer primary action",
+        "purpose": "Find my route only; other controls keep Manrope."
+      },
+      "explorer-verdict": {
+        "displayName": "Explorer verdict",
+        "purpose": "Computed estimated sunlight-duration comparison or honest fallback status; 34px desktop, 32px mobile."
+      }
+    },
+    "shadows": [
+      {
+        "name": "paper-elevation",
+        "value": "0 12px 32px #53452c16",
+        "purpose": "Paper cards and over-map controls."
+      },
+      {
+        "name": "primary-hover",
+        "value": "0 4px 14px #35451f20",
+        "purpose": "Pill action hover."
+      },
+      {
+        "name": "dialog-elevation",
+        "value": "0 20px 80px #24351a33",
+        "purpose": "Explanation dialog."
+      },
+      {
+        "name": "explorer-floating",
+        "value": "0 18px 48px #725b3520",
+        "purpose": "Explorer planner, outcome and time scrubber."
+      }
+    ],
+    "motion": [
+      {
+        "name": "button-state",
+        "value": "background-color .18s ease-out, color .18s ease-out, box-shadow .18s ease-out",
+        "purpose": "Button states; disabled under reduced motion."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "none",
+        "purpose": "Remove animations, transitions and smooth scrolling when requested."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile-max",
+        "value": "720px"
+      },
+      {
+        "name": "compact-tablet-max",
+        "value": "980px"
+      },
+      {
+        "name": "legacy-map-compact-max",
+        "value": "1050px"
+      },
+      {
+        "name": "compact-desktop-max",
+        "value": "1200px"
+      },
+      {
+        "name": "legacy-map-wide-min",
+        "value": "1550px"
+      },
+      {
+        "name": "wide-min",
+        "value": "1650px"
+      },
+      {
+        "name": "explorer-compact-max",
+        "value": "1100px"
+      },
+      {
+        "name": "explorer-stack-max",
+        "value": "1000px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Homepage route exploration action.",
+      "html": "<button class=\"ds-primary\">Explore Routes <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" aria-hidden=\"true\"><path d=\"M4 12h15m-6-6 6 6-6 6\"/></svg></button>",
+      "css": ".ds-primary{font:700 14px Manrope,\"Segoe UI\",sans-serif;background:var(--forest,#35451f);color:var(--paper,#fcf8f0);border:0;border-radius:100px;min-height:48px;padding:13px 24px;display:inline-flex;align-items:center;justify-content:center;gap:22px;cursor:pointer;transition:background-color .18s ease-out,color .18s ease-out,box-shadow .18s ease-out}.ds-primary:hover{background:var(--deep,#24351a);box-shadow:0 4px 14px #35451f20}.ds-primary:focus-visible{outline:3px solid var(--amber-dark,#95651b);outline-offset:4px}.ds-primary:disabled{opacity:.6;cursor:default}@media(prefers-reduced-motion:reduce){.ds-primary{transition:none}}"
+    },
+    {
+      "name": "Secondary Action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Outlined supporting homepage action.",
+      "html": "<button class=\"ds-secondary\">See How It Works</button>",
+      "css": ".ds-secondary{font:400 14px Manrope,\"Segoe UI\",sans-serif;min-height:48px;padding:12px 21px;background:var(--ivory,#f7f1e7);color:var(--ink,#20241d);border:1px solid #7f866d;border-radius:100px;cursor:pointer;transition:background-color .18s ease-out}.ds-secondary:hover{background:var(--sand,#e8d8c3)}.ds-secondary:focus-visible{outline:3px solid var(--amber-dark,#95651b);outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-secondary{transition:none}}"
+    },
+    {
+      "name": "Find Route",
+      "kind": "button",
+      "refersTo": "button-find",
+      "description": "Explorer full-width serif submission; homepage actions remain Manrope.",
+      "html": "<button class=\"ds-find\">Find my route</button>",
+      "css": ".ds-find{width:100%;min-height:52px;padding:14px;border:0;border-radius:40px;background:linear-gradient(105deg,#65723e,#46552a);color:#f5f4ec;font:550 24px Newsreader,Georgia,serif;box-shadow:0 7px 20px #6b683f15;cursor:pointer;transition:background-color .18s ease-out,color .18s ease-out,box-shadow .18s ease-out}.ds-find:hover:not(:disabled){background:#3f4f25}.ds-find:focus-visible{outline:3px solid var(--amber-dark,#95651b);outline-offset:4px}.ds-find:disabled{opacity:.6;cursor:default}@media(max-width:720px){.ds-find{font-size:25px}}@media(prefers-reduced-motion:reduce){.ds-find{transition:none}}"
+    },
+    {
+      "name": "Time Field",
+      "kind": "input",
+      "refersTo": "time-field",
+      "description": "Explorer labelled native time control.",
+      "html": "<label class=\"ds-time\">Departure<input type=\"time\" value=\"12:00\" aria-label=\"Departure time\"/></label>",
+      "css": ".ds-time{display:flex;flex-direction:column;gap:8px;font:400 11px Manrope,\"Segoe UI\",sans-serif;color:var(--muted,#64695d)}.ds-time input{min-height:42px;padding:10px 8px;border:1px solid #d8c7ad;border-radius:9px;background:#fff9efb8;color:var(--ink,#20241d);font:400 12px Manrope,\"Segoe UI\",sans-serif;caret-color:var(--forest,#35451f)}.ds-time input:focus-visible{outline:3px solid var(--amber-dark,#95651b);outline-offset:4px}@media(max-width:720px){.ds-time{font-size:13px}.ds-time input{font-size:16px;min-height:46px}}"
+    },
+    {
+      "name": "Main Navigation",
+      "kind": "nav",
+      "description": "Plain links with an underline marking the active homepage.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main navigation\"><a href=\"#home\" aria-current=\"page\">Home</a><button type=\"button\">How It Works</button><a href=\"#urban-impact\">Urban Impact</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:48px;font:400 14px Manrope,\"Segoe UI\",sans-serif;color:var(--ink,#20241d)}.ds-nav a,.ds-nav button{font:inherit;color:inherit;padding:14px 0;background:none;border:0;text-decoration:none;position:relative;cursor:pointer}.ds-nav [aria-current=page]:after{content:\"\";height:2px;position:absolute;bottom:6px;left:0;right:0;background:var(--forest,#35451f)}.ds-nav a:hover,.ds-nav button:hover{color:var(--shade,#426b35)}.ds-nav a:focus-visible{outline:3px solid var(--amber-dark,#95651b);outline-offset:4px}.ds-nav button:focus-visible{outline:3px solid var(--amber-dark,#95651b);outline-offset:4px}@media(max-width:1200px){.ds-nav{gap:28px}}@media(max-width:720px){.ds-nav{display:none}}"
+    },
+    {
+      "name": "Uncertain Result Badge",
+      "kind": "chip",
+      "description": "Explorer floating outcome status; explicit uncertainty remains visible.",
+      "html": "<span class=\"ds-badge\">No route recommendation</span>",
+      "css": ".ds-badge{display:inline-block;background:none;color:var(--amber-dark,#95651b);font:600 11px Manrope,\"Segoe UI\",sans-serif;padding:0;margin-bottom:8px}"
+    },
+    {
+      "name": "Sample Comparison Card",
+      "kind": "card",
+      "refersTo": "sample-card",
+      "description": "Calculated values and an explicit uncertainty statement.",
+      "html": "<section class=\"ds-card\"><span class=\"ds-caption\">CALCULATED SAMPLE</span><h2>Shade benefit uncertain.</h2><p>Sunlight ranges overlap. No clear shade advantage is established.</p></section>",
+      "css": ".ds-card{max-width:320px;padding:23px 22px 15px;background:var(--paper,#fcf8f0);color:var(--ink,#20241d);border-radius:var(--radius,14px);box-shadow:var(--elevation,0 12px 32px #53452c16);font-family:Manrope,\"Segoe UI\",sans-serif}.ds-caption{font-size:9px;color:var(--muted,#64695d);letter-spacing:.1em;font-weight:700}.ds-card h2{font-size:25px;line-height:1.25;letter-spacing:-.035em;font-weight:750;margin:14px 0 12px;color:var(--forest,#35451f)}.ds-card p{font-size:11px;line-height:1.7;color:var(--muted,#64695d);margin:12px 0 3px}"
+    },
+    {
+      "name": "Journey Fingerprint",
+      "kind": "custom",
+      "description": "Patterned exposure vocabulary; snippet demonstrates categories, not a measured route.",
+      "html": "<div class=\"ds-fingerprint\" role=\"img\" aria-label=\"Exposure style key, not journey data: modelled sun, assumed sun, shade, unmodelled, night\"><span class=\"ds-sun\"></span><span class=\"ds-assumed\"></span><span class=\"ds-shade\"></span><span class=\"ds-unknown\"></span><span class=\"ds-night\"></span></div><p class=\"ds-legend\">Modelled sun \u00b7 Assumed sun \u00b7 Shade \u00b7 Unmodelled \u00b7 Night</p>",
+      "css": ".ds-fingerprint{height:22px;border-radius:50px;overflow:hidden;display:flex;background:#e9ebe3}.ds-fingerprint span{flex:1}.ds-sun{background:var(--amber,#f0b653)}.ds-assumed{background:repeating-linear-gradient(135deg,var(--amber,#f0b653) 0 4px,#b17b2c 4px 5px)}.ds-shade{background:#8f9c80}.ds-unknown{background:repeating-linear-gradient(135deg,#d6d4c9 0 3px,#969c8c 3px 4px)}.ds-night{background:var(--deep,#24351a)}.ds-legend{font:400 10px Manrope,\"Segoe UI\",sans-serif;color:var(--muted,#64695d);line-height:1.5}"
+    },
+    {
+      "name": "Sun Time Slider",
+      "kind": "custom",
+      "description": "Warm time scrubber with a labelled selected UAE time.",
+      "html": "<label class=\"ds-slider\"><span>Move through the day <output>12:00 UAE</output></span><input type=\"range\" min=\"360\" max=\"1080\" step=\"15\" value=\"720\" aria-label=\"Sample journey time\"/><span class=\"ds-ticks\">6 AM <span>12 PM</span> 6 PM</span></label>",
+      "css": ".ds-slider{display:block;padding:14px 22px 12px;border-radius:var(--radius,14px);background:var(--paper,#fcf8f0);box-shadow:var(--elevation,0 12px 32px #53452c16);font:400 10px Manrope,\"Segoe UI\",sans-serif;color:var(--muted,#64695d)}.ds-slider>span{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px}.ds-slider output{font-size:14px;font-weight:750;color:var(--forest,#35451f);font-variant-numeric:tabular-nums}.ds-slider input{appearance:none;width:100%;height:5px;margin:4px 0;background:linear-gradient(90deg,#f3d8a3,#edac41 50%,#d8c0a1);border-radius:5px;cursor:pointer}.ds-slider input::-webkit-slider-thumb{appearance:none;width:22px;height:22px;border-radius:50%;border:4px solid var(--paper,#fcf8f0);background:var(--amber,#f0b653);box-shadow:0 2px 8px #ac742f55}.ds-slider input::-moz-range-thumb{width:16px;height:16px;border-radius:50%;border:4px solid var(--paper,#fcf8f0);background:var(--amber,#f0b653)}.ds-slider input:focus-visible{outline:3px solid var(--amber-dark,#95651b);outline-offset:4px}.ds-slider .ds-ticks{margin-top:9px;font-size:9px;margin-bottom:0}"
+    },
+    {
+      "name": "Floating Outcome",
+      "kind": "card",
+      "description": "Flowing explorer parchment outcome with visible uncertainty and readable native explanation disclosures; no fabricated measurements.",
+      "html": "<section class=\"ds-outcome\"><p class=\"ds-verdict\">Shade benefit<br/><em>remains uncertain.</em></p><p class=\"ds-status\">No route recommendation</p><p class=\"ds-caveat\">Includes assumed sunlight. The shade advantage remains uncertain.</p><details class=\"ds-details\"><summary>Why this percentage?</summary><p>The headline compares estimated sunlight durations under the assumed-sun rule. Each route\u2019s sunlight share uses its own walking duration.</p><p class=\"ds-formula\">(Shortest sunlight \u2212 alternative sunlight) \u00f7 shortest sunlight \u00d7 100</p><p>Calculated results retain modelled, assumed and total sunlight durations, ranges and unverified access. Overlapping ranges do not establish a guaranteed shade benefit.</p></details><details class=\"ds-details\"><summary>Exposure &amp; route details</summary><p>Sunlight ranges and model limits remain attached to each calculated route.</p></details></section>",
+      "css": ".ds-outcome{max-width:380px;padding:22px 24px;border-radius:25px;border:1px solid #fffaf0df;background:linear-gradient(125deg,#fff8edeb,#faedddde);backdrop-filter:blur(10px);box-shadow:var(--panel-shadow,0 18px 48px #725b3520);overflow:visible;font:400 14px/1.75 Manrope,\"Segoe UI\",sans-serif;color:var(--ink,#20241d)}.ds-verdict{background:#dfe2c6a8;border-radius:18px;padding:19px 18px;margin:16px -6px 12px;font:400 34px/1.1 Newsreader,Georgia,serif;letter-spacing:-.02em;color:#303c20}.ds-verdict em{font-style:normal}.ds-status{color:var(--amber-dark,#95651b);font-size:13px;line-height:1.6;margin:0 0 8px}.ds-caveat{font-size:13px;line-height:1.7;color:#4e5940;margin:4px 0 15px}.ds-details{margin-top:12px;border-top:1px solid #ddd2bc;padding-top:7px}.ds-details summary{display:list-item;cursor:pointer;padding:10px 0;min-height:44px;font-size:14px;color:#3c4c2c}.ds-details p{margin:10px 0 16px}.ds-formula{padding:12px;border-radius:8px;background:#e4e5cf;font-size:13px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}.ds-details summary:hover{color:var(--forest,#35451f)}.ds-details summary:focus-visible{outline:3px solid var(--amber-dark,#95651b);outline-offset:4px}@media(max-width:720px){.ds-outcome{padding:21px;backdrop-filter:none}.ds-verdict{font-size:32px}}"
+    }
+  ],
+  "narrative": "---\nname: ShadeShift\ndescription: A warm architectural atlas for sunlight-aware walking in Business Bay.\ncolors:\n  forest: \"#35451f\"\n  deep: \"#24351a\"\n  shade: \"#426b35\"\n  amber: \"#f0b653\"\n  amber-dark: \"#95651b\"\n  ivory: \"#f7f1e7\"\n  sand: \"#e8d8c3\"\n  paper: \"#fcf8f0\"\n  field: \"#fffdf7\"\n  grey: \"#b8b7ae\"\n  ink: \"#20241d\"\n  muted: \"#64695d\"\n  line: \"#d9d2c3\"\n  map-wash: \"#f3e6d3\"\n  floating-surface: \"#fcf3e6e8\"\ntypography:\n  display:\n    fontFamily: \"Manrope, 'Segoe UI', sans-serif\"\n    fontSize: \"clamp(38px, 3.7vw, 65px)\"\n    fontWeight: 600\n    lineHeight: 1.12\n    letterSpacing: \"-0.04em\"\n  headline:\n    fontFamily: \"Manrope, 'Segoe UI', sans-serif\"\n    fontSize: \"42px\"\n    fontWeight: 550\n    lineHeight: 1.15\n    letterSpacing: \"-0.04em\"\n  title:\n    fontFamily: \"Manrope, 'Segoe UI', sans-serif\"\n    fontSize: \"32px\"\n    fontWeight: 600\n    lineHeight: 1.2\n    letterSpacing: \"-0.04em\"\n  explorer-heading:\n    fontFamily: \"Newsreader, Georgia, serif\"\n    fontSize: \"40px\"\n    fontWeight: 500\n    lineHeight: 1.05\n    letterSpacing: \"-0.03em\"\n  explorer-action:\n    fontFamily: \"Newsreader, Georgia, serif\"\n    fontSize: \"24px\"\n    fontWeight: 550\n  explorer-verdict:\n    fontFamily: \"Newsreader, Georgia, serif\"\n    fontSize: \"34px\"\n    lineHeight: 1.1\n    letterSpacing: \"-0.02em\"\n  body:\n    fontFamily: \"Manrope, 'Segoe UI', sans-serif\"\n    fontSize: \"15px\"\n    lineHeight: 1.85\n  label:\n    fontFamily: \"Manrope, 'Segoe UI', sans-serif\"\n    fontSize: \"10px\"\n    fontWeight: 700\n    letterSpacing: \"0.16em\"\nrounded:\n  field: \"7px\"\n  action: \"8px\"\n  places: \"12px\"\n  surface: \"14px\"\n  dialog: \"16px\"\n  pill: \"100px\"\n  explorer-action: \"40px\"\n  explorer-field: \"9px\"\n  explorer-outcome: \"25px\"\n  explorer-dial: \"26px\"\nspacing:\n  space-1: \"4px\"\n  space-2: \"8px\"\n  space-3: \"12px\"\n  space-4: \"16px\"\n  space-6: \"24px\"\n  space-8: \"32px\"\n  space-12: \"48px\"\ncomponents:\n  button-primary:\n    backgroundColor: \"{colors.forest}\"\n    textColor: \"{colors.paper}\"\n    rounded: \"{rounded.pill}\"\n    padding: \"13px 24px\"\n  button-primary-hover:\n    backgroundColor: \"{colors.deep}\"\n  button-secondary:\n    backgroundColor: \"{colors.ivory}\"\n    rounded: \"{rounded.pill}\"\n    padding: \"12px 21px\"\n  button-secondary-hover:\n    backgroundColor: \"{colors.sand}\"\n  button-find:\n    backgroundColor: \"linear-gradient(105deg,#65723e,#46552a)\"\n    typography: \"{typography.explorer-action}\"\n    rounded: \"{rounded.explorer-action}\"\n    padding: \"14px\"\n    width: \"100%\"\n  time-field:\n    backgroundColor: \"#fff9efb8\"\n    textColor: \"{colors.ink}\"\n    rounded: \"{rounded.explorer-field}\"\n    padding: \"10px 8px\"\n  sample-card:\n    backgroundColor: \"{colors.paper}\"\n    rounded: \"{rounded.surface}\"\n    padding: \"23px 22px 15px\"\n---\n\n# Design System: ShadeShift\n\n## Overview\n\n**Creative North Star: \"The Living Architectural Atlas\"**\n\nShadeShift presents Dubai as a warm architectural model: ivory ground, sandstone building masses, olive lettering and fine forest routes. The visual world follows the owner's architectural reference. Open space and large, closely tracked Manrope headlines give the homepage city room to breathe. The explorer carries this warmth into a full-bleed real map, with translucent planner, outcome and time surfaces floating within the same cartographic atmosphere.\n\nDepth comes from real geographic geometry and restrained paper elevation. The illustrative canvas uses supplied building heights, while unknown heights remain flat and grey. The operational Leaflet map pairs restrained Newsreader headings and verdicts with Manrope controls and explicit uncertainty. The explorer reference excludes decorative palm leaves; the implemented map remains the visual subject. Geographic meaning, readable route comparisons and credible status copy take priority over decorative statistics.\n\n**Key Characteristics:**\n\n- Warm ivory and sandstone with olive type and forest actions.\n- Real district geometry, supplied heights and shallow paper surfaces.\n- Self-hosted Manrope throughout, with Newsreader for explorer headings, primary route action and verdict.\n- Seamless warm floating map surfaces and tabular journey measurements.\n- Sunlight, shade and unknown exposure distinguished by text and pattern.\n\n## Colors\n\nThe palette pairs architectural warmth with restrained botanical greens; sunlight supplies the amber accent.\n\n### Primary\n\n- **Atlas Forest** (`forest`): primary actions, wordmark detail, alternative routes and key headings.\n- **Deep Olive** (`deep`): stronger action hover, wordmark, night exposure and highest-emphasis green text.\n- **Building Shade Green** (`shade`): route markers and map shade outlines. Exposure-strip shade uses a lighter sage fill, while the map uses a pale green polygon fill; these are contextual encodings, not interchangeable action colors.\n\n### Secondary\n\n- **Sunlight Amber** (`amber`): sunlight segments and time-slider thumbs. Hatching distinguishes assumed sunlight from modelled sunlight.\n- **Ochre Ink** (`amber-dark`): uncertainty status text and keyboard focus outlines.\n\n### Neutral\n\n- **Warm Ivory** (`ivory`): continuous page and map ground.\n- **Sandstone** (`sand`): material warmth, text selection and secondary-action hover.\n- **Paper Cream** (`paper`): cards, map controls, planner and dialog.\n- **Field Ivory** (`field`): origin/destination field group and suggestion surfaces.\n- **Unknown Stone** (`grey`): building footprints without known heights.\n- **Charcoal Olive** (`ink`): body text and field values.\n- **Quiet Olive Grey** (`muted`): supporting labels, captions and provenance.\n- **Paper Edge** (`line`): dividers and control borders.\n- **Map Parchment** (`map-wash`): explorer workspace and Leaflet ground beneath geographic layers.\n- **Translucent Parchment** (`floating-surface`): explorer-scoped surface token; actual planner, result and dial surfaces use individual warm translucent gradients.\n\n**The Meaning Before Color Rule.** Pair exposure colors with labels, hatching or line styles. A green alternative is not evidence of a confirmed shade benefit.\n\n## Typography\n\n**Display Font:** Manrope, with Segoe UI and sans-serif fallbacks on the homepage; Newsreader, with Georgia and serif fallbacks in the explorer.\n**Body Font:** Manrope, with the same fallbacks.\n\n**Character:** Manrope preserves the homepage\u2019s soft geometric clarity and the planner\u2019s precise labels and measurements. Newsreader gives the explorer\u2019s heading, map title, primary route action and verdict an editorial rhythm. Both variable fonts are served locally from `ShadeShift-Feasibility/frontend/src/assets/fonts/`, with source records and OFL licences alongside them. The explorer stylesheet loads after the shared design stylesheet; these serif roles do not change homepage typography.\n\n### Hierarchy\n\n- **Display:** the frontmatter's responsive headline role; mobile uses a smaller viewport-based range and slightly looser leading.\n- **Headline:** section-level editorial headings; these reduce on tablet and mobile.\n- **Title:** the shared Manrope title role belongs to the homepage system. The explorer planner uses the separate serif heading role; its mobile size is 38px and desktop size is 40px. The map title uses Newsreader at 32px, reducing to 29px on mobile.\n- **Explorer action and verdict:** the serif action rises to 25px on mobile; the verdict uses 34px on desktop and 32px on mobile. Controls, supporting copy, range labels and route figures stay in Manrope.\n- **Body:** the narrative paragraph role, with a maximum measure of 55ch in the pilot section. The hero description is larger; operational copy is denser and adapts at the mobile breakpoint.\n- **Explorer measurements:** route names and sunlight shares use 14px, walking durations use 16px, and the expandable percentage explanation uses 14px with 1.75 leading. At widths through 1100px, route names and durations reduce to 13px and 15px. Formula and breakdown-table text use 13px.\n- **Label:** spaced section captions. Uppercase is reserved for short category, location and time labels; input labels and explanatory copy retain normal case.\n\n**The Numbers Stay Legible Rule.** Keep tabular numerals for times, durations, coordinates and sunlight ranges. Preserve units and uncertainty wording beside the figure.\n\n## Layout\n\nUse generous outer gutters and clear regions rather than enclosing every idea in a card. The desktop header balances the wordmark, central navigation and a pill action. Repeated panels use the spacing primitives above; component-specific padding remains tuned to density.\n\nThe homepage places copy beside a broad architectural canvas with a narrow insight rail and horizontal time/fingerprint controls. Its feature row becomes stacked divided articles on mobile. The pilot narrative uses two columns before stacking. These compositions are surface-specific; new screens inherit the material and spacing language rather than copying the hero.\n\nThe explorer places a full-size, absolutely positioned Leaflet map beneath a desktop workspace grid. The header is 76px high; the workspace grows with its content and has a minimum height of `max(640px, calc(100dvh - 76px))`. Its columns are `344px minmax(0, 1fr) 380px`, with 24px gaps and padding of `24px 28px 124px 24px`. The planner occupies the first column and the outcome the third; both participate in normal page flow, with visible overflow and no nested panel scrollbars. Expanded explanations increase the page height. Between 1001px and 1100px, the side columns are 300px and 310px, with 18px gaps and 15px horizontal padding. Core location fields, timing, detour limit and submit action remain in the form; optional current-location, example and map instructions sit inside \u201cLocation tools & map selection.\u201d The submit button is in normal flow.\n\nAt 1000px and below, the workspace stacks map, planner, then outcome. Between 721px and 1000px, the map uses 63dvh with a 480px minimum; panels are centred with a 650px maximum width and 20px outer margins. At 720px and below, the map minimum is 460px and panels use 12px outer margins; the header is 74px high. Panels have no height limits and keep visible overflow. Planner collapse remains available on mobile. Homepage breakpoints and compositions stay intact.\n\nRoute fitting measures actual heading, lower controls and planner/outcome bounds. It reserves lateral space when the map panel is absolutely positioned, so stacked panels below the map do not consume map width. Noninteractive map panes and the atmosphere wash remain pointer-safe; named building labels and map selection remain interactive.\n\n## Elevation & Depth\n\nPaper panels float lightly above the geographic ground. Explorer panels use individual cream-to-sand translucent gradients, pale borders and backdrop blur (planner 9px, outcome 10px, dial 8px); the map wash is pointer-transparent. Mobile panels remove backdrop blur and join the stacked page flow. Dividers and subtle tone changes organise flat content; the hero's real extruded footprints provide the strongest depth. Building faces use different sandstone tones, water uses muted sage and calculated shadow polygons are translucent. The canvas is an architectural view, while the explorer remains the navigable geographic map. No raster illustration ships as a substitute for those geometries.\n\n### Shadow Vocabulary\n\n- **Paper elevation:** `0 12px 32px #53452c16`; comparison cards, time controls, suggestions and Leaflet zoom controls.\n- **Explorer floating elevation:** `0 18px 48px #725b3520`; planner, outcome and scrubber share this explorer-scoped shadow.\n- **Primary hover:** `0 4px 14px #35451f20`; raised emphasis for pill actions on hover.\n- **Dialog elevation:** `0 20px 80px #24351a33`; the explanation dialog above its dark olive translucent backdrop.\n\n**The Honest Height Rule.** Extrude only supplied heights. Unknown-height footprints stay flat and visually distinct; depth never supplies missing geographic evidence.\n\n## Shapes\n\nThe system mixes soft paper rectangles with fully rounded primary and secondary homepage actions. Explorer submit buttons use a long pill silhouette. The desktop planner uses asymmetric corners (48px 70px 42px 32px); mobile replaces these with a 30px radius. Results use a 25px radius and the desktop scrubber 26px, reducing to 20px on mobile. Origin/destination fields share a softly rounded outer group; letter markers, route endpoints and slider thumbs are circles. Thin borders and fine dividers establish boundaries without heavy outlines. Fingerprint strips clip continuous segments into a single bar; hatching carries uncertainty within that silhouette.\n\n## Components\n\n### Buttons\n\nConfident, quiet controls with clear action hierarchy. Primary homepage and header actions pair forest fill with paper text and simple inline arrow icons. Secondary homepage actions use ivory fill and a muted olive border; hover warms to sandstone. The explorer\u2019s full-width submit action pairs a muted olive gradient with Newsreader and a 52px minimum height. Its hover becomes a solid darker olive. Shared homepage action styling remains unchanged. Small utility actions use bordered paper rectangles. Text actions use a fine underline and an arrow.\n\nHover changes background or underline. Keyboard focus uses a visible ochre outline (3px) with offset (4px). Disabled controls reduce opacity and use a default cursor; busy submit states retain a spinner and textual progress. Standard button transitions last 180ms with ease-out. Reduced-motion preferences remove transitions, animations and smooth scrolling.\n\n### Chips\n\nCoverage chips are small bordered paper labels. Shared result badges use pale green or pale ochre backgrounds with explicit state wording, including \u201cNo route recommendation.\u201d Inside the floating explorer outcome, the badge becomes compact ochre text without a filled background. They communicate status rather than functioning as filters. Do not replace uncertainty text with a success-colored badge.\n\n### Cards / Containers\n\nCream paper containers use the surface radius and shared paper elevation for over-map material. The sample comparison has a thin divider under its place names and a pale sage alternative row. The solar card uses three columns separated by fine rules. The explorer planner is one translucent continuous region with section dividers rather than a stack of elevated cards. The separate outcome shows calculated walking durations, each route\u2019s estimated sunlight share and sunlight ranges above a pale sage serif verdict. Status, access gaps, deadlines and evaluated departure/arrival stay visible; \u201cExposure & route details\u201d expands the full route summaries, fingerprints, longest sunny stretches, ten-minute comparison, data limits and departure controls. No-feasible and uncertain states keep their actual status wording. Error and loading containers use contextual warm or pale green fills with explanatory copy and recovery controls when available.\n\n### Calculated Sunlight Comparison\n\nThe headline compares estimated sunlight durations under the assumed-sun rule: `(shortest sunlight \u2212 alternative sunlight) \u00f7 shortest sunlight \u00d7 100`. Each route\u2019s \u201c% sun\u201d divides its own estimated sunlight duration by its own walking duration. Use full-precision durations for calculations, then round the headline and shares to whole percentages with an approximation mark. A negative reduction is labelled \u201cmore\u201d; a reduction rounding to zero becomes \u201cAbout the same estimated sunlight.\u201d These are computed results, never a fixed sample claim.\n\nSuppress the reduction when the baseline estimate is zero, either route is missing or has missing/invalid exposure or walking data, or structural unmodelled exposure is present. No-feasible arrival/departure states retain their deadline/window verdicts. Ineligible route shares read \u201cPartial estimate.\u201d Preserve the actual recommendation status beside the estimate. For a displayed percentage outside `improvement_found`, the immediate caveat reads \u201cIncludes assumed sunlight. The shade advantage remains uncertain.\u201d\n\nThe native \u201cWhy this percentage?\u201d disclosure (or \u201cWhy no percentage?\u201d when ineligible) has a 14px summary and a 44px minimum height. It explains the formula, full-precision calculation versus rounded values, modelled/assumed/total sunlight breakdown, each route\u2019s denominator, unknown-height sunlight assumptions, ranges and unverified building heights, sidewalks and entrance access. It identifies a difference driven by assumed-sun sections when applicable. Overlapping ranges retain uncertainty; conditional model bounds do not become a guaranteed shade benefit. \u201cExposure & route details\u201d remains a separate disclosure for the full route controls and fingerprints.\n\n### Inputs / Fields\n\nOrigin and destination form one grouped control with visible From/To labels, circular A/B markers, name input, coordinates and mapped-access notes when returned. A circular swap button crosses the internal divider. Search suggestions are paper dropdowns with pale green hover. Explorer date/time fields use translucent warm ivory, fine warm borders and 9px corners; the timing selector uses 12px corners. The location group uses 23px corners. Date/time fields and selects retain native controls. On mobile, key inputs use 16px text and larger hit areas. A shared focus outline makes keyboard position explicit; validation and unsupported conditions appear in adjacent text.\n\n### Navigation\n\nThe lowercase `shadeshift.` wordmark is bold, closely tracked Manrope. Desktop navigation is plain text, with a short forest underline for the current Home item and green hover. The right pill opens the explorer and identifies Business Bay inside it. A focus-revealed skip link leads to the active main content. On mobile the central links are hidden; the explanation remains accessible through the homepage action.\n\n### Sun Dial\n\nAn amber thumb and warm horizontal track make selected time tangible. The homepage includes labelled ticks, selected UAE time and a fixed sample date; the explorer dial expands from a button showing time and shadow status. It floats along the bottom of the map in a broad warm translucent surface; mobile keeps it inside the map above attribution. Calculation and unsupported states remain textual. Selected times trigger actual shadow requests and route calculations; stale results do not remain presented as current.\n\n### Journey Fingerprint and Map Routes\n\nThe continuous exposure strip uses amber sunlight, sage shade, deep night and hatched unknown segments. Amber hatching denotes assumed sunlight under unknown building heights; neutral hatching denotes unmodelled exposure. Legends and explanatory text preserve this distinction. The map and architectural view draw the shortest path as an amber dashed line and the alternative as a solid forest line. Circular walking-access markers identify mapped path points without inventing an entrance connection. Building popups retain height, source, estimated-height and field-verification information.\n\n## Do's and Don'ts\n\n### Do:\n\n- **Do** use warm ground, paper surfaces and forest actions consistently across presentation and map controls.\n- **Do** preserve exposure ranges, unknown categories, access gaps, unsupported states and null recommendations beside their visual summaries.\n- **Do** use real footprints and supplied heights for architectural depth, leaving unknown heights flat.\n- **Do** retain keyboard focus, labels, responsive input sizing and reduced-motion behavior.\n- **Do** keep geographic attribution and height provenance visible.\n- **Do** scope the serif typography and floating parchment treatment to the explorer, preserving the homepage system.\n- **Do** retain full route and exposure controls in the expandable details surface.\n- **Do** keep computed percentages beside their status and assumed-sun caveat, with readable reasoning available in the disclosure.\n- **Do** let planner and outcome expansions grow the page instead of introducing inner panel scrolling.\n\n### Don't:\n\n- **Don't** present an evaluated alternative as a confirmed shade improvement when sunlight ranges overlap.\n- **Don't** turn the solar-state card into weather observations or add deferred weather panels.\n- **Don't** draw invented pedestrian connections or use decorative geometry as navigational evidence.\n- **Don't** replace assumed-sun or unmodelled hatching with an undifferentiated solid exposure bar.\n- **Don't** add browser chrome or a raster city illustration to the implemented website.\n- **Don't** add decorative palm leaves to the explorer or replace the real map with reference artwork.\n\nDesktop outcome cards reserve96px of grid margin beneath their content so expanded explanations clear the full dial. This is layout reservation, not an internal scroller.\n\n### December 1 compact explorer controls\n\nOwner-directed refinement: a persistent `.map-tools-column` groups the compact time slider above the results, sharing their width. The legend uses a single bottom row and horizontal scrolling on narrow screens. Desktop map controls sit to the left of the stack. The result exposure disclosure contains only the route comparison and stretch controls; percentage explanation, fingerprint, long prose and data-limits disclosure are removed. This supersedes earlier documentation of those result UI sections. Compact uncertainty/access/arrival notices remain.\n\nDecember1 update: owner removed the entire remaining Exposure & route details section, including stretch controls. Desktop workspace is constrained to viewport height, with shorter-screen spacing. Tested1440\u00d7900 and1280\u00d7720: document height equals viewport height; legend and submit stay visible, including arrival inputs at720. Mobile keeps its stacked layout. This supersedes prior result-detail/Show stretch UI descriptions.\n\nDecember1 owner-directed removal: removed Walking access point distance labels from origin/destination fields and the planner prototype/unverified footer. Removed homepage Journey Fingerprint and Sun & shadows panels from the second screenshot. Time scrubber, real map/route calculation, attribution, About information and route-specific uncertainty/error states remain.19Node tests and production build passed; browser confirmed all four removed UI elements absent after a real sample calculation, with no console errors.\n\nDecember1 practical trade-off rule: owner requested replacing the generic no-recommendation UI message with a simple algorithm. `assessWalkingTradeoff` evaluates the displayed shortest/alternative pair: worthwhile requires\u226560s and\u226515%less estimatedsun, and savedsun seconds\u2265extra walking seconds. These are initial product-preference thresholds, not scientifically validated comfort/safety thresholds. Full-route missing/structuralunknown exposure returns insufficient-data; zero baseline keeps shortest; infeasible/deadline/detour states remain blocked. Decision confidence is separate: if more than half of either estimate comes from unknown-height assumedsun, show lowconfidence. API's model-conditioned status/null recommendations remain unchanged; this frontend heuristic compares routes at the same departure, not the whole waiting-time/departure objective. Real noon sample shows Worth the extra walk \u00b7 estimated,4.3minless estimatedsun for0.5minextra walking, lowconfidence.21frontend tests and production build passed; real browser sample/720px layout passed after transient busy-engine reload. No backend/data changes.\n\nDecember1 single-message decisions: owner requested only one concise result message and no explanation paragraphs. Results retain numeric route comparison and one verdict; removed duplicate badge, confidence/reason paragraphs and access/arrival prose from this panel. Matching LineString coordinates within1e-7degrees yield Same route\u2014keep the shortest after feasibility checks. Distinct routes with sunlight and walking differences both under3seconds yield No difference\u2014keep the shortest; rounded equality alone is not used to claim identical geometry. Other worth/shortest/incomplete/infeasible decisions remain. Confidence and backend uncertainty are retained in data/compact hover information, not paragraphs.22Node tests and production build passed. Exact screenshot journey Executive Tower M\u2192Muhammad Iqbal Restaurant,2026-12-01T14:41+04:00,10mindetour reproduced11.3min/55%sun onbothroutes; initial livecheck had no extra paragraphs or console errors.\n\nDecember1 percentage/status correction: owner clarified that the percentage summary must remain, while practical statuses should be small amber sans-serif text. Restored compact olive summary with sun icon and actual extra walking/estimated percentage change (sample+0.5min for\u224851%less estimateddirectsunlight). All decisions\u2014including Not enough data to judge\u2014now use12px Manrope amber text without a large serif status box. Same/no-difference/infeasible/missing-data cases do not fabricate a percentage summary. No explanation paragraphs restored.22Node tests and production build passed; real sample browser confirmed percentage,12pxamberstatus,no page overflow at720px and no console errors.\n\nDecember1 planner-spacing polish: owner requested slightly more breathing room without enlarging the map overlay. Increased field padding and small group gaps; planner width remains344px at1280px. Short-screen arrival mode keeps compact spacing so submit and legend still fit. Production build passed;1280\u00d7720 browser check confirmed pageheight720,departsubmitbottom554,arrivesubmitbottom651 andlegendtop658. CSS-only change; no engine/data changes.\n\nDecember1 route hover: shortest/alternative result rows now subtly highlight their respective mapped geometry on pointer hover or keyboard focus. Highlight uses a pointer-transparent SVG emphasis layer at9px, retaining amber dash/forest identity; clearing hover/focus restores the map. No rerouting/API calculation or map refit is triggered, and emphasis is tied to its result view to avoid stale routes.22Node tests and production build passed; browser keyboard focus verified amber/green9px paths and zero emphasis paths after blur, with no console errors.\n"
+}

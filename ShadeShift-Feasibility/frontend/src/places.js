@@ -2,6 +2,14 @@ import {withinBoundary} from './model.js';
 
 const normalize = value => value.normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim();
 
+export function mapSelection(coordinate, place, endpoint, boundary) {
+  return {...place, coordinate: [...coordinate],
+    name: place?.name || (endpoint === 'origin' ? 'Selected start' : 'Selected destination'),
+    inCoverage: !boundary || withinBoundary(coordinate, boundary)};
+}
+
+export const mapEndpoint = (picking, activeEndpoint) => picking || activeEndpoint || 'origin';
+
 // Find an interior point on a horizontal cross-section, including holes. A
 // bounding-box centre can land outside a concave footprint or inside a courtyard.
 function footprintAnchor(geometry) {

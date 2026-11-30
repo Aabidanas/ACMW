@@ -1,47 +1,125 @@
-# ShadeShift
+# ShadeShift · LaunchPad
 
 **The city changes. So should your route.**
 
-A sunlight-focused walking-journey prototype for the full mapped Business Bay district, Dubai. It combines prepared geographic data, astronomical sun position, building-shadow geometry and constrained graph routing. Track: Smart Cities / Urban Mobility, Hack After Hours 2026.
+Sunlight-aware walking routes for Business Bay, Dubai. Built for **Hack After Hours 2026 · Smart Cities / Urban Mobility** by **Aabid Anas and Jay Rana**.
 
-## Start here
+[Pitch PDF](pitch/ShadeShift-LaunchPad-Pitch.pdf) · [Documentation](ShadeShift-Feasibility/docs/README.md) · [Backend API](ShadeShift-Feasibility/docs/BACKEND_API.md) · [Project context](CONTEXT.md)
 
-- [Master project/team context](CONTEXT.md): scope, three-person ownership, setup, API contracts and limitations.
-- [Map interface](ShadeShift-Feasibility/MAP_INTERFACE.md): build/run instructions and checked behavior.
-- [Backend API](ShadeShift-Feasibility/BACKEND_API.md): endpoints, requests and responses.
-- [Teammate backend/data setup](ShadeShift-Feasibility/TEAM_BACKEND_SETUP.md): install the separate local data ZIP, verify it and test a fresh backend.
-- [Current uncertainty evaluation](ShadeShift-Feasibility/PARTIAL_EXPOSURE.md).
-- [Priority data-gap investigation](ShadeShift-Feasibility/DATA_GAP_INVESTIGATION.md): ranked building/podium, bridge/access and actual-used sidewalk review targets.
-- [District data audit](ShadeShift-Feasibility/DISTRICT_DATA_REPORT.md) and [source attribution/licences](ShadeShift-Feasibility/DATA_SOURCES.md).
+## Problem and solution
 
-## Architecture and intelligence
+The shortest walk can expose someone to more direct sunlight. ShadeShift combines real building footprints, available heights and the changing sun position to compare walking routes and their estimated sunlight exposure. Choose endpoints, departure time and an acceptable detour on an interactive map.
 
-React + Vite + Leaflet displays a local vector map. Python + FastAPI/Uvicorn exposes the engine. Astral computes solar position; Shapely/GeoPandas/pyproj compute geographic shadows and exposure; OSMnx/NetworkX load and search the walking graph. Data sources are OpenStreetMap and supplemental GlobalBuildingAtlas height estimates with preserved provenance. Exact dependencies are in `ShadeShift-Feasibility/requirements.txt` and `frontend/package-lock.json`.
+The pilot covers the full mapped **6.57 km² Business Bay community 346**. It accepts arbitrary endpoints inside that boundary, subject to access and graph connectivity. Some journeys remain unsupported. Current scope is **sunlight, building shadows and pedestrian route/departure optimisation**. Weather, wind, dust and air quality are deferred.
 
-The central data-analytics component evaluates sunlight as a walker progresses, compares candidate routes under a hard detour limit and searches bounded departure windows under arrival/waiting constraints. It uses no LLM, Google Maps API or live map tiles.
+## Implemented features
+
+- React/Leaflet map with named place/building selection and time-dependent predicted shadows.
+- Shortest walk versus an evaluated alternative, with walking times, estimated sunlight percentages and exposure bounds.
+- Hard detour constraints, unsupported/no-improvement states and bounded arrival/departure search in the backend.
+- Cached district vectors; no Google Maps API, live map tiles, external geocoder or LLM is required at runtime.
+
+The compact frontend compares routes at the selected departure time. The backend exposes arrival-deadline/waiting optimisation; detailed departure-plan results are not currently displayed in the results panel. The frontend's worth-the-detour rule is a preference heuristic, separate from the backend's uncertainty-aware recommendation.
+
+## Architecture and data analytics
+
+```text
+React + Vite + Leaflet
+        | local HTTP /api/*
+FastAPI service (one worker, shared engine, busy-state handling)
+        |
+Solar position -> buffered building shadows -> timed route exposure
+        |                         |
+OSM walking graph -> constrained candidate search -> route/departure comparison
+```
+
+Astral predicts solar position. Shapely, GeoPandas and pyproj compute projected building shadows and geographic intersections. NetworkX/OSMnx support graph preparation and routing. The engine evaluates exposure as the walker progresses, comparing candidates within detour, waiting and arrival constraints. This is the central **data analytics** component. Physics and graph methods were chosen because geometry, solar position and schedules determine the prototype's objective; no trained ML model is used.
+
+The shadow dataset extends **2.2 km beyond the district**, based on a 1,000 m height ceiling and supported solar elevation of at least 25°. Heights retain source provenance, including floor-derived and supplemental estimates. Missing heights remain unknown. Search is bounded and does not establish a globally optimal route.
 
 ## Run locally
 
-Use Python 3.12 and a Node version compatible with the locked Vite build. From `ShadeShift-Feasibility/`, create `.venv` and install `requirements.txt`; from `frontend/`, run `npm ci` and `npm run build`. Prepare the required local district assets before starting:
+Requires **Python 3.12**, Node.js 20.19+ or 22.12+ (Vite 7 requirement), and the prepared district dataset. From the repository root in PowerShell:
 
 ```powershell
+cd ShadeShift-Feasibility
+py -3.12 -m venv .venv
+& '.\.venv\Scripts\python.exe' -m pip install -r requirements.txt
+```
+
+**Install data first.** Geographic files are deliberately Git-ignored. Obtain the existing licence-appropriate team bundle and its `.sha256` sidecar from Aabid; a plain clone does not contain them. Replace the ZIP path below with your saved copy:
+
+```powershell
+& '.\.venv\Scripts\python.exe' scripts/handoff_data.py verify 'C:\path\to\business-bay-2026-11-30.zip'
+& '.\.venv\Scripts\python.exe' scripts/handoff_data.py install 'C:\path\to\business-bay-2026-11-30.zip'
+& '.\.venv\Scripts\python.exe' scripts/handoff_data.py check
+cd frontend
+npm ci
+npm run build
+cd ..
 & '.\.venv\Scripts\python.exe' -m uvicorn backend.app:app --host 127.0.0.1 --port 8000 --workers 1
 ```
 
-The map is at the server root and interactive API documentation at `/docs`. Build the frontend before starting the server. Detailed portable setup and required asset filenames are in [CONTEXT.md](CONTEXT.md).
+Open [the app](http://127.0.0.1:8000), [API docs](http://127.0.0.1:8000/docs) or [health](http://127.0.0.1:8000/health). Existing installations can keep their environment/data; the installer refuses to overwrite an existing dataset. Use **one worker** because calculations share engine state. For frontend development, run `npm run dev` from `frontend/` with the API running.
 
-**The repository does not include the local raw/prepared geographic datasets, caches, virtual environment, `node_modules` or generated frontend build.** A clone needs a licence-appropriate prepared-data handoff or the documented acquisition/preparation workflow. Avoid repeating the large existing downloads unnecessarily.
+See [team/data setup](ShadeShift-Feasibility/docs/TEAM_BACKEND_SETUP.md) for custom paths and integrity checks, or [data sources](ShadeShift-Feasibility/docs/DATA_SOURCES.md) and the existing acquisition scripts if a bundle is unavailable. Large downloads are not repeated automatically.
 
-## Evidence and limits
+## Where everything lives
 
-Recorded checks: **74 Python tests, six frontend Node tests and the production build passed**, with additional real HTTP and background-browser checks. See the linked reports and `outputs/reports/` for evidence. Run Python tests from `ShadeShift-Feasibility/` using `.venv/Scripts/python.exe -m pytest tests -q`; run `npm test` in `frontend/`.
+```text
+README.md                       Project entry point and setup
+CONTEXT.md                      Decisions, ownership and project history
+PRODUCT.md / DESIGN.md          Product scope and visual direction
+pitch/                         Final PDF, notes and editable build source
+ShadeShift-Feasibility/
+  backend/                     FastAPI endpoints and shared service
+  shadeshift_data/              Solar, shadows, exposure and routing engine
+  frontend/                    React map, UI, fonts and frontend tests
+  scripts/                     Preparation, evaluation and data handoff
+  tests/                       Python tests
+  docs/                        API, setup, data and development guides
+  outputs/reports/              Executed evaluation evidence
+  data/                        Local geographic data (ignored)
+  handoff/                     Local data ZIP and checksums (ignored)
+```
 
-The 27-case real-data replay returns 20 uncertain trade-offs, two partial-exposure shortest fallbacks and five no-improvements. All 15 formerly unavailable cases return partial results. **None establishes a positive sunlight reduction through separated conditional bounds.** These are computational checks, not field accuracy validation. Height, bridge, sidewalk alignment, access and entrance uncertainty remain; unknown sections and null recommendations are preserved. This is not verified turn-by-turn navigation or medical safety guidance.
+Runtime folders retain existing paths so local environments and scripts continue working. Temporary review captures, rendering scratch files, dependencies and build outputs stay out of GitHub.
 
-Scope is sunlight only. Weather, wind, dust and sandstorm features are deferred. No public app deployment, final pitch PDF or organiser submission is claimed.
+## Validation and limits
 
-## Team and submission
+Latest executed checks: **89 Python tests, 22 frontend tests and the production build passed**. These verify implementation behavior, not field accuracy. From the application folder:
 
-The owner reports a three-person group. Actual member names/final assignments remain to be recorded; [CONTEXT.md](CONTEXT.md) proposes backend/integration, frontend and QA/pitch ownership. Do not invent contributions. The supplied guide requires a `hah26-teamname` repository and a root `/pitch` PDF; the current owner-selected repository is `ACMW`, so naming/submission requirements still need resolution. Deadline supplied by the owner: December 1, 2026, 08:00 UAE.
+```powershell
+& '.\.venv\Scripts\python.exe' -m pytest tests -q
+cd frontend
+npm test
+npm run build
+```
 
-Dataset/library licences do not automatically license original project code. No open-source code licence has been selected in this handoff.
+Real-data checks include nine candidate constraint/exposure invariants, unsupported low-sun and night states. The retained 27-case replay produced 20 uncertain trade-offs, two partial shortest fallbacks and five no-improvements; **none established a positive reduction through separated conditional bounds**. An access fix improved graph availability on the same 80 named-location pairs from 43 to 71; nine remained disconnected. Graph availability is not verified walkability.
+
+The pitch example is an actual calculation at **30 November 2026, 12:00 UAE**: 13.46 to 13.92 minutes walking, and 8.35 to 4.10 minutes estimated sunlight (about 51% lower). Most estimated sunlight comes from unknown-height assumptions; bounds overlap and the backend recommendation is null. This is **not a measured or established shade improvement**. See [fresh real-data evidence](ShadeShift-Feasibility/outputs/reports/judge_audit_light_checks.json).
+
+Road-centre-line geometry, entrances, bridge elevations and access remain unverified. No connector into a building or across water is invented. Daylight shadow routing below 25° solar elevation is unsupported; night is handled separately. Busy/cold calculations can require retrying. This is a planning prototype, not verified turn-by-turn navigation or medical safety guidance.
+
+## Credits and licences
+
+| Source / dependency | Use | Credit / licence |
+|---|---|---|
+| [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) | Boundary, buildings, streets, places | ODbL 1.0; attribution retained |
+| [GlobalBuildingAtlas](https://github.com/zhu-xlab/GlobalBuildingAtlas), Zhu et al. (2025) | Supplemental estimated heights | GBA.LoD1 CC BY-NC 4.0; provenance retained |
+| React, Vite, Leaflet, FastAPI, Uvicorn, Shapely | UI, map, API and geometry | MIT / BSD, as distributed |
+| Astral, GeoPandas, pyproj, NetworkX, OSMnx | Solar and geographic/graph computation | Apache 2.0 / BSD / MIT, as distributed |
+| Manrope and Newsreader | Local interface fonts | Included SIL Open Font Licence files |
+| ReportLab | Reproducible pitch PDF | BSD; optional document-build dependency |
+
+Full attribution and dataset restrictions: [DATA_SOURCES.md](ShadeShift-Feasibility/docs/DATA_SOURCES.md). Mixed-data redistribution/commercial-use rights remain unresolved; raw/prepared geographic databases and ZIPs are excluded. Exact source dependency versions are in `requirements.txt` and `frontend/package-lock.json`. No open-source licence for original project code has been selected; third-party licences do not automatically license it.
+
+## Team
+
+| Member | Responsibility |
+|---|---|
+| Aabid Anas | Backend, geographic data, routing engine and integration |
+| Jay Rana | Frontend interface and map experience |
+
+**LaunchPad** has two members; the owner reports organiser approval for this exception. Repository upload is separate from sharing the submission with organisers. No public app deployment or organiser submission is claimed.

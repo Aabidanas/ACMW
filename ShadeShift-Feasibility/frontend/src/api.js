@@ -1,5 +1,5 @@
 export class APIError extends Error {
-  constructor(code, message) { super(message); this.code = code; }
+  constructor(code, message, details = []) { super(message); this.code = code; this.details = details || []; }
 }
 
 export async function api(path, body, {fetcher = fetch, pause = ms => new Promise(r => setTimeout(r, ms))} = {}) {
@@ -13,7 +13,7 @@ export async function api(path, body, {fetcher = fetch, pause = ms => new Promis
       await pause(Math.min(5000, Math.max(2000, Number(response.headers.get('Retry-After') || 2) * 1000)));
       continue;
     }
-    if (!response.ok) throw new APIError(payload.error?.code || 'request_failed', payload.error?.message || 'This request could not be completed.');
+    if (!response.ok) throw new APIError(payload.error?.code || 'request_failed', payload.error?.message || 'This request could not be completed.', payload.error?.details);
     return payload.result;
   }
 }

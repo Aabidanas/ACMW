@@ -110,4 +110,4 @@ Run the commands in [BUILD_STAGE_2.md](BUILD_STAGE_2.md). Machine-readable evide
 
 ## Visual evidence
 
-![Real engine route and fingerprint](outputs/maps/sunlight_engine_route_and_fingerprint.png)
+![Real engine route and fingerprint](../outputs/maps/sunlight_engine_route_and_fingerprint.png)

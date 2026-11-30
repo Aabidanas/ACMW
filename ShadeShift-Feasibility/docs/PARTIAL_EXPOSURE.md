@@ -70,7 +70,7 @@ The new review loader accepts dated, source-backed verified overrides only. A de
 
 ## Visual evidence
 
-![Partial route exposure](outputs/maps/partial_exposure_evidence.png)
+![Partial route exposure](../outputs/maps/partial_exposure_evidence.png)
 
 ## Reproduce locally
 

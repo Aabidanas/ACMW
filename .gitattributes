@@ -1,0 +1,7 @@
+# Preserve generated documents and media byte-for-byte on Windows checkouts.
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ttf binary
+*.woff2 binary

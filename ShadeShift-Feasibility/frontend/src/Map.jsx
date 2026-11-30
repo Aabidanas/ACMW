@@ -16,20 +16,45 @@ function popup(properties) {
   node.append(text); return node;
 }
 
-export default function CityMap({coverage, context, buildings, labels, shadows, origin, destination, detected, picking, onPick, view, focus, stretch, fitToken}) {
+export default function CityMap({coverage, context, buildings, labels, shadows, origin, destination, detected, picking, onPick, view, focus, stretch, fitToken, emphasizedRoute}) {
   const host = useRef(null), map = useRef(null), layers = useRef({}), pickRef = useRef(onPick), pickingRef = useRef(picking);
+  const routeBounds = useRef(null);
   pickRef.current = onPick; pickingRef.current = picking;
-  useEffect(() => {
+  function fitRoutes() {
+    const m = map.current;
+    if (!m || !routeBounds.current) return;
+    const rect = host.current.getBoundingClientRect(), size = m.getSize();
+    const panel = host.current.parentElement;
+    const heading = panel.querySelector('.map-heading')?.getBoundingClientRect();
+    const bottomControls = [...panel.querySelectorAll('.map-legend,.sun-dial')].map(el => el.getBoundingClientRect()).filter(r => r.height);
+    const top = Math.max(40, (heading?.bottom || rect.top) - rect.top + 15);
+    const bottom = Math.min(size.y * .48, Math.max(50, ...bottomControls.map(r => rect.bottom - r.top + 15)));
+    const workspace = panel.closest('.workspace');
+    const plannerElement = workspace.querySelector('.journey-panel');
+    const planner = plannerElement?.getBoundingClientRect();
+    const results = workspace.querySelector('.map-tools-column')?.getBoundingClientRect();
+    const floating = planner && getComputedStyle(panel).position === 'absolute';
+    const left = floating ? Math.max(35,planner.right-rect.left+24) : 35;
+    const right = floating && results ? Math.max(40,rect.right-results.left+24) : 40;
+    m.fitBounds(routeBounds.current, {paddingTopLeft:[left,top], paddingBottomRight:[right,bottom], maxZoom:17, animate:false});
+  }
+  useLayoutEffect(() => {
     const m = L.map(host.current, {zoomControl: false, preferCanvas: true, minZoom: 12, maxZoom: 20,
       zoomAnimation: !matchMedia('(prefers-reduced-motion: reduce)').matches}).setView([25.188, 55.272], 15);
     map.current = m;
     [['water', 210], ['unknown', 220], ['shade', 230], ['roads', 240], ['buildings', 250], ['boundary', 260], ['building-labels', 380], ['routes', 410], ['stretch', 415], ['access', 590]].forEach(([name, z]) => { m.createPane(name).style.zIndex = z; });
     m.getPane('building-labels').style.pointerEvents = 'none';
+    m.createPane('route-emphasis').style.zIndex = 418;
+    m.getPane('route-emphasis').style.pointerEvents = 'none';
+    layers.current.emphasisRenderer = L.svg({pane:'route-emphasis'});
+    // Full-size noninteractive canvas layers must not intercept named-label clicks.
+    for (const name of ['water','unknown','shade','roads','boundary','routes','stretch','access']) m.getPane(name).style.pointerEvents = 'none';
+    layers.current.accessRenderer = L.svg({pane: 'access'});
     L.control.zoom({position: 'topright'}).addTo(m); L.control.scale({position: 'bottomright', imperial: false}).addTo(m);
     m.attributionControl.setPrefix(false);
     m.attributionControl.addAttribution('© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap contributors</a> · GBA Zhu et al. 2025');
-    m.on('click', e => { if (pickingRef.current) pickRef.current([e.latlng.lng, e.latlng.lat]); });
-    const observer = new ResizeObserver(() => m.invalidateSize()); observer.observe(host.current);
+    m.on('click', e => pickRef.current([e.latlng.lng, e.latlng.lat]));
+    const observer = new ResizeObserver(() => {m.invalidateSize({pan:false}); fitRoutes();}); observer.observe(host.current);
     return () => {observer.disconnect(); m.remove(); map.current = null;};
   }, []);
   const replace = (name, layer) => {
@@ -39,27 +64,28 @@ export default function CityMap({coverage, context, buildings, labels, shadows, 
   useEffect(() => {
     if (!coverage || !map.current) return;
     const b = L.geoJSON(coverage.boundary, {pane: 'boundary', interactive: false, style: {color: '#68756C', weight: 1.4, dashArray: '5 7', fill: false}});
-    replace('boundary', b); map.current.fitBounds(b.getBounds(), {padding: [35, 35], animate: false});
+    replace('boundary', b);
+    if (routeBounds.current && !fitToken) fitRoutes();
+    else map.current.fitBounds(b.getBounds(), {padding: [35, 35], animate: false});
     map.current.setMaxBounds(b.getBounds().pad(.6));
   }, [coverage, fitToken]);
   useEffect(() => {
     if (!context) return;
-    replace('water', L.geoJSON(context.water, {pane: 'water', interactive: false, style: {color: '#B6CECD', fillColor: '#C4DAD8', fillOpacity: 1, weight: .5}}));
-    replace('roads', L.geoJSON(context.roads, {pane: 'roads', interactive: false, style: {color: '#D5D6CA', weight: 2.2, opacity: .9}}));
+    replace('water', L.geoJSON(context.water, {pane: 'water', interactive: false, style: {color: '#b6c5b4', fillColor: '#cbd6c8', fillOpacity: 1, weight: .5}}));
+    replace('roads', L.geoJSON(context.roads, {pane: 'roads', interactive: false, style: {color: '#d9cbb7', weight: 2.2, opacity: .9}}));
   }, [context]);
   useEffect(() => {
     if (!buildings) return;
-    replace('buildings', L.geoJSON(buildings, {pane: 'buildings', style: f => ({color: '#F5F4EC', weight: .6,
-      fillColor: f.properties.height_m == null ? '#B6BAB4' : '#CDCFC2', fillOpacity: .94}), onEachFeature: (f, layer) => {
+    replace('buildings', L.geoJSON(buildings, {pane: 'buildings', bubblingMouseEvents: false, style: f => ({color: '#f9f3e7', weight: .6,
+      fillColor: f.properties.height_m == null ? '#b8b7ae' : '#dfd0b9', fillOpacity: .94}), onEachFeature: (f, layer) => {
         layer.bindPopup(popup(f.properties));
         layer.on('click', e => {
-          if (!pickingRef.current) return;
-          layer.closePopup();
-          L.DomEvent.stopPropagation(e);
-          pickRef.current([e.latlng.lng, e.latlng.lat]);
+          if (e.originalEvent) L.DomEvent.stopPropagation(e.originalEvent);
+          const place = labels.find(p => p.id === `building:${f.properties.building_id}`);
+          pickRef.current([e.latlng.lng, e.latlng.lat], place);
         });
       }}));
-  }, [buildings]);
+  }, [buildings, labels]);
   useLayoutEffect(() => {
     if (!shadows?.features.length) {
       replace('shade', null); replace('unknown', null);
@@ -67,7 +93,7 @@ export default function CityMap({coverage, context, buildings, labels, shadows, 
     }
     const {features} = shadows;
     replace('shade', L.geoJSON({type: 'FeatureCollection', features: features.filter(f => f.properties.role === 'modelled_shade')}, {
-      pane: 'shade', interactive: false, style: {color: '#426B55', fillColor: '#B8C7AF', fillOpacity: 1, weight: .3}}));
+      pane: 'shade', interactive: false, style: {color: '#426b35', fillColor: '#b7c3a4', fillOpacity: 1, weight: .3}}));
     replace('unknown', L.geoJSON({type: 'FeatureCollection', features: features.filter(f => f.properties.role === 'unknown_building_influence')}, {
       pane: 'unknown', interactive: false, style: {color: '#CC9341', fillColor: '#E5B66A', fillOpacity: .46, weight: .7, dashArray: '4 5'}}));
   }, [shadows]);
@@ -80,7 +106,7 @@ export default function CityMap({coverage, context, buildings, labels, shadows, 
     }
   }, [origin, destination]);
   useEffect(() => {
-    replace('detected', detected ? L.circleMarker(swap(detected), {pane: 'access', radius: 7, color: '#426B55',
+    replace('detected', detected ? L.circleMarker(swap(detected), {pane: 'access', renderer: layers.current.accessRenderer, radius: 7, color: '#426b35',
       fillColor: '#fff', fillOpacity: 1, weight: 2, dashArray: '3 3'}).bindTooltip('Detected location · not used for routing') : null);
   }, [detected]);
   useEffect(() => {
@@ -89,11 +115,20 @@ export default function CityMap({coverage, context, buildings, labels, shadows, 
   useLayoutEffect(() => {
     const group = L.featureGroup();
     const addRoute = (route, style) => { if (route?.geometry) L.geoJSON(route.geometry, {pane: 'routes', interactive: false, style}).addTo(group); };
-    addRoute(view?.baseline, {color: '#D29B48', weight: 6, dashArray: '9 8', opacity: 1});
-    addRoute(view?.alternative, {color: '#253D30', weight: 4, opacity: 1});
+    addRoute(view?.baseline, {color: '#d99c3a', weight: 6, dashArray: '9 8', opacity: 1});
+    addRoute(view?.alternative, {color: '#35451f', weight: 4, opacity: 1});
     replace('routes', group);
-    if (group.getLayers().length) map.current.fitBounds(group.getBounds(), {padding: [70, 70], maxZoom: 17, animate: false});
+    routeBounds.current = group.getLayers().length ? group.getBounds() : null;
+    fitRoutes();
   }, [view]);
+  useLayoutEffect(() => {
+    const route = emphasizedRoute === 'shortest' ? view?.baseline : emphasizedRoute === 'alternative' ? view?.alternative : null;
+    replace('route-emphasis', route?.geometry ? L.geoJSON(route.geometry, {
+      pane:'route-emphasis', renderer:layers.current.emphasisRenderer, interactive:false,
+      style:{color:emphasizedRoute === 'shortest' ? '#d99c3a' : '#35451f',weight:9,opacity:.95,lineCap:'round',lineJoin:'round',
+        dashArray:emphasizedRoute === 'shortest' ? '9 8' : undefined},
+    }) : null);
+  }, [emphasizedRoute,view]);
   useLayoutEffect(() => {
     replace('stretch', stretch ? L.geoJSON(stretch, {pane: 'stretch', interactive: false,
       style: {color: '#F4BB47', weight: 9, opacity: 1}}) : null);
@@ -104,7 +139,7 @@ export default function CityMap({coverage, context, buildings, labels, shadows, 
     for (const [key, selected, pathPoint, letter] of [['origin', origin, line?.[0], 'A'], ['destination', destination, line?.at(-1), 'B']]) {
       const access = view?.raw[`${key}_access_point`]?.coordinate || pathPoint;
       if (!access || !selected || map.current.distance(swap(access), swap(selected.coordinate)) < 1) continue;
-      L.circleMarker(swap(access), {pane: 'access', radius: 5, color: '#253D30', fillColor: '#fff', fillOpacity: 1, weight: 2})
+      L.circleMarker(swap(access), {pane: 'access', renderer: layers.current.accessRenderer, radius: 5, color: '#35451f', fillColor: '#fff', fillOpacity: 1, weight: 2})
         .bindTooltip(`${letter} · Walking access point`).addTo(group);
     }
     replace('access', group);
@@ -112,7 +147,7 @@ export default function CityMap({coverage, context, buildings, labels, shadows, 
   useEffect(() => {
     const m = map.current;
     const group = L.layerGroup().addTo(m);
-    const ranked = labels.filter(place => place.isBuilding).sort((a, b) => b.prominence - a.prominence);
+    const ranked = labels.filter(place => place.inCoverage).sort((a, b) => b.prominence - a.prominence);
     const paths = [view?.baseline, view?.alternative].filter(route => route?.geometry).map(route => route.geometry.coordinates);
     function renderLabels() {
       group.clearLayers();
@@ -123,16 +158,33 @@ export default function CityMap({coverage, context, buildings, labels, shadows, 
         const pixel = m.latLngToContainerPoint(swap(place.coordinate));
         return L.bounds(pixel.subtract([24, 24]), pixel.add([24, 24]));
       });
+      // Do not offer a label underneath a panel/control that intercepts its clicks.
+      const container = m.getContainer().getBoundingClientRect();
+      const controls = m.getContainer().closest('.workspace').querySelectorAll(
+        '.journey-panel,.map-tools-column,.journey-outcome,.map-heading,.map-actions,.map-legend,.sun-dial,.pick-notice,.map-error,.leaflet-control');
+      for (const control of controls) {
+        const rect = control.getBoundingClientRect();
+        if (rect.width && rect.height) occupied.push(L.bounds(
+          [rect.left-container.left-5,rect.top-container.top-5],
+          [rect.right-container.left+5,rect.bottom-container.top+5]));
+      }
       const pixelPaths = paths.map(path => path.map(coordinate => m.latLngToContainerPoint(swap(coordinate))));
       let shown = 0;
       for (const place of ranked) {
         if (shown >= limit) break;
         const latLng = swap(place.coordinate);
         if (!m.getBounds().contains(latLng)) continue;
-        const label = document.createElement('span');
+        const label = document.createElement('button');
+        label.type = 'button';
         label.textContent = place.name;
         label.dir = 'auto';
-        const marker = L.marker(latLng, {pane: 'building-labels', keyboard: false, interactive: false,
+        label.setAttribute('aria-label', `Select ${place.name}`);
+        L.DomEvent.disableClickPropagation(label);
+        label.addEventListener('click', event => {
+          L.DomEvent.stop(event);
+          pickRef.current(place.coordinate, place);
+        });
+        const marker = L.marker(latLng, {pane: 'building-labels', keyboard: false, interactive: true,
           icon: L.divIcon({className: 'building-label', html: label, iconSize: [0, 0], iconAnchor: [0, 0]})}).addTo(group);
         const {width, height} = label.getBoundingClientRect();
         const pixel = m.latLngToContainerPoint(latLng);
@@ -147,6 +199,6 @@ export default function CityMap({coverage, context, buildings, labels, shadows, 
     renderLabels();
     m.on('moveend zoomend resize', renderLabels);
     return () => {m.off('moveend zoomend resize', renderLabels); group.remove();};
-  }, [labels, view, origin, destination]);
+  }, [labels, view, origin, destination, picking, shadows]);
   return <div ref={host} className={`city-map ${picking ? 'is-picking' : ''}`} aria-label="Business Bay map. Choose places in the journey panel or pick points on the map." />;
 }

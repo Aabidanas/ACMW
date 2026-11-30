@@ -85,3 +85,54 @@ export function detourMessage(baseline, alternative) {
   const sun = comparable ? 'shows no measurable reduction in estimated sun' : `shows ${minutes(Math.abs(difference))} ${difference > 0 ? 'less' : 'more'} estimated sun`;
   return `The alternative ${walk} and ${sun}${incomplete ? ' on the modelled sections only' : ''}${depends ? ' under the assumed-sun rule' : ''}.`;
 }
+
+// Percentages are estimates under the existing assumed-sun rule, not measured gains.
+export function sunlightPercentages(baseline, alternative) {
+  const share = route => {
+    const sun = assumedSunTime(route);
+    if (!route || !Number.isFinite(route.unmodelled_path_time_s) || route.unmodelled_path_time_s > .001
+      || sun === null || sun < 0 || !Number.isFinite(route.walking_time_s) || route.walking_time_s <= 0
+      || sun > route.walking_time_s + .001) return null;
+    return 100 * sun / route.walking_time_s;
+  };
+  const baselineShare = share(baseline), alternativeShare = share(alternative);
+  const first = assumedSunTime(baseline), second = assumedSunTime(alternative);
+  const eligible = baselineShare !== null && alternativeShare !== null;
+  return {baselineShare, alternativeShare,
+    reduction: eligible && first > .001 ? 100 * (first - second) / first : null,
+    baselineSun: first, alternativeSun: second,
+    reason: !eligible ? 'incomplete' : first <= .001 ? 'zero_baseline' : 'estimated'};
+}
+
+// A transparent walking preference heuristic; independent of evidence confidence.
+export function assessWalkingTradeoff(baseline, alternative, options = {}) {
+  const blocked = ['no_feasible_arrival','no_feasible_departure'].includes(options.status);
+  if (blocked) return {decision:'unavailable'};
+  if (!baseline || !alternative) return {decision:'keep_shortest',reason:'No useful alternative was found.'};
+  const p = sunlightPercentages(baseline,alternative);
+  const extra = Math.max(0,alternative.walking_time_s-baseline.walking_time_s);
+  const deadline = options.arrival_deadline ? Date.parse(options.arrival_deadline) : null;
+  if (!Number.isFinite(extra) || (Number.isFinite(options.max_detour_seconds) && extra > options.max_detour_seconds + .001)
+    || (deadline !== null && (!Number.isFinite(deadline) || !Number.isFinite(Date.parse(alternative.arrival)) || Date.parse(alternative.arrival) > deadline)))
+    return {decision:'unavailable'};
+  const a = baseline.geometry, b = alternative.geometry;
+  const sameRoute = a?.type === 'LineString' && b?.type === 'LineString'
+    && a.coordinates.length >= 2 && a.coordinates.length === b.coordinates.length
+    && a.coordinates.every((point,i) => point.length === b.coordinates[i].length
+      && point.every((value,axis) => Math.abs(value-b.coordinates[i][axis]) <= 1e-7));
+  if (sameRoute) return {decision:'same_route'};
+  if (p.reduction === null) return p.reason === 'zero_baseline'
+    ? {decision:'keep_shortest',reason:'The shortest route already has no estimated direct sunlight.'}
+    : {decision:'insufficient_data',reason:'Unmodelled exposure prevents a fair whole-route comparison.'};
+  const saved = p.baselineSun-p.alternativeSun;
+  if (Math.abs(saved) < 3 && Math.abs(alternative.walking_time_s-baseline.walking_time_s) < 3)
+    return {decision:'no_difference'};
+  const worthwhile = saved >= 60 && p.reduction >= 15 && saved >= extra;
+  const unknown = [baseline.height_unknown_time_s,alternative.height_unknown_time_s];
+  const confidence = !unknown.every(Number.isFinite) ? 'unknown'
+    : Math.max(unknown[0]/Math.max(p.baselineSun,1),unknown[1]/Math.max(p.alternativeSun,1)) > .5 ? 'low' : 'estimated';
+  return {decision:worthwhile?'worthwhile':'keep_shortest',saved,extra,reduction:p.reduction,confidence,
+    reason:worthwhile ? `${minutes(saved)} less estimated sun for ${minutes(extra)} extra walking.`
+      : saved <= 0 ? 'The alternative does not reduce estimated sunlight.'
+      : `${minutes(saved)} less estimated sun for ${minutes(extra)} extra walking does not meet the benefit rule.`};
+}

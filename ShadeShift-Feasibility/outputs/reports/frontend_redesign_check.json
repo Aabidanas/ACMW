@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-30",
+  "scope": "Sunlight-only frontend redesign; existing backend/data contracts retained",
+  "viewports": {
+    "desktop": [
+      1440,
+      900
+    ],
+    "mobile": [
+      390,
+      844
+    ]
+  },
+  "checks": {
+    "home_real_noon_sample": "13.5 min shortest / 13.9 min alternative; overlapping sunlight ranges; no shade recommendation",
+    "home_scrubber": "12:00 to 12:15 clears stale result; recalculated solar direction changes 178 to183 degrees and sample exposure changes",
+    "sample_handoff": "Open this walk transfers actual named endpoints/date/time to #explore",
+    "real_route": "No route recommendation state retains shortest/alternative geometry, bounds and assumed sunlight",
+    "ten_minute_comparison": "Same shortest route:12:00->12:13 with8.4 min estimated sun,12:10->12:23 with9.0 min; assumptions retained",
+    "longest_stretch": "Show stretch toggles to Hide stretch and adds route section",
+    "arrival_planning": "12:00 earliest,12:30 deadline,0 wait produces evaluated12:00 plan arriving12:13; uncertainty recommendation stays null",
+    "search": "Opal Tower origin selected while Choithrams destination preserved",
+    "map_name": "Click Select The Metropolis sets destination The Metropolis while origin Opal Tower preserved",
+    "about": "Dialog opens/closes and retains data/provenance limits",
+    "mobile_route_framing": "Both endpoint markers and whole compared routes fit above map overlays; refit on resize",
+    "horizontal_overflow": "None observed at tested390 and1440 widths",
+    "browser_console": "No errors in final tested browser session",
+    "python_tests": 89,
+    "frontend_tests": 17,
+    "production_build": "passed",
+    "mechanical_detector_findings": [],
+    "finish_review": "ship; four initial findings resolved",
+    "return_to_explorer": "Retained journey keeps results, route canvas and A/B markers after Home to Explore navigation"
+  },
+  "limitations": [
+    "Real-world access and sidewalk alignment remain unverified",
+    "Unknown exposure and unsupported daylight remain explicit",
+    "No new location-permission request or GPS field validation",
+    "No exhaustive every-building or every-device browser validation",
+    "No weather additions; no screenshot numerical benefits copied",
+    "Local changes only; no new GitHub push"
+  ]
+}

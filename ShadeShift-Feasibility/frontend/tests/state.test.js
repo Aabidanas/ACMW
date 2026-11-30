@@ -2,11 +2,57 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {LatestQueue, api} from '../src/api.js';
 import {arrivalText, assumedSunTime, buildingName, dubaiFields, dubaiISO, instantInDubai, isHeightUnknown, journeyQuery, routeView, sameDayDeadline, sunRange, withinBoundary} from '../src/model.js';
-import {districtPlaces, searchPlaces} from '../src/places.js';
-import {detourMessage, hasNearbyScreeningPath, longestSunnyStretch, sameShortestPath} from '../src/walk.js';
+import {districtPlaces, searchPlaces, mapSelection, mapEndpoint} from '../src/places.js';
+import {detourMessage, hasNearbyScreeningPath, longestSunnyStretch, sameShortestPath, sunlightPercentages, assessWalkingTradeoff} from '../src/walk.js';
 import proj4 from 'proj4';
 
 const tick = () => new Promise(resolve => setTimeout(resolve, 0));
+test('same-route message uses geometry, not identical rounded walking or sunlight values', () => {
+  const a={partial_modelled_unshaded_time_s:300,walking_time_s:600,unmodelled_path_time_s:0,height_unknown_time_s:0,
+    geometry:{type:'LineString',coordinates:[[55.26,25.19],[55.27,25.20]]}};
+  assert.equal(assessWalkingTradeoff(a,{...a,geometry:structuredClone(a.geometry)}).decision,'same_route');
+  const different={...a,geometry:{type:'LineString',coordinates:[[55.26,25.19],[55.28,25.20]]}};
+  assert.equal(assessWalkingTradeoff(a,different).decision,'no_difference');
+  assert.equal(assessWalkingTradeoff(a,a,{status:'no_feasible_arrival'}).decision,'unavailable');
+});
+test('practical tradeoff requires meaningful absolute/relative savings and pays for the detour', () => {
+  const route=(sun,walk,unknown=0)=>({partial_modelled_unshaded_time_s:sun,walking_time_s:walk,unmodelled_path_time_s:0,height_unknown_time_s:unknown});
+  assert.equal(assessWalkingTradeoff(route(500,810,460),route(246,837,200)).decision,'worthwhile');
+  assert.equal(assessWalkingTradeoff(route(500,810,460),route(246,837,200)).confidence,'low');
+  assert.equal(assessWalkingTradeoff(route(174,738),route(132,978)).decision,'keep_shortest');
+  assert.equal(assessWalkingTradeoff(route(1000,1200),route(900,1230)).decision,'keep_shortest');
+  assert.equal(assessWalkingTradeoff(route(300,600),route(200,750)).decision,'keep_shortest');
+  assert.equal(assessWalkingTradeoff(route(400,600),route(340,660)).decision,'worthwhile');
+});
+test('practical tradeoff preserves coverage, night, detour and arrival constraints', () => {
+  const a={partial_modelled_unshaded_time_s:300,walking_time_s:600,unmodelled_path_time_s:0,height_unknown_time_s:0};
+  const b={...a,partial_modelled_unshaded_time_s:100,walking_time_s:630,arrival:'2026-11-30T12:11:00+04:00'};
+  assert.equal(assessWalkingTradeoff({...a,unmodelled_path_time_s:10},b).decision,'insufficient_data');
+  assert.equal(assessWalkingTradeoff({...a,partial_modelled_unshaded_time_s:0},b).decision,'keep_shortest');
+  assert.equal(assessWalkingTradeoff(a,b,{max_detour_seconds:20}).decision,'unavailable');
+  assert.equal(assessWalkingTradeoff(a,b,{arrival_deadline:'2026-11-30T12:10:00+04:00'}).decision,'unavailable');
+  assert.equal(assessWalkingTradeoff(a,b,{status:'no_feasible_departure'}).decision,'unavailable');
+});
+test('sun reduction compares exposure minutes rather than the percentage of each walk', () => {
+  const route = (sun, walk) => ({partial_modelled_unshaded_time_s:sun,walking_time_s:walk,unmodelled_path_time_s:0});
+  const r = sunlightPercentages(route(360,480),route(180,600));
+  assert.equal(r.baselineShare,75); assert.equal(r.alternativeShare,30);
+  assert.equal(r.reduction,50); // Not a 60% reduction in route exposure fractions.
+  assert.equal(sunlightPercentages(route(60,480),route(120,600)).reduction,-100);
+});
+test('percentages never hide structural unknowns or divide by zero at night', () => {
+  const route = {partial_modelled_unshaded_time_s:0,walking_time_s:300,unmodelled_path_time_s:0};
+  assert.equal(sunlightPercentages(route,route).reason,'zero_baseline');
+  assert.equal(sunlightPercentages(route,route).reduction,null);
+  const partial = {...route,partial_modelled_unshaded_time_s:60,unmodelled_path_time_s:40};
+  assert.equal(sunlightPercentages(partial,route).baselineShare,null);
+  assert.equal(sunlightPercentages(partial,route).reduction,null);
+  assert.equal(sunlightPercentages(null,route).reduction,null);
+});
+test('access suggestions survive API errors for explicit endpoint selection', async () => {
+  const details = [{endpoint:'origin', suggested_access_point:{coordinate:[55.26,25.19]}}];
+  await assert.rejects(api('/api/routes/compare', {}, {fetcher:async () => ({ok:false,status:422,json:async () => ({error:{code:'no_nearby_path',message:'Choose access',details}})})}), error => error.code === 'no_nearby_path' && error.details === details);
+});
 test('latest queue drops a stale active response and runs only the latest pending shadow', async () => {
   const q = new LatestQueue(), results = [];
   let finish;
@@ -149,4 +195,20 @@ test('building names use the supplied English or local label, or show that it is
   assert.equal(buildingName({name_en: 'English name', name: 'Local name'}), 'English name');
   assert.equal(buildingName({name_en: ' ', name: 'Local name'}), 'Local name');
   assert.equal(buildingName({name_en: null, name: null}), 'Building name unavailable');
+});
+
+test('map selections preserve real names and update the active endpoint without mutating search entries', () => {
+  const place = {id:'building:a', name:'Falcon Tower', coordinate:[55.1,25.1], inCoverage:false};
+  const boundary = {type:'Polygon', coordinates:[[[55,25],[56,25],[56,26],[55,26],[55,25]]]};
+  const result = mapSelection([55.2,25.2], place, 'destination', boundary);
+  assert.equal(result.name,'Falcon Tower');
+  assert.equal(result.id,place.id);
+  assert.deepEqual(result.coordinate,[55.2,25.2]);
+  assert.equal(result.inCoverage,true);
+  assert.equal(place.inCoverage,false);
+  assert.equal(mapEndpoint('origin','destination'),'origin');
+  assert.equal(mapEndpoint(null,'destination'),'destination');
+  assert.equal(mapEndpoint(null,null),'origin');
+  assert.equal(mapSelection([55.3,25.3],null,'origin',boundary).name,'Selected start');
+  assert.equal(mapSelection([57,25.3],place,'origin',boundary).inCoverage,false);
 });

@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-01",
+  "frontend_tests_passed": 19,
+  "production_build": "passed",
+  "browser": {
+    "desktop": [
+      1440,
+      900
+    ],
+    "mobile": [
+      390,
+      844
+    ],
+    "slider_results_widths_px": {
+      "desktop": [
+        380,
+        380
+      ],
+      "mobile": [
+        366,
+        366
+      ]
+    },
+    "legend_rows": 1,
+    "removed_sections": [
+      "percentage-explanation",
+      "data-limits",
+      "fingerprints",
+      "ten-minute-comparison",
+      "departure-list"
+    ],
+    "stretch_toggle": "passed",
+    "mobile_horizontal_overflow": false,
+    "console_errors": []
+  },
+  "changes": "local only; backend/data preserved"
+}

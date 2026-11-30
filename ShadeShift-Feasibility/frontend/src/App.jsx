@@ -1,9 +1,11 @@
 import React, {useEffect, useMemo, useRef, useState} from 'react';
 import CityMap from './Map.jsx';
+import Home from './Home.jsx';
+import Icon from './Icons.jsx';
 import JourneyResults, {isUnsupportedDaylight, sunAssumption} from './JourneyResults.jsx';
 import {api, LatestQueue} from './api.js';
 import {arrivalText, assumedSunTime, clock, dubaiFields, dubaiISO, instantInDubai, journeyQuery, routeView, withinBoundary} from './model.js';
-import {districtPlaces, searchPlaces} from './places.js';
+import {districtPlaces, searchPlaces, mapSelection, mapEndpoint} from './places.js';
 import {hasNearbyScreeningPath, longestSunnyStretch, sameShortestPath} from './walk.js';
 
 const example = {origin: 'place:13950306651', destination: 'place:6513845885', date: '2026-11-30', time: '12:00'};
@@ -13,9 +15,10 @@ function Sun({small = false}) {
   return <svg width={small ? 20 : 33} height={small ? 20 : 33} viewBox="0 0 36 36" fill="none" aria-hidden="true"><circle cx="18" cy="18" r="7" stroke="currentColor" strokeWidth="1.7"/><path d="M18 2v5m0 22v5M2 18h5m22 0h5M6.7 6.7l3.5 3.5m15.6 15.6 3.5 3.5M6.7 29.3l3.5-3.5m15.6-15.6 3.5-3.5" stroke="currentColor" strokeWidth="1.7"/></svg>;
 }
 
-function PlaceInput({label, letter, value, onChange, picking, onPick, places, access}) {
+function PlaceInput({label, letter, value, onChange, onActivate, picking, onPick, places}) {
   const [editing, setEditing] = useState(false), [query, setQuery] = useState('');
   const input = useRef(null);
+  useEffect(() => {setEditing(false); setQuery('');}, [value]);
   const filtered = useMemo(() => editing ? searchPlaces(places, query) : [], [places, query, editing]);
   const select = place => {input.current.focus(); onChange(place); setEditing(false);};
   return <div className="place-field">
@@ -23,15 +26,13 @@ function PlaceInput({label, letter, value, onChange, picking, onPick, places, ac
     <div className="place-content" onBlur={e => {if (!e.currentTarget.contains(e.relatedTarget)) setEditing(false);}}>
       <label htmlFor={`place-${letter}`}>{label}</label>
       <input ref={input} id={`place-${letter}`} value={editing ? query : value?.name || ''} autoComplete="off" placeholder="Search buildings or places"
-        aria-controls={editing && query.trim() ? `places-${letter}` : undefined} onFocus={() => {setEditing(true); setQuery('');}}
+        aria-controls={editing && query.trim() ? `places-${letter}` : undefined} onFocus={() => {onActivate(); setEditing(true); setQuery('');}}
         onChange={e => {setEditing(true); setQuery(e.target.value);}}
         onKeyDown={e => {
           if (e.key === 'Escape') setEditing(false);
           if (editing && e.key === 'Enter' && !e.nativeEvent.isComposing) {e.preventDefault(); if (filtered[0]) select(filtered[0]);}
         }}/>
       <span className="coordinate">{value ? `${value.coordinate[1].toFixed(5)}, ${value.coordinate[0].toFixed(5)}` : 'Search or pick a point in Business Bay'}</span>
-      {Number.isFinite(access?.off_network_distance_m) && access.off_network_distance_m >= 1 &&
-        <span className="coordinate">Walking access point {Math.round(access.off_network_distance_m)} m away</span>}
       {editing && query.trim() && <ul className="place-options" id={`places-${letter}`} aria-label={`${label} places`}>
         {filtered.map(place => <li key={place.id}>
           <button type="button" onMouseDown={e => e.preventDefault()} onClick={() => select(place)}>
@@ -80,17 +81,29 @@ export default function App() {
   const [bootError, setBootError] = useState('');
   const [origin, setOrigin] = useState(null), [destination, setDestination] = useState(null);
   const [timing, setTiming] = useState(dubaiFields), [mode, setMode] = useState('now'), [liveNow, setLiveNow] = useState(dubaiFields);
-  const [deadline, setDeadline] = useState(''), [wait, setWait] = useState(10), [detour, setDetour] = useState(2), [network, setNetwork] = useState('screening');
+  const [deadline, setDeadline] = useState(''), [wait, setWait] = useState(10), [detour, setDetour] = useState(2);
+  const network = 'screening';
+  const [activeEndpoint, setActiveEndpoint] = useState('origin');
   const [arrivalPreview, setArrivalPreview] = useState(null);
   const [picking, setPicking] = useState(null), [pickError, setPickError] = useState('');
   const [locating, setLocating] = useState(false), [locationMessage, setLocationMessage] = useState('');
   const [detected, setDetected] = useState(null);
   const [intent, setIntent] = useState(null), [journeyResponse, setJourneyResponse] = useState(null);
   const [compared, setCompared] = useState(null), [highlight, setHighlight] = useState(null);
+  const [routeHover, setRouteHover] = useState(null);
   const [recovery, setRecovery] = useState(null), [checkingRecovery, setCheckingRecovery] = useState(false);
   const [focus, setFocus] = useState(null), [fitToken, setFitToken] = useState(0);
   const [about, setAbout] = useState(false), [plannerCollapsed, setPlannerCollapsed] = useState(false);
-  const [dialOpen, setDialOpen] = useState(false);
+  const [dialOpen, setDialOpen] = useState(true);
+  const [exploring, setExploring] = useState(() => location.hash === '#explore');
+  useEffect(() => {
+    const navigate = () => {
+      if (location.hash === '#explore') setExploring(true);
+      else if (['', '#home', '#urban-impact', '#how-it-works'].includes(location.hash)) setExploring(false);
+    };
+    addEventListener('hashchange', navigate);
+    return () => removeEventListener('hashchange', navigate);
+  }, []);
   const [queue] = useState(() => new LatestQueue());
   const dialog = useRef(null), locationRequest = useRef(0);
 
@@ -100,13 +113,13 @@ export default function App() {
   const date = current.date;
   const scheduledStart = tryTime(date, current.time);
   const departure = intent?.body.departure || intent?.body.earliest_departure;
-  const previewISO = coverage && (mode === 'now' ? departure || scheduledStart
+  const previewISO = coverage && exploring && (mode === 'now' ? departure || scheduledStart
     : tryTime(date, mode === 'arrive' && arrivalPreview ? arrivalPreview : timing.time));
   const preview = useShadowProbe(queue, 'shadow', previewISO);
   // A shadow preview in Arrive by can differ from its earliest departure.
   // Leave now also checks the exact submitted instant rather than a rounded one.
   const startISO = mode === 'now' ? scheduledStart : tryTime(date, timing.time);
-  const startProbe = useShadowProbe(queue, 'start', coverage && startISO !== previewISO ? startISO : null);
+  const startProbe = useShadowProbe(queue, 'start', coverage && exploring && startISO !== previewISO ? startISO : null);
   const startStatus = startISO === previewISO ? preview : startProbe;
   const departureStatus = departure === previewISO ? preview : startStatus;
   const checkedDeparture = Boolean(intent?.departureValidated || (departure === departureStatus?.timestamp && departureStatus?.result));
@@ -180,11 +193,13 @@ export default function App() {
     if (endpoint === 'origin') {invalidateLocation(); setOrigin(place);}
     else setDestination(place);
     if (place) setFocus({coordinate: place.coordinate});
+    setActiveEndpoint(endpoint === 'destination' && !origin ? 'origin' : 'destination');
+    setPlannerCollapsed(false);
     setPicking(null); setPickError('');
   }
   function chooseOnMap(endpoint) {
     if (endpoint === 'origin') invalidateLocation();
-    setPicking(picking === endpoint ? null : endpoint); setPickError('');
+    setActiveEndpoint(endpoint); setPicking(picking === endpoint ? null : endpoint); setPickError('');
     if (matchMedia('(max-width: 720px)').matches) setPlannerCollapsed(true);
   }
   function locateOrigin() {
@@ -194,7 +209,7 @@ export default function App() {
     }
     const request = ++locationRequest.current;
     setPicking(null); setPickError(''); setLocating(true); setLocationMessage(''); setDetected(null);
-    const accuracyLimit = coverage.limits.max_snap_m;
+    const accuracyLimit = coverage.limits.max_location_accuracy_m || 35;
     const locationFailed = message => setLocationMessage(`${message} Search or pick a point on the map.`);
     navigator.geolocation.getCurrentPosition(({coords: {longitude, latitude, accuracy}}) => {
       if (request !== locationRequest.current) return;
@@ -205,10 +220,10 @@ export default function App() {
       else if (!withinBoundary(coordinate, boundary)) locationFailed('Your location is outside the mapped Business Bay district.');
       else {
         const onWater = context.water.features.some(feature => withinBoundary(coordinate, feature.geometry));
-        const nearPath = hasNearbyScreeningPath(coordinate, context.roads, coverage.metadata.metric_crs, accuracyLimit);
+        const nearPath = hasNearbyScreeningPath(coordinate, context.roads, coverage.metadata.metric_crs, coverage.limits.max_snap_m);
         if (onWater || nearPath === false) {
           setDetected(coordinate); setFocus({coordinate});
-          locationFailed(onWater ? 'Your detected location is on mapped water.' : `Your detected location has no mapped walking path within ${accuracyLimit} m.`);
+          locationFailed(onWater ? 'Your detected location is on mapped water.' : `Your detected location has no mapped walking path within ${coverage.limits.max_snap_m} m.`);
         } else {
           selectPlace('origin', {name: 'Current location', coordinate});
           setLocationMessage(`Detected location (±${Math.ceil(accuracy)} m). The route calculation checks walking access.`);
@@ -220,10 +235,11 @@ export default function App() {
       locationFailed(error.code === 1 ? 'Location permission was denied.' : error.code === 3 ? 'Finding your location timed out.' : 'Your location is unavailable.');
     }, {enableHighAccuracy: true, maximumAge: 0, timeout: 10000});
   }
-  function pick(coordinate) {
-    if (!coverage || !picking) return;
+  function pick(coordinate, place = null) {
+    if (!coverage) return;
     if (!withinBoundary(coordinate, coverage.boundary.geometry)) {setPickError('Choose a point inside the dashed Business Bay boundary.'); return;}
-    selectPlace(picking, {name: picking === 'origin' ? 'Selected start' : 'Selected destination', coordinate});
+    const endpoint = mapEndpoint(picking, activeEndpoint);
+    selectPlace(endpoint, mapSelection(coordinate, place, endpoint, coverage.boundary.geometry));
   }
   function updateTiming(next) {
     clearJourney(); clearRecovery(); setTiming(next); setArrivalPreview(null);
@@ -278,8 +294,13 @@ export default function App() {
     const a = places.find(p => p.id === example.origin), b = places.find(p => p.id === example.destination);
     invalidateLocation(); clearRecovery(); setPicking(null); setPickError('');
     setOrigin(a); setDestination(b); setTiming({date: example.date, time: example.time}); setMode('depart'); setArrivalPreview(null);
-    setDetour(2); setNetwork('screening'); setCompared(null);
+    setDetour(2); setCompared(null); setActiveEndpoint('destination');
     setIntent(journeyQuery({origin: a.coordinate, destination: b.coordinate, date: example.date, time: example.time, detour: 2, network: 'screening'}));
+    requestAnimationFrame(() => {
+      const panel = document.querySelector('.journey-panel');
+      panel?.querySelector('.selection-help')?.removeAttribute('open');
+      panel?.scrollTo({top:0});
+    });
   }
   function compareLater() {
     const first = view.baseline, original = view.routeDeparture;
@@ -314,6 +335,7 @@ export default function App() {
   const selectionOutside = [origin, destination].some(place => place?.inCoverage === false);
   const availabilityMessage = (unsupportedPreview || unsupportedStart) && `Daylight needs solar elevation of at least ${minimumSun}° at both the selected and sampled times. Nighttime is supported.`;
   const recoveryResult = recovery?.for === recoveryTimestamp ? recovery : null;
+  const suggestedAccess = journeyError?.details?.find(item => item.suggested_access_point && item.endpoint);
   const recoveryControls = invalidTime && <div className="solar-recovery">
     {recoveryResult?.timestamp ? <button className="small-action" type="button" onClick={() => acceptRecovery(recoveryResult.timestamp)}>Use {clock(recoveryResult.timestamp)} UAE</button>
       : <button className="small-action" type="button" disabled={checkingRecovery} onClick={getRecovery}>{checkingRecovery ? 'Checking…' : 'Find a supported preview time'}</button>}
@@ -321,30 +343,42 @@ export default function App() {
     {recoveryResult && !recoveryResult.timestamp && <small>{recoveryResult.error || 'No fallback preview was found on this date.'}</small>}
   </div>;
 
-  return <div className="app-shell">
-    <header className="app-header"><a className="brand" href="/" aria-label="ShadeShift home"><Sun/><span>shadeshift<span className="brand-dot">.</span></span></a>
-      <div className="header-location"><span className="location-icon">◉</span> Business Bay <span className="muted">/ Dubai</span></div>
-      <button type="button" className="about-button" onClick={() => setAbout(true)}>How it works <span aria-hidden="true">＋</span></button></header>
-    <main className={`workspace${plannerCollapsed ? ' planner-collapsed' : ''}`}>
+  function openExplorer(sample) {
+    setExploring(true); location.hash = 'explore';
+    if (sample?.origin && sample?.destination) {
+      selectPlace('origin',sample.origin); setDestination(sample.destination);
+      setTiming({date:sample.date,time:sample.time}); setMode('depart');
+      setIntent(journeyQuery({origin:sample.origin.coordinate,destination:sample.destination.coordinate,date:sample.date,time:sample.time,detour,network}));
+    }
+    window.scrollTo({top:0,behavior:'instant'});
+  }
+
+  return <div id="home" className={`app-shell ${exploring ? 'explorer-page' : 'landing-page'}`}>
+    <a className="skip-link" href="#main-content">Skip to content</a>
+    <header className="app-header"><a className="brand" href="#home" aria-label="ShadeShift home" onClick={() => setExploring(false)}>shadeshift<span className="brand-dot">.</span></a>
+      <nav className="main-nav" aria-label="Main navigation"><a href="#home" onClick={() => setExploring(false)} aria-current={!exploring ? 'page' : undefined}>Home</a><button type="button" onClick={() => setAbout(true)}>How It Works</button><a href="#urban-impact" onClick={() => setExploring(false)}>Urban Impact</a></nav>
+      <button type="button" className="header-explore" onClick={() => openExplorer()}>{exploring ? <><Icon name="pin" size={16}/> Business Bay</> : <>Explore Routes <Icon name="arrow" size={17}/></>}</button></header>
+    {!exploring && <Home coverage={coverage} context={context} buildings={buildings} places={places} queue={queue} onExplore={openExplorer} onAbout={() => setAbout(true)} bootError={bootError}/>}
+    <main id={exploring ? 'main-content' : undefined} tabIndex={-1} hidden={!exploring} className={`workspace${plannerCollapsed ? ' planner-collapsed' : ''}`}>
       <aside className="journey-panel" aria-label="Journey planner">
-        <button type="button" className="planner-toggle" aria-expanded={!plannerCollapsed} aria-controls="planner-content" onClick={() => setPlannerCollapsed(open => !open)}>{plannerCollapsed ? 'Open walk planner' : 'Collapse planner'}</button>
+        <button type="button" className="planner-toggle" aria-expanded={!plannerCollapsed} aria-controls="planner-content" onClick={() => setPlannerCollapsed(open => !open)}><span>{plannerCollapsed ? 'Plan your walk' : 'Journey planner'}</span><Icon name="chevron" size={19}/></button>
         <div id="planner-content">
-          <div className="panel-intro"><span className="eyebrow">A DIFFERENT WAY THROUGH THE CITY</span><h1>Follow the shade.</h1><p>Compare a little extra walking<br/>with a different sunlight journey.</p></div>
+          <div className="panel-intro"><h1>Plan a walk</h1><p>Choose your start and destination.</p></div>
           <form onSubmit={submitWalk}>
             <div className="places">
-              <PlaceInput letter="A" label="From" value={origin} onChange={place => selectPlace('origin', place)} places={places}
-                access={view?.raw.origin_access_point} picking={picking === 'origin'} onPick={() => chooseOnMap('origin')}/>
-              <div className="swap-row"><span/><button type="button" onClick={() => {selectPlace('origin', destination); setDestination(origin);}} aria-label="Swap origin and destination">⇅</button></div>
-              <PlaceInput letter="B" label="To" value={destination} onChange={place => selectPlace('destination', place)} places={places}
-                access={view?.raw.destination_access_point} picking={picking === 'destination'} onPick={() => chooseOnMap('destination')}/>
-            </div>
-            <div className="start-actions">
-              <button type="button" className="small-action location-button" disabled={!coverage || locating} onClick={locateOrigin}>{locating ? 'Finding your location…' : 'Use my current location'}</button>
-              <button type="button" className="small-action" disabled={!exampleAvailable} onClick={startExample}>Try an example walk</button>
+              <PlaceInput letter="A" label="From" value={origin} onActivate={() => setActiveEndpoint('origin')} onChange={place => selectPlace('origin', place)} places={places}
+                picking={picking === 'origin'} onPick={() => chooseOnMap('origin')}/>
+              <div className="swap-row"><span/><button type="button" onClick={() => {selectPlace('origin', destination); setDestination(origin);}} aria-label="Swap origin and destination"><Icon name="swap" size={16}/></button></div>
+              <PlaceInput letter="B" label="To" value={destination} onActivate={() => setActiveEndpoint('destination')} onChange={place => selectPlace('destination', place)} places={places}
+                picking={picking === 'destination'} onPick={() => chooseOnMap('destination')}/>
             </div>
             <p className="field-note location-message" role="status">{locationMessage}</p>
             {selectionOutside && <p className="field-note" role="status">That building’s mapped point is outside the walking boundary. Pick an access point inside Business Bay.</p>}
-            <p className="field-note">Search the whole district or use the target to pick on the map.</p>
+            <details className="selection-help"><summary>Location tools & map selection</summary>            <div className="start-actions">
+              <button type="button" className="small-action location-button" disabled={!coverage || locating} onClick={locateOrigin}>{locating ? 'Finding your location…' : 'Use my current location'}</button>
+              <button type="button" className="small-action" disabled={!exampleAvailable} onClick={startExample}>Try an example walk</button>
+            </div>
+<p className="field-note">Search by name or click a place on the map. Map clicks set {mapEndpoint(picking, activeEndpoint) === 'origin' ? 'From' : 'To'}.</p></details>
             <label className="timing-menu">Walk timing<select value={mode} onChange={e => switchMode(e.target.value)}>
               <option value="now">Leave now</option><option value="depart">Depart at</option><option value="arrive">Arrive by</option>
             </select></label>
@@ -358,7 +392,7 @@ export default function App() {
                 <label>Arrive-by deadline<input aria-label="Arrival deadline" type="time" required value={deadline} onInput={e => {setDeadline(e.target.value); clearJourney();}} onChange={e => {setDeadline(e.target.value); clearJourney();}}/></label>
                 <label>Max waiting<select aria-label="Maximum waiting" value={wait} onChange={e => {setWait(Number(e.target.value)); clearJourney();}}>{[0, 5, 10, 15, 20, 30, 60].map(n => <option key={n} value={n}>{n} min</option>)}</select></label>
               </div>
-              <p className="field-note">Search from the earliest departure to find a walk that meets the same-day deadline. The Sun Dial previews shadows independently.</p>
+              <p className="field-note">Choose the earliest time you can leave and when you need to arrive.</p>
               {invalidDeadline && <p className="field-note" role="status">The deadline must be after the earliest departure on the selected date.</p>}
             </>}
             {availabilityMessage && <p className="field-note" role="status">{availabilityMessage}</p>}
@@ -366,7 +400,6 @@ export default function App() {
             {startStatus?.error && !unsupportedStart && <p className="field-note" role="status">Could not check the departure: {startStatus.error.message} Try another time.</p>}
             <div className="detour-label"><label htmlFor="detour">Extra walking, at most</label><strong>{detour} min</strong></div>
             <input id="detour" className="detour-slider" type="range" min="0" max="10" step="1" value={detour} onChange={e => {setDetour(Number(e.target.value)); clearJourney();}}/>
-            <details className="routing-options"><summary>Routing options</summary><label>Mapped network<select value={network} onChange={e => {setNetwork(e.target.value); clearJourney();}}><option value="screening">All eligible mapped paths</option><option value="mapped_paths">Separate pedestrian paths only</option></select></label><p>Separate paths are incompletely mapped. All paths may include road centre lines.</p></details>
             <button type="submit" className="find-button" disabled={!origin || !destination || selectionOutside || !startStatus?.result || journeyLoading || (mode !== 'now' && unsupportedWalk) || (mode === 'arrive' && !deadline) || Boolean(invalidDeadline)}>
               {journeyLoading ? <><span className="spinner"/> Checking your journey…</> : <><Sun small/> Find my route</>}
             </button>
@@ -377,35 +410,43 @@ export default function App() {
             <p>{journeyError.message}{unsupportedWalk && ' Choose a different departure and try the walk again.'}</p>
             {['no_nearby_path', 'out_of_coverage', 'endpoint_on_water', 'no_path', 'same_access_point'].includes(journeyError.code) &&
               <p>Try another mapped place or pick a point nearer to an eligible walking path. The destination is kept when you change the origin.</p>}
+            {suggestedAccess && <><p>A mapped path is {Math.round(suggestedAccess.suggested_access_point.off_network_distance_m)} m from your selected {suggestedAccess.endpoint === 'origin' ? 'start' : 'destination'}. The connection is unverified.</p>
+              <button type="button" className="small-action" onClick={() => {
+                const previous = suggestedAccess.endpoint === 'origin' ? origin : destination;
+                selectPlace(suggestedAccess.endpoint, {name:`Path near ${previous?.name || 'selected place'}`, coordinate:suggestedAccess.suggested_access_point.coordinate});
+              }}>Use this mapped {suggestedAccess.endpoint === 'origin' ? 'start' : 'destination'} point</button></>}
           </div>}
-          <JourneyResults view={view} date={date} minimumSun={minimumSun} stretches={stretches} stretchKey={stretchKey}
-            onToggleStretch={toggleStretch}
-            comparison={comparison} onCompare={compareLater} onToggleShadows={mapIndex => setCompared({...comparison, mapIndex})}
-            onInspectDeparture={iso => {updateTiming(dubaiFields(iso)); setMode('depart');}}/>
-          <footer className="panel-footer">Sunlight planning prototype.<br/>Heights, sidewalk positions and access are unverified.</footer>
         </div>
       </aside>
-      <section className={`map-panel${dialOpen ? ' dial-open' : ''}`} aria-label="Living map">
-        <CityMap coverage={coverage} context={context} buildings={buildings} labels={places} shadows={displayedShadows}
-          origin={origin} destination={destination} detected={detected} picking={picking} onPick={pick} view={view} focus={focus} stretch={stretches[stretchKey]?.geometry} fitToken={fitToken}/>
-        <div className="map-heading"><span className="eyebrow">YOUR LIVING MAP</span><h2>Business Bay<span>Dubai, United Arab Emirates</span></h2><span className="map-coverage">{coverage ? `${coverage.metadata.summary.boundary_area_km2.toFixed(2)} km² mapped district` : 'Loading district…'}</span></div>
-        <div className="map-actions"><button type="button" title="Fit district" aria-label="Fit Business Bay district" onClick={() => setFitToken(n => n + 1)}>⌗</button><span className="north" title="North up">N<span>◇</span></span></div>
-        {picking && <div className="pick-notice" role="status">Click to set your {picking === 'origin' ? 'start' : 'destination'}.<button onClick={() => setPicking(null)}>Cancel</button></div>}
-        {pickError && <div className="map-error" role="alert">{pickError}</div>}
-        {preview?.error && !comparison?.rows && <div className="map-error shadow-error" role="status">{unsupportedPreview ? availabilityMessage : preview.error.message}</div>}
-        <div className="map-legend"><span><i className="shade"/>Modelled shade</span><span><i className="route-dash"/>Shortest</span><span><i className="route-line"/>Alternative</span>{view && <span><i className="walking-access-key"/>Walking access</span>}<span><i className="sun"/>{sunAssumption}</span></div>
+      <div className="map-tools-column">
         <div className="sun-dial">
           <button type="button" className="dial-top dial-button" aria-expanded={dialOpen} aria-controls="dial-slider" onClick={() => setDialOpen(open => !open)}>
-            <span className="dial-label"><Sun small/> THE SUN DIAL</span><span className="shadow-status" aria-live="polite">{shadowStatus}</span><strong>{time}<small>UAE {dialOpen ? '⌃' : '⌄'}</small></strong>
+            <span className="dial-label"><Sun small/> MAP TIME</span><span className="shadow-status" aria-live="polite">{shadowStatus}</span><strong>{time}<small>UAE</small><Icon name="chevron" size={16}/></strong>
           </button>
           <div id="dial-slider" hidden={!dialOpen}>
             <input type="range" aria-label="Sun dial time" aria-valuetext={`${dialTime} UAE${unsupportedPreview ? ', unsupported' : ''}`} min="0" max="1439" step="1" value={sliderMinute} onChange={e => previewTime(Number(e.target.value))}/>
             <div className="dial-ticks"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>23:59</span></div>
           </div>
         </div>
-        <div className="map-credit">Local vector map · OSM + GBA · No live map tiles</div>
+      {view && <div className="journey-outcome" aria-label="Route comparison panel">
+          <JourneyResults view={view} date={date} onRouteHover={key => setRouteHover(key ? {view,key} : null)} minimumSun={minimumSun} stretches={stretches} stretchKey={stretchKey}
+            onToggleStretch={toggleStretch}
+            comparison={comparison} onCompare={compareLater} onToggleShadows={mapIndex => setCompared({...comparison, mapIndex})}
+            onInspectDeparture={iso => {updateTiming(dubaiFields(iso)); setMode('depart');}}/>
+      </div>}
+      </div>
+      <section className={`map-panel${dialOpen ? ' dial-open' : ''}`} aria-label="Living map">
+        {exploring && <CityMap emphasizedRoute={routeHover && routeHover.view === view ? routeHover.key : null} coverage={coverage} context={context} buildings={buildings} labels={places} shadows={displayedShadows}
+          origin={origin} destination={destination} detected={detected} picking={picking} onPick={pick} view={view} focus={focus} stretch={stretches[stretchKey]?.geometry} fitToken={fitToken}/>}
+        <div className="map-heading"><h2>Business Bay<span>Dubai, United Arab Emirates</span></h2><span className="map-coverage">{coverage ? `${coverage.metadata.summary.boundary_area_km2.toFixed(2)} km² coverage` : 'Loading map…'}</span></div>
+        <div className="map-actions"><button type="button" title="Fit district" aria-label="Fit Business Bay district" onClick={() => setFitToken(n => n + 1)}><Icon name="fit" size={21}/></button><span className="north" title="North up">N<Icon name="compass" size={23}/></span></div>
+        {picking && <div className="pick-notice" role="status">Click to set your {picking === 'origin' ? 'start' : 'destination'}.<button onClick={() => setPicking(null)}>Cancel</button></div>}
+        {pickError && <div className="map-error" role="alert">{pickError}</div>}
+        {preview?.error && !comparison?.rows && <div className="map-error shadow-error" role="status">{unsupportedPreview ? availabilityMessage : preview.error.message}</div>}
+        <div className="map-legend"><span><i className="shade"/>Modelled shade</span><span><i className="route-dash"/>Shortest</span><span><i className="route-line"/>Alternative</span>{view && <span><i className="walking-access-key"/>Walking access</span>}<span title={sunAssumption}><i className="sun"/>Assumed sun (unknown heights)</span></div>
+        <div className="map-credit">Map data: OpenStreetMap · Building heights: OSM + GBA</div>
       </section>
     </main>
-    <dialog ref={dialog} className="about-dialog" onClose={() => setAbout(false)}><button className="close-dialog" onClick={() => setAbout(false)} aria-label="Close explanation">×</button><span className="eyebrow">SHADE, WITH CONTEXT</span><h2>A model of a moving city.</h2><p>ShadeShift uses mapped buildings, a pedestrian graph and the sun’s position to compare walks in Business Bay.</p><p>Amber shows assumed sunlight where building heights are unknown. Known modelled shade takes precedence. Unmodelled paths remain unknown. Daylight requires solar elevation of at least {minimumSun}°; night is supported separately.</p><p>Routes begin and end at walking access points. Connections to actual entrances are unverified and not included.</p><p className="source-note">© OpenStreetMap contributors · ODbL. GlobalBuildingAtlas, Zhu et al. 2025 · CC BY-NC 4.0 estimated heights. Local prototype.</p><a href="/docs" target="_blank" rel="noreferrer">Explore the data API</a></dialog>
+    <dialog ref={dialog} className="about-dialog" onClose={() => setAbout(false)}><button className="close-dialog" onClick={() => setAbout(false)} aria-label="Close explanation"><Icon name="close"/></button><h2>About ShadeShift</h2><p>Compare walking routes using building shadows at the time you expect to pass each section.</p><p>Amber includes assumed sunlight where building heights are missing. Bridge and covered-path exposure can remain unknown. The available data supports daylight calculations when the sun is at least {minimumSun}° above the horizon.</p><p>Heights, sidewalk positions and access are unverified. Routes use nearby mapped paths; connections to building entrances are not included.</p><p className="source-note">© OpenStreetMap contributors · ODbL. GlobalBuildingAtlas, Zhu et al. 2025 · CC BY-NC 4.0 estimated heights.</p><a href="/docs" target="_blank" rel="noreferrer">API documentation</a></dialog>
   </div>;
 }

@@ -34,7 +34,7 @@ Original data attributes, unknowns and provenance are retained byte-for-byte.
 This archive does not grant new rights or resolve mixed-database licensing.
 Prepared locally for the existing educational team workflow; not uploaded or
 sent by this tool. Keep out of the public source repository. Preserve this
-notice and review DATA_SOURCES.md before any further distribution or reuse.
+notice and review docs/DATA_SOURCES.md before any further distribution or reuse.
 
 Predictions are not field-verified navigation or medical safety guidance.
 Shadow buffer: 2.2 km; supported daylight solar elevation >=25 degrees.

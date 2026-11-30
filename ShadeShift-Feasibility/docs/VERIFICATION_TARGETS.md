@@ -45,9 +45,9 @@ P3–P5 are modelled along road geometry, with sparse sidewalk detail. A sidewal
 
 ## Visuals
 
-![Verification map](outputs/maps/business_bay_verification_map.png)
+![Verification map](../outputs/maps/business_bay_verification_map.png)
 
-![Six building extrusions](outputs/maps/business_bay_buildings_3d.png)
+![Six building extrusions](../outputs/maps/business_bay_buildings_3d.png)
 
 ## Reproduction check
 

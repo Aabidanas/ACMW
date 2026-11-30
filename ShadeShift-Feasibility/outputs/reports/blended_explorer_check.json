@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-30",
+  "scope": "Explorer visual refinement; full map with blended panels, no palms",
+  "tests": {
+    "frontend_passed": 17,
+    "build": "passed",
+    "detector_findings": []
+  },
+  "browser": {
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "desktop": "Planner title, core fields, detour slider and submit visible without overlap",
+    "mobile": "Both endpoints and full routes visible; no horizontal overflow",
+    "details": "Exposure details expands; longest-stretch and same-route ten-minute tools operate",
+    "ten_minute": "12:00 arrival12:13 exposure8.4min assumed7.7;12:10 arrival12:23 exposure9.0min assumed8.4",
+    "infeasible_deadline": "12:00 earliest /12:01 deadline /0wait -> No departure fits this time window; baseline arrival12:13 retained",
+    "console_errors": []
+  },
+  "review": "ship; planner reachability, mobile framing and infeasible status findings resolved",
+  "limits": [
+    "Real map is flatter than illustrative reference",
+    "Mobile panels stack instead of floating",
+    "No weather additions or backend/data changes",
+    "No public deployment or GitHub push"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-01",
+  "removed": "Exposure & route details,including Show stretch",
+  "tests": 19,
+  "build": "passed",
+  "browser": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "document_height": 900,
+      "legend_bottom": 871,
+      "submit_bottom": 673.875
+    },
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "document_height": 720,
+      "legend_bottom": 691,
+      "submit_bottom": 563.47,
+      "arrive_by_submit_bottom": 651.28
+    }
+  ],
+  "console_errors": [],
+  "backend_changes": false
+}
