@@ -1,0 +1,53 @@
+[
+  {
+    "label": "P1",
+    "lon": 55.2614374,
+    "lat": 25.1910917,
+    "x": 324815.6081549034,
+    "y": 2787262.7379511194,
+    "check": "Check the actual bus stop connection: POI is 23.9 m from the graph node; no connector was invented.",
+    "way_ids": []
+  },
+  {
+    "label": "P2",
+    "lon": 55.2668184,
+    "lat": 25.1927499,
+    "x": 325367.1659585481,
+    "y": 2787428.964363401,
+    "check": "Check the actual shop entrance connection: POI is 14.4 m from the graph node; no connector was invented.",
+    "way_ids": []
+  },
+  {
+    "label": "P3",
+    "lon": 55.261677225719126,
+    "lat": 25.191983315593916,
+    "x": 324842.6506431995,
+    "y": 2787337.290475009,
+    "check": "27 m mapped tertiary section. Sidewalk tags: ['right']. Verify which side is walkable, crossings, public access and the real sidewalk position.",
+    "way_ids": [
+      254244750
+    ]
+  },
+  {
+    "label": "P4",
+    "lon": 55.26295928057922,
+    "lat": 25.193452166668855,
+    "x": 324973.9590544681,
+    "y": 2787498.317984561,
+    "check": "125 m mapped service section. Sidewalk tags: absent. Verify which side is walkable, crossings, public access and the real sidewalk position.",
+    "way_ids": [
+      1095923678
+    ]
+  },
+  {
+    "label": "P5",
+    "lon": 55.266278899370505,
+    "lat": 25.19396800021311,
+    "x": 325309.24911107356,
+    "y": 2787551.1390694086,
+    "check": "84 m mapped tertiary section. Sidewalk tags: ['right']. Verify which side is walkable, crossings, public access and the real sidewalk position.",
+    "way_ids": [
+      484101121
+    ]
+  }
+]

@@ -1,0 +1,144 @@
+[
+  {
+    "osmid": 1414376402,
+    "name": null,
+    "highway": "footway",
+    "bridge": "yes",
+    "tunnel": null,
+    "covered": null,
+    "indoor": null,
+    "layer": "1",
+    "level": null,
+    "quality_flags": [
+      "public_access_not_explicit",
+      "elevation_or_indoor_exposure_unmodelled"
+    ],
+    "length_m": 224.49287087811777,
+    "pairs": [
+      1,
+      4,
+      7
+    ]
+  },
+  {
+    "osmid": 700932965,
+    "name": null,
+    "highway": "footway",
+    "bridge": null,
+    "tunnel": null,
+    "covered": "yes",
+    "indoor": null,
+    "layer": null,
+    "level": null,
+    "quality_flags": [
+      "public_access_not_explicit",
+      "covered_path_needs_separate_model"
+    ],
+    "length_m": 39.77872611713603,
+    "pairs": [
+      3
+    ]
+  },
+  {
+    "osmid": 700932964,
+    "name": null,
+    "highway": "footway",
+    "bridge": null,
+    "tunnel": null,
+    "covered": "yes",
+    "indoor": null,
+    "layer": null,
+    "level": null,
+    "quality_flags": [
+      "public_access_not_explicit",
+      "covered_path_needs_separate_model"
+    ],
+    "length_m": 2.4549423796086987,
+    "pairs": [
+      3
+    ]
+  },
+  {
+    "osmid": [
+      700932961,
+      700932963
+    ],
+    "name": null,
+    "highway": [
+      "steps",
+      "footway"
+    ],
+    "bridge": null,
+    "tunnel": null,
+    "covered": "yes",
+    "indoor": null,
+    "layer": null,
+    "level": null,
+    "quality_flags": [
+      "public_access_not_explicit",
+      "covered_path_needs_separate_model",
+      "stairs"
+    ],
+    "length_m": 20.020723838406845,
+    "pairs": [
+      3
+    ]
+  },
+  {
+    "osmid": 700932963,
+    "name": null,
+    "highway": "footway",
+    "bridge": null,
+    "tunnel": null,
+    "covered": "yes",
+    "indoor": null,
+    "layer": null,
+    "level": null,
+    "quality_flags": [
+      "public_access_not_explicit",
+      "covered_path_needs_separate_model"
+    ],
+    "length_m": 0.8430483404496871,
+    "pairs": [
+      3
+    ]
+  },
+  {
+    "osmid": 1414376399,
+    "name": null,
+    "highway": "footway",
+    "bridge": "yes",
+    "tunnel": null,
+    "covered": null,
+    "indoor": null,
+    "layer": "1",
+    "level": null,
+    "quality_flags": [
+      "public_access_not_explicit",
+      "elevation_or_indoor_exposure_unmodelled"
+    ],
+    "length_m": 198.47046363110087,
+    "pairs": [
+      3
+    ]
+  },
+  {
+    "osmid": 470187163,
+    "name": null,
+    "highway": "footway",
+    "bridge": "yes",
+    "tunnel": null,
+    "covered": null,
+    "indoor": null,
+    "layer": "1",
+    "level": null,
+    "quality_flags": [
+      "public_access_not_explicit",
+      "elevation_or_indoor_exposure_unmodelled"
+    ],
+    "length_m": 266.54162133219126,
+    "pairs": [
+      6
+    ]
+  }
+]

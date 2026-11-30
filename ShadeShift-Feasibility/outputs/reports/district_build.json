@@ -1,0 +1,87 @@
+{
+  "boundary_area_km2": 6.574826619516034,
+  "osm_core": {
+    "features": 957,
+    "parents": 627,
+    "parts": 330,
+    "explicit": 383,
+    "floor_estimates": 121,
+    "gba_estimates": 0,
+    "unknown": 453,
+    "usable_pct": 52.66457680250783,
+    "feature_area_weighted_pct": 69.31030790572294
+  },
+  "combined_core": {
+    "features": 957,
+    "parents": 627,
+    "parts": 330,
+    "explicit": 383,
+    "floor_estimates": 121,
+    "gba_estimates": 388,
+    "unknown": 65,
+    "usable_pct": 93.20794148380355,
+    "feature_area_weighted_pct": 87.34009241439408
+  },
+  "combined_buffer": {
+    "features": 24139,
+    "parents": 23461,
+    "parts": 678,
+    "explicit": 1624,
+    "floor_estimates": 388,
+    "gba_estimates": 5227,
+    "unknown": 16900,
+    "usable_pct": 29.9888147810597,
+    "feature_area_weighted_pct": 55.2980153200627
+  },
+  "geometry_invalid_before": 0,
+  "duplicate_groups": 73,
+  "duplicate_height_conflicts": 17,
+  "parent_models_excluded": 72,
+  "shadow_supported_core_features": 853,
+  "gba_crop_features": 17381,
+  "gba_core_features": 685,
+  "gba_unmatched_diagnostic_features": 155,
+  "height_match_pairs": 6562,
+  "ambiguous_osm_matches": 0,
+  "ambiguous_gba_matches": 23,
+  "rejected_way_counts": {
+    "foot_restricted": 1300,
+    "prohibited_highway": 647,
+    "access_restricted_or_destination_only": 734,
+    "area_without_linear_route": 6,
+    "cycleway_foot_permission_unestablished": 34
+  },
+  "removed_pedestrian_direction_edges": 0,
+  "network": {
+    "inside": {
+      "nodes": 1645,
+      "directed_edges": 4280,
+      "weak_components": 21,
+      "strong_components": 21,
+      "largest_weak_pct": 95.80547112462006,
+      "largest_strong_pct": 95.80547112462006
+    },
+    "halo": {
+      "nodes": 2543,
+      "directed_edges": 6570,
+      "weak_components": 47,
+      "strong_components": 47,
+      "largest_weak_pct": 89.46126622099882,
+      "largest_strong_pct": 89.46126622099882
+    },
+    "mapped_paths": {
+      "nodes": 486,
+      "directed_edges": 884,
+      "weak_components": 69,
+      "strong_components": 69,
+      "largest_weak_pct": 12.962962962962964,
+      "largest_strong_pct": 12.962962962962964
+    }
+  },
+  "pois": 139,
+  "timings": {
+    "osm_buildings_read_s": 45.932412300026044,
+    "building_enrichment_s": 237.75274090003222,
+    "total_s": 332.1732311999658
+  }
+}

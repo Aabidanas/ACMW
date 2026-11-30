@@ -1,0 +1,19 @@
+[
+  {
+    "path": "/health",
+    "status": 200,
+    "body": {
+      "status": "ready",
+      "dataset_id": "f50e9c97bd965e31b8a11302",
+      "api_version": "0.1.0"
+    }
+  },
+  {
+    "path": "/docs",
+    "status": 200
+  },
+  {
+    "path": "/api/shadows",
+    "status": 200
+  }
+]

@@ -1,0 +1,603 @@
+{
+  "status": "complete",
+  "requests": [
+    {
+      "name": "district_tile_321000_2784000.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.22379626329522,25.161406211044312,55.238869629756834,25.175123866905857",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.22379626329522,25.161406211044312,55.238869629756834,25.175123866905857",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 4392644,
+      "seconds": 5.322015599929728,
+      "acquired_utc": "2026-11-30T09:42:11.339400+00:00"
+    },
+    {
+      "name": "district_tile_321000_2785500.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.22359992043071,25.174946005071483,55.23867507037746,25.188663743489354",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.22359992043071,25.174946005071483,55.23867507037746,25.188663743489354",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 4535428,
+      "seconds": 4.877241100068204,
+      "acquired_utc": "2026-11-30T09:42:17.328439+00:00"
+    },
+    {
+      "name": "district_tile_321000_2787000.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.22340343545708,25.188485772898716,55.238480370145275,25.202203593885447",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.22340343545708,25.188485772898716,55.238480370145275,25.202203593885447",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 2789449,
+      "seconds": 8.043887099949643,
+      "acquired_utc": "2026-11-30T09:42:26.446666+00:00"
+    },
+    {
+      "name": "district_tile_322500_2782500.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.238869629756834,25.148044035219876,55.25393971444821,25.161760223602204",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.238869629756834,25.148044035219876,55.25393971444821,25.161760223602204",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 2069460,
+      "seconds": 10.037408100091852,
+      "acquired_utc": "2026-11-30T09:42:37.568537+00:00"
+    },
+    {
+      "name": "district_tile_322500_2784000.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.23867507037746,25.161583964145755,55.25374693617921,25.175300234181854",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.23867507037746,25.161583964145755,55.25374693617921,25.175300234181854",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 4318634,
+      "seconds": 25.726452799979597,
+      "acquired_utc": "2026-11-30T09:43:04.356338+00:00"
+    },
+    {
+      "name": "district_tile_322500_2785500.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.238480370145275,25.175123866905857,55.253554018312535,25.188840218608057",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.238480370145275,25.175123866905857,55.253554018312535,25.188840218608057",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 3756084,
+      "seconds": 3.7779001001035795,
+      "acquired_utc": "2026-11-30T09:43:09.257925+00:00"
+    },
+    {
+      "name": "district_tile_322500_2787000.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.23828552899217,25.188663743489354,55.25336096078073,25.202380176870022",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.23828552899217,25.188663743489354,55.25336096078073,25.202380176870022",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 5573073,
+      "seconds": 3.765214700018987,
+      "acquired_utc": "2026-11-30T09:43:14.104545+00:00"
+    },
+    {
+      "name": "district_tile_322500_2788500.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.23809054685003,25.202203593885447,55.253167763516316,25.21592010895696",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.23809054685003,25.202203593885447,55.253167763516316,25.21592010895696",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 3867152,
+      "seconds": 4.894626300083473,
+      "acquired_utc": "2026-11-30T09:43:20.125192+00:00"
+    },
+    {
+      "name": "district_tile_324000_2782500.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.25374693617921,25.14822018687989,55.26881552007533,25.161934989358585",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.25374693617921,25.14822018687989,55.26881552007533,25.161934989358585",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 5245896,
+      "seconds": 7.921554200001992,
+      "acquired_utc": "2026-11-30T09:43:29.117054+00:00"
+    },
+    {
+      "name": "district_tile_324000_2784000.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.253554018312535,25.161760223602204,55.26862438219925,25.175475106844388",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.253554018312535,25.161760223602204,55.26862438219925,25.175475106844388",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 3801502,
+      "seconds": 1.9435769999399781,
+      "acquired_utc": "2026-11-30T09:43:32.156408+00:00"
+    },
+    {
+      "name": "district_tile_324000_2788500.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.2529744264517,25.202380176870022,55.26805013784063,25.216095302475715",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.2529744264517,25.202380176870022,55.26805013784063,25.216095302475715",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 4184351,
+      "seconds": 3.1174909999826923,
+      "acquired_utc": "2026-11-30T09:43:36.359137+00:00"
+    },
+    {
+      "name": "district_tile_324000_2790000.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.25278094951926,25.21592010895696,55.267858445921185,25.229635315374914",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.25278094951926,25.21592010895696,55.267858445921185,25.229635315374914",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 5436428,
+      "seconds": 2.6502915000310168,
+      "acquired_utc": "2026-11-30T09:43:40.115158+00:00"
+    },
+    {
+      "name": "district_tile_325500_2782500.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.26862438219925,25.148394845753057,55.283691464046115,25.16210826136031",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.26862438219925,25.148394845753057,55.283691464046115,25.16210826136031",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 3492853,
+      "seconds": 2.237588500021957,
+      "acquired_utc": "2026-11-30T09:43:43.489815+00:00"
+    },
+    {
+      "name": "district_tile_325500_2784000.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.2684331059127,25.161934989358585,55.283501966629764,25.175648484838803",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.2684331059127,25.161934989358585,55.283501966629764,25.175648484838803",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 3599745,
+      "seconds": 4.084787999978289,
+      "acquired_utc": "2026-11-30T09:43:48.662978+00:00"
+    },
+    {
+      "name": "district_tile_325500_2788500.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.267858445921185,25.20255526341371,55.2829326507762,25.21626899858482",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.267858445921185,25.20255526341371,55.2829326507762,25.21626899858482",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 4297612,
+      "seconds": 2.2845170999644324,
+      "acquired_utc": "2026-11-30T09:43:52.025235+00:00"
+    },
+    {
+      "name": "district_tile_327000_2782500.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.283501966629764,25.14856801178481,55.29856754517386,25.16228003955323",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.283501966629764,25.14856801178481,55.29856754517386,25.16228003955323",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 3867897,
+      "seconds": 1.973707600031048,
+      "acquired_utc": "2026-11-30T09:43:55.075346+00:00"
+    },
+    {
+      "name": "district_tile_327000_2784000.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.283312331990196,25.16210826136031,55.29837968828347,25.17582036811093",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.283312331990196,25.16210826136031,55.29837968828347,25.17582036811093",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 1222548,
+      "seconds": 1.3035582000156865,
+      "acquired_utc": "2026-11-30T09:43:57.455288+00:00"
+    },
+    {
+      "name": "district_tile_327000_2785500.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.28312256006113,25.175648484838803,55.2981916953572,25.189360670583444",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.28312256006113,25.175648484838803,55.2981916953572,25.189360670583444",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 2092293,
+      "seconds": 1.7667343000648543,
+      "acquired_utc": "2026-11-30T09:44:00.264995+00:00"
+    },
+    {
+      "name": "district_tile_327000_2787000.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.2829326507762,25.18918868220955,55.29800356632932,25.202900946960042",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.2829326507762,25.18918868220955,55.29800356632932,25.202900946960042",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 2931637,
+      "seconds": 3.104591300012544,
+      "acquired_utc": "2026-11-30T09:44:04.426690+00:00"
+    },
+    {
+      "name": "district_tile_327000_2788500.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.282742604069,25.202728853461807,55.29781530113406,25.216441197229997",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.282742604069,25.202728853461807,55.29781530113406,25.216441197229997",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 2277338,
+      "seconds": 1.7886278999503702,
+      "acquired_utc": "2026-11-30T09:44:07.288140+00:00"
+    },
+    {
+      "name": "district_tile_328500_2784000.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.2981916953572,25.16228003955323,55.313257545973045,25.17599075660707",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.2981916953572,25.16228003955323,55.313257545973045,25.17599075660707",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 2968701,
+      "seconds": 1.7090987999690697,
+      "acquired_utc": "2026-11-30T09:44:10.057752+00:00"
+    },
+    {
+      "name": "district_tile_328500_2785500.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.29800356632932,25.17582036811093,55.313071194825774,25.189531163267628",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.29800356632932,25.17582036811093,55.313071194825774,25.189531163267628",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 2992518,
+      "seconds": 1.89477670006454,
+      "acquired_utc": "2026-11-30T09:44:13.014590+00:00"
+    },
+    {
+      "name": "district_tile_328500_2787000.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.29781530113406,25.189360670583444,55.312884708764884,25.203071543854634",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.29781530113406,25.189360670583444,55.312884708764884,25.203071543854634",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 1863615,
+      "seconds": 1.509847000008449,
+      "acquired_utc": "2026-11-30T09:44:15.604834+00:00"
+    },
+    {
+      "name": "district_tile_328500_2788500.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.29762689970557,25.202900946960042,55.31269808772514,25.216611898357417",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.29762689970557,25.202900946960042,55.31269808772514,25.216611898357417",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 1139009,
+      "seconds": 2.6305638999911025,
+      "acquired_utc": "2026-11-30T09:44:19.277243+00:00"
+    },
+    {
+      "name": "district_tile_330000_2784000.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.313071194825774,25.162450323883704,55.328135538511084,25.17615965027398",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.313071194825774,25.162450323883704,55.328135538511084,25.17615965027398",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 1882065,
+      "seconds": 1.5818017999408767,
+      "acquired_utc": "2026-11-30T09:44:21.900002+00:00"
+    },
+    {
+      "name": "district_tile_330000_2785500.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.312884708764884,25.17599075660707,55.32795082920798,25.1897001602088",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.312884708764884,25.17599075660707,55.32795082920798,25.1897001602088",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 1866645,
+      "seconds": 2.265140400035307,
+      "acquired_utc": "2026-11-30T09:44:25.277213+00:00"
+    },
+    {
+      "name": "district_tile_330000_2787000.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.31269808772514,25.189531163267628,55.32776598617927,25.20324064409227",
+      "final_url": "https://api.openstreetmap.org/api/0.6/map?bbox=55.31269808772514,25.189531163267628,55.32776598617927,25.20324064409227",
+      "content_type": "application/xml; charset=utf-8",
+      "status": 200,
+      "bytes": 1317679,
+      "seconds": 2.2322567999362946,
+      "acquired_utc": "2026-11-30T09:44:28.569222+00:00"
+    }
+  ],
+  "successful_tiles": [
+    {
+      "file": "business_bay.osm",
+      "bbox": [
+        55.25508739307802,
+        25.17922026590011,
+        55.278912606921985,
+        25.200779734099893
+      ],
+      "cached": true
+    },
+    {
+      "file": "business_bay_buffer_0.osm",
+      "bbox": [
+        55.24913108961703,
+        25.17383039885016,
+        55.267,
+        25.19
+      ],
+      "cached": true
+    },
+    {
+      "file": "business_bay_buffer_1.osm",
+      "bbox": [
+        55.24913108961703,
+        25.19,
+        55.267,
+        25.206169601149842
+      ],
+      "cached": true
+    },
+    {
+      "file": "business_bay_buffer_2.osm",
+      "bbox": [
+        55.267,
+        25.17383039885016,
+        55.284868910382976,
+        25.19
+      ],
+      "cached": true
+    },
+    {
+      "file": "business_bay_buffer_3.osm",
+      "bbox": [
+        55.267,
+        25.19,
+        55.284868910382976,
+        25.206169601149842
+      ],
+      "cached": true
+    },
+    {
+      "file": "district_tile_321000_2784000.osm",
+      "bbox": [
+        55.22379626329522,
+        25.161406211044312,
+        55.238869629756834,
+        25.175123866905857
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_321000_2785500.osm",
+      "bbox": [
+        55.22359992043071,
+        25.174946005071483,
+        55.23867507037746,
+        25.188663743489354
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_321000_2787000.osm",
+      "bbox": [
+        55.22340343545708,
+        25.188485772898716,
+        55.238480370145275,
+        25.202203593885447
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_322500_2782500.osm",
+      "bbox": [
+        55.238869629756834,
+        25.148044035219876,
+        55.25393971444821,
+        25.161760223602204
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_322500_2784000.osm",
+      "bbox": [
+        55.23867507037746,
+        25.161583964145755,
+        55.25374693617921,
+        25.175300234181854
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_322500_2785500.osm",
+      "bbox": [
+        55.238480370145275,
+        25.175123866905857,
+        55.253554018312535,
+        25.188840218608057
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_322500_2787000.osm",
+      "bbox": [
+        55.23828552899217,
+        25.188663743489354,
+        55.25336096078073,
+        25.202380176870022
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_322500_2788500.osm",
+      "bbox": [
+        55.23809054685003,
+        25.202203593885447,
+        55.253167763516316,
+        25.21592010895696
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_324000_2782500.osm",
+      "bbox": [
+        55.25374693617921,
+        25.14822018687989,
+        55.26881552007533,
+        25.161934989358585
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_324000_2784000.osm",
+      "bbox": [
+        55.253554018312535,
+        25.161760223602204,
+        55.26862438219925,
+        25.175475106844388
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_324000_2788500.osm",
+      "bbox": [
+        55.2529744264517,
+        25.202380176870022,
+        55.26805013784063,
+        25.216095302475715
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_324000_2790000.osm",
+      "bbox": [
+        55.25278094951926,
+        25.21592010895696,
+        55.267858445921185,
+        25.229635315374914
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_325500_2782500.osm",
+      "bbox": [
+        55.26862438219925,
+        25.148394845753057,
+        55.283691464046115,
+        25.16210826136031
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_325500_2784000.osm",
+      "bbox": [
+        55.2684331059127,
+        25.161934989358585,
+        55.283501966629764,
+        25.175648484838803
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_325500_2788500.osm",
+      "bbox": [
+        55.267858445921185,
+        25.20255526341371,
+        55.2829326507762,
+        25.21626899858482
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_327000_2782500.osm",
+      "bbox": [
+        55.283501966629764,
+        25.14856801178481,
+        55.29856754517386,
+        25.16228003955323
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_327000_2784000.osm",
+      "bbox": [
+        55.283312331990196,
+        25.16210826136031,
+        55.29837968828347,
+        25.17582036811093
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_327000_2785500.osm",
+      "bbox": [
+        55.28312256006113,
+        25.175648484838803,
+        55.2981916953572,
+        25.189360670583444
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_327000_2787000.osm",
+      "bbox": [
+        55.2829326507762,
+        25.18918868220955,
+        55.29800356632932,
+        25.202900946960042
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_327000_2788500.osm",
+      "bbox": [
+        55.282742604069,
+        25.202728853461807,
+        55.29781530113406,
+        25.216441197229997
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_328500_2784000.osm",
+      "bbox": [
+        55.2981916953572,
+        25.16228003955323,
+        55.313257545973045,
+        25.17599075660707
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_328500_2785500.osm",
+      "bbox": [
+        55.29800356632932,
+        25.17582036811093,
+        55.313071194825774,
+        25.189531163267628
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_328500_2787000.osm",
+      "bbox": [
+        55.29781530113406,
+        25.189360670583444,
+        55.312884708764884,
+        25.203071543854634
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_328500_2788500.osm",
+      "bbox": [
+        55.29762689970557,
+        25.202900946960042,
+        55.31269808772514,
+        25.216611898357417
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_330000_2784000.osm",
+      "bbox": [
+        55.313071194825774,
+        25.162450323883704,
+        55.328135538511084,
+        25.17615965027398
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_330000_2785500.osm",
+      "bbox": [
+        55.312884708764884,
+        25.17599075660707,
+        55.32795082920798,
+        25.1897001602088
+      ],
+      "cached": false
+    },
+    {
+      "file": "district_tile_330000_2787000.osm",
+      "bbox": [
+        55.31269808772514,
+        25.189531163267628,
+        55.32776598617927,
+        25.20324064409227
+      ],
+      "cached": false
+    }
+  ],
+  "element_counts": {
+    "node": 328853,
+    "relation": 957,
+    "way": 49052
+  },
+  "merged_file": "data/raw/business_bay_district.osm"
+}

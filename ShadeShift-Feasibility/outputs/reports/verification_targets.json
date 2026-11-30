@@ -1,0 +1,1212 @@
+{
+  "timestamp": "2026-11-30T12:00:00+04:00",
+  "source": "Local OSM/GBA snapshot; names are OSM labels, not independently verified",
+  "replay": {
+    "baseline": {
+      "recalculated_sun_s": 562.4323559569946,
+      "saved_sun_s": 562.4323559569946,
+      "difference_s": 0.0
+    },
+    "best_evaluated": {
+      "recalculated_sun_s": 340.91620749415694,
+      "saved_sun_s": 340.9162074941569,
+      "difference_s": 5.684341886080802e-14
+    }
+  },
+  "buildings": [
+    {
+      "building_id": "way/532853132",
+      "name": "Falcon Tower",
+      "spatial_parent_name": null,
+      "height_m": 163.0,
+      "min_height_m": 0,
+      "height_source": "osm_explicit",
+      "floor_count": 42.0,
+      "osm_height_raw": "163",
+      "osm_levels_raw": "42",
+      "building_part": null,
+      "lon": 55.26324424997044,
+      "lat": 25.193510050175064,
+      "gross_baseline_shade_s": 0.0,
+      "gross_best_shade_s": 60.23042450449189,
+      "osm_url": "https://www.openstreetmap.org/way/532853132",
+      "exclusive_baseline_shade_s": 0.0,
+      "exclusive_best_shade_s": 51.013964245819274,
+      "effect_on_sun_saving_s": 51.013964245819274,
+      "label": "B1"
+    },
+    {
+      "building_id": "way/685000020",
+      "name": "Unnamed mapped building",
+      "spatial_parent_name": null,
+      "height_m": 210.0,
+      "min_height_m": 0,
+      "height_source": "osm_explicit",
+      "floor_count": 49.0,
+      "osm_height_raw": "210",
+      "osm_levels_raw": "49",
+      "building_part": null,
+      "lon": 55.261796949980685,
+      "lat": 25.191424800148386,
+      "gross_baseline_shade_s": 0.0,
+      "gross_best_shade_s": 89.49917330802482,
+      "osm_url": "https://www.openstreetmap.org/way/685000020",
+      "exclusive_baseline_shade_s": 0.0,
+      "exclusive_best_shade_s": 37.82496424250959,
+      "effect_on_sun_saving_s": 37.82496424250959,
+      "label": "B2"
+    },
+    {
+      "building_id": "way/532853128",
+      "name": "City Premiere Hotel Apartment",
+      "spatial_parent_name": null,
+      "height_m": 140.0,
+      "min_height_m": 0,
+      "height_source": "osm_explicit",
+      "floor_count": 43.0,
+      "osm_height_raw": "140",
+      "osm_levels_raw": "43",
+      "building_part": null,
+      "lon": 55.26290710086424,
+      "lat": 25.193037350165607,
+      "gross_baseline_shade_s": 0.0,
+      "gross_best_shade_s": 45.26923724613371,
+      "osm_url": "https://www.openstreetmap.org/way/532853128",
+      "exclusive_baseline_shade_s": 0.0,
+      "exclusive_best_shade_s": 36.052776987461094,
+      "effect_on_sun_saving_s": 36.052776987461094,
+      "label": "B3"
+    },
+    {
+      "building_id": "way/532853133",
+      "name": "Manazel Al Safa Tower",
+      "spatial_parent_name": null,
+      "height_m": 248.0,
+      "min_height_m": 0,
+      "height_source": "osm_explicit",
+      "floor_count": 59.0,
+      "osm_height_raw": "248",
+      "osm_levels_raw": "59",
+      "building_part": null,
+      "lon": 55.263726945280894,
+      "lat": 25.19383405008204,
+      "gross_baseline_shade_s": 0.0,
+      "gross_best_shade_s": 34.49513210958148,
+      "osm_url": "https://www.openstreetmap.org/way/532853133",
+      "exclusive_baseline_shade_s": 0.0,
+      "exclusive_best_shade_s": 34.495132109581476,
+      "effect_on_sun_saving_s": 34.495132109581476,
+      "label": "B4"
+    },
+    {
+      "building_id": "way/532853124",
+      "name": "MBK Tower",
+      "spatial_parent_name": null,
+      "height_m": 200.0,
+      "min_height_m": 0,
+      "height_source": "osm_explicit",
+      "floor_count": 59.0,
+      "osm_height_raw": "200",
+      "osm_levels_raw": "59",
+      "building_part": null,
+      "lon": 55.262247899974874,
+      "lat": 25.19236410013572,
+      "gross_baseline_shade_s": 0.0,
+      "gross_best_shade_s": 47.59410559634849,
+      "osm_url": "https://www.openstreetmap.org/way/532853124",
+      "exclusive_baseline_shade_s": 0.0,
+      "exclusive_best_shade_s": 33.65456274446065,
+      "effect_on_sun_saving_s": 33.65456274446065,
+      "label": "B5"
+    },
+    {
+      "building_id": "way/532853125",
+      "name": "Escape Tower",
+      "spatial_parent_name": null,
+      "height_m": 172.0,
+      "min_height_m": 0,
+      "height_source": "osm_explicit",
+      "floor_count": 40.0,
+      "osm_height_raw": "172",
+      "osm_levels_raw": "40",
+      "building_part": null,
+      "lon": 55.26196663076733,
+      "lat": 25.191896202923864,
+      "gross_baseline_shade_s": 0.0,
+      "gross_best_shade_s": 78.5378646485533,
+      "osm_url": "https://www.openstreetmap.org/way/532853125",
+      "exclusive_baseline_shade_s": 0.0,
+      "exclusive_best_shade_s": 12.924112731150217,
+      "effect_on_sun_saving_s": 12.924112731150217,
+      "label": "B6"
+    },
+    {
+      "building_id": "way/399870575",
+      "name": "Executive Tower B",
+      "spatial_parent_name": null,
+      "height_m": 190.0,
+      "min_height_m": 0,
+      "height_source": "osm_explicit",
+      "floor_count": 48.0,
+      "osm_height_raw": "190",
+      "osm_levels_raw": "48",
+      "building_part": null,
+      "lon": 55.266481299977535,
+      "lat": 25.192775100234588,
+      "gross_baseline_shade_s": 146.5772656913542,
+      "gross_best_shade_s": 158.938940482041,
+      "osm_url": "https://www.openstreetmap.org/way/399870575",
+      "exclusive_baseline_shade_s": 88.13628741964258,
+      "exclusive_best_shade_s": 100.49796221032942,
+      "effect_on_sun_saving_s": 12.361674790686834,
+      "label": "B7"
+    },
+    {
+      "building_id": "way/399870245",
+      "name": "Executive Tower C",
+      "spatial_parent_name": null,
+      "height_m": 114.0,
+      "min_height_m": 0,
+      "height_source": "osm_explicit",
+      "floor_count": 29.0,
+      "osm_height_raw": "114",
+      "osm_levels_raw": "29",
+      "building_part": null,
+      "lon": 55.26689670002975,
+      "lat": 25.191815550083692,
+      "gross_baseline_shade_s": 18.525260120345152,
+      "gross_best_shade_s": 18.525260120345152,
+      "osm_url": "https://www.openstreetmap.org/way/399870245",
+      "exclusive_baseline_shade_s": 11.271810043539729,
+      "exclusive_best_shade_s": 11.271810043584445,
+      "effect_on_sun_saving_s": 4.4716230718222505e-11,
+      "label": "B8"
+    },
+    {
+      "building_id": "way/532848582",
+      "name": "Aspect Tower",
+      "spatial_parent_name": null,
+      "height_m": 135.0,
+      "min_height_m": 0,
+      "height_source": "osm_explicit",
+      "floor_count": 40.0,
+      "osm_height_raw": "135",
+      "osm_levels_raw": "40",
+      "building_part": null,
+      "lon": 55.26644137810902,
+      "lat": 25.19217548232747,
+      "gross_baseline_shade_s": 53.84224003109487,
+      "gross_best_shade_s": 53.84224003109487,
+      "osm_url": "https://www.openstreetmap.org/way/532848582",
+      "exclusive_baseline_shade_s": 0.0,
+      "exclusive_best_shade_s": 0.0,
+      "effect_on_sun_saving_s": 0.0,
+      "label": "B9"
+    },
+    {
+      "building_id": "way/532848583",
+      "name": "Unnamed mapped building",
+      "spatial_parent_name": "Bay Avenue \u200bMall",
+      "height_m": 102.4,
+      "min_height_m": 0,
+      "height_source": "osm_floor_estimate",
+      "floor_count": 32.0,
+      "osm_height_raw": null,
+      "osm_levels_raw": "32",
+      "building_part": null,
+      "lon": 55.26699464401564,
+      "lat": 25.192300297630368,
+      "gross_baseline_shade_s": 2.6547118362533215,
+      "gross_best_shade_s": 2.6547118362533215,
+      "osm_url": "https://www.openstreetmap.org/way/532848583",
+      "exclusive_baseline_shade_s": 0.0,
+      "exclusive_best_shade_s": 0.0,
+      "effect_on_sun_saving_s": 0.0,
+      "label": "B10"
+    },
+    {
+      "building_id": "way/1146969101",
+      "name": "Paramount Hotel Midtown",
+      "spatial_parent_name": null,
+      "height_m": 258.0,
+      "min_height_m": 0,
+      "height_source": "osm_explicit",
+      "floor_count": 63.0,
+      "osm_height_raw": "258",
+      "osm_levels_raw": "63",
+      "building_part": null,
+      "lon": 55.265358169711725,
+      "lat": 25.193409521186922,
+      "gross_baseline_shade_s": 66.64403463947168,
+      "gross_best_shade_s": 66.64403463947168,
+      "osm_url": "https://www.openstreetmap.org/way/1146969101",
+      "exclusive_baseline_shade_s": 66.64403463947168,
+      "exclusive_best_shade_s": 66.64403463947168,
+      "effect_on_sun_saving_s": 0.0,
+      "label": "B11"
+    }
+  ],
+  "route_sections": [
+    {
+      "route": "baseline",
+      "u": 10035986672,
+      "v": 10035986682,
+      "length_m": 20.43433644770592,
+      "highway": "service",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        1095857059
+      ],
+      "lon": 55.26151833245073,
+      "lat": 25.191321503732123,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 10035986682,
+      "v": 10035986688,
+      "length_m": 26.120297174071013,
+      "highway": "service",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        1095857060
+      ],
+      "lon": 55.26171366429807,
+      "lat": 25.1912245875634,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 10035986688,
+      "v": 10035986668,
+      "length_m": 23.033181990346094,
+      "highway": "footway",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        1169799507
+      ],
+      "lon": 55.26191580004681,
+      "lat": 25.19110850002959,
+      "check": "Confirm public access, crossing continuity and ground level"
+    },
+    {
+      "route": "baseline",
+      "u": 10035986668,
+      "v": 10035986659,
+      "length_m": 46.87806549022032,
+      "highway": "service",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        1095857057
+      ],
+      "lon": 55.26215702260325,
+      "lat": 25.190890177581544,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 10035986659,
+      "v": 9074629270,
+      "length_m": 13.026109441889371,
+      "highway": "service",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        1095857056
+      ],
+      "lon": 55.26241022495784,
+      "lat": 25.190762087476994,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 9074629270,
+      "v": 9074629285,
+      "length_m": 27.152838742244302,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        380568967
+      ],
+      "lon": 55.262508099965544,
+      "lat": 25.190854600004126,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 9074629285,
+      "v": 10035936306,
+      "length_m": 20.395957388325932,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        380568967
+      ],
+      "lon": 55.26257739998035,
+      "lat": 25.191059750002378,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 10035936306,
+      "v": 9074629256,
+      "length_m": 1.6668893398782654,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        380568967
+      ],
+      "lon": 55.26260969999987,
+      "lat": 25.19115490000001,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 9074629256,
+      "v": 9074629290,
+      "length_m": 46.655969101144116,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        380568967
+      ],
+      "lon": 55.2626773499021,
+      "lat": 25.19136415001129,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 9074629290,
+      "v": 10035986631,
+      "length_m": 10.861625021948853,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        380568967
+      ],
+      "lon": 55.26275969733182,
+      "lat": 25.19161269274445,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 10035986631,
+      "v": 9840468953,
+      "length_m": 51.81636721015503,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        380568967
+      ],
+      "lon": 55.26289674699698,
+      "lat": 25.191865962006453,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 9840468953,
+      "v": 10035986626,
+      "length_m": 21.73506154453076,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        380568967
+      ],
+      "lon": 55.26312744995734,
+      "lat": 25.192122450015518,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 10035986626,
+      "v": 8998092582,
+      "length_m": 30.83310477986798,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        380568967
+      ],
+      "lon": 55.26330124991414,
+      "lat": 25.192299350031238,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 8998092582,
+      "v": 8998092577,
+      "length_m": 5.748637489977887,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        380568967
+      ],
+      "lon": 55.26342219999702,
+      "lat": 25.192422450001086,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 8998092577,
+      "v": 9074629273,
+      "length_m": 28.32743653155899,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        380568967
+      ],
+      "lon": 55.263530999928626,
+      "lat": 25.192540150024058,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 9074629273,
+      "v": 9074629248,
+      "length_m": 20.10328939701487,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        380568967
+      ],
+      "lon": 55.26368504996393,
+      "lat": 25.19270790001233,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 9074629248,
+      "v": 9074629253,
+      "length_m": 12.46486779732092,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        380568967
+      ],
+      "lon": 55.26378884998618,
+      "lat": 25.192820550004654,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 9074629253,
+      "v": 9074629257,
+      "length_m": 37.163472469794556,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        380568967
+      ],
+      "lon": 55.26395307969162,
+      "lat": 25.192987336377126,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 9074629257,
+      "v": 8900386109,
+      "length_m": 18.332071360598615,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        380568967
+      ],
+      "lon": 55.264167096947155,
+      "lat": 25.193144098220085,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 8900386109,
+      "v": 10035986647,
+      "length_m": 38.69833147694277,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        380568967
+      ],
+      "lon": 55.26441696290751,
+      "lat": 25.193264409304852,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 10035986647,
+      "v": 10035936312,
+      "length_m": 12.544158654293126,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        380568967
+      ],
+      "lon": 55.26464494998786,
+      "lat": 25.193366700009825,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 10035936312,
+      "v": 3852524805,
+      "length_m": 103.20146285245497,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        380568967
+      ],
+      "lon": 55.26515643331784,
+      "lat": 25.19360411609557,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 3852524805,
+      "v": 10035986701,
+      "length_m": 19.606394789412132,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        1095857061
+      ],
+      "lon": 55.26567651792271,
+      "lat": 25.19375367652907,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 10035986701,
+      "v": 3852524806,
+      "length_m": 4.410668716978706,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        1095857063
+      ],
+      "lon": 55.26576670000177,
+      "lat": 25.193683500000773,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 3852524806,
+      "v": 3852524810,
+      "length_m": 23.628542489704866,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        382055249
+      ],
+      "lon": 55.26589685231173,
+      "lat": 25.193657398167687,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 3852524810,
+      "v": 3851764198,
+      "length_m": 84.0766076790325,
+      "highway": "tertiary",
+      "name": "\u0634\u0627\u0631\u0639 \u0627\u0644\u0645\u0633\u062a\u0642\u0628\u0644",
+      "sidewalk": [
+        "right"
+      ],
+      "foot": [],
+      "way_ids": [
+        484101121
+      ],
+      "lon": 55.266278899370505,
+      "lat": 25.19396800021311,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 3851764198,
+      "v": 4768385933,
+      "length_m": 30.233199072195696,
+      "highway": "tertiary",
+      "name": "\u0634\u0627\u0631\u0639 \u0627\u0644\u0645\u0633\u062a\u0642\u0628\u0644",
+      "sidewalk": [
+        "right"
+      ],
+      "foot": [],
+      "way_ids": [
+        484101121
+      ],
+      "lon": 55.26664129991891,
+      "lat": 25.194364850027007,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 4768385933,
+      "v": 4768385948,
+      "length_m": 51.162318117959394,
+      "highway": "footway",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        484101165
+      ],
+      "lon": 55.26692965885295,
+      "lat": 25.19432049141656,
+      "check": "Confirm public access, crossing continuity and ground level"
+    },
+    {
+      "route": "baseline",
+      "u": 4768385948,
+      "v": 3851764191,
+      "length_m": 14.330475206010187,
+      "highway": "footway",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        484101158
+      ],
+      "lon": 55.26710140552056,
+      "lat": 25.194113376791407,
+      "check": "Confirm public access, crossing continuity and ground level"
+    },
+    {
+      "route": "baseline",
+      "u": 3851764191,
+      "v": 3852524816,
+      "length_m": 94.12508400074685,
+      "highway": "['tertiary_link', 'tertiary']",
+      "name": "\u0634\u0627\u0631\u0639 \u0627\u0644\u0645\u0633\u062a\u0642\u0628\u0644",
+      "sidewalk": [
+        "right",
+        "right"
+      ],
+      "foot": [],
+      "way_ids": [
+        381969456,
+        484101145,
+        484101152
+      ],
+      "lon": 55.2667131660655,
+      "lat": 25.19380324582328,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 3852524816,
+      "v": 6573317926,
+      "length_m": 19.43722850629374,
+      "highway": "unclassified",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        80529434
+      ],
+      "lon": 55.266413290153636,
+      "lat": 25.193401502683574,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 6573317926,
+      "v": 6573317927,
+      "length_m": 23.65709863406357,
+      "highway": "service",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        699977948
+      ],
+      "lon": 55.266466999355345,
+      "lat": 25.193222033443725,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 6573317927,
+      "v": 10042319077,
+      "length_m": 38.48603668934624,
+      "highway": "service",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        382055250
+      ],
+      "lon": 55.266678250132614,
+      "lat": 25.1930209500792,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "baseline",
+      "u": 10042319077,
+      "v": 10042319080,
+      "length_m": 6.1070460137849665,
+      "highway": "service",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        382055250
+      ],
+      "lon": 55.266846250003354,
+      "lat": 25.192890000001963,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 10035986672,
+      "v": 2600390669,
+      "length_m": 23.08957276226242,
+      "highway": "tertiary",
+      "name": "Unnamed",
+      "sidewalk": [
+        "both"
+      ],
+      "foot": [],
+      "way_ids": [
+        981022909
+      ],
+      "lon": 55.2614509499759,
+      "lat": 25.191407150002785,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 2600390669,
+      "v": 2600390682,
+      "length_m": 25.04839346671602,
+      "highway": "tertiary",
+      "name": "Unnamed",
+      "sidewalk": [
+        "right"
+      ],
+      "foot": [],
+      "way_ids": [
+        654261485
+      ],
+      "lon": 55.26153554742692,
+      "lat": 25.19160967600669,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 2600390682,
+      "v": 2601519966,
+      "length_m": 21.216691309058195,
+      "highway": "tertiary",
+      "name": "Unnamed",
+      "sidewalk": [
+        "right"
+      ],
+      "foot": [],
+      "way_ids": [
+        254244745
+      ],
+      "lon": 55.26167339599069,
+      "lat": 25.191770989457204,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 2601519966,
+      "v": 10026663724,
+      "length_m": 26.612821363206393,
+      "highway": "tertiary",
+      "name": "Unnamed",
+      "sidewalk": [
+        "right"
+      ],
+      "foot": [],
+      "way_ids": [
+        254244750
+      ],
+      "lon": 55.261677225719126,
+      "lat": 25.191983315593916,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 10026663724,
+      "v": 10026655915,
+      "length_m": 148.15242208551072,
+      "highway": "tertiary",
+      "name": "Unnamed",
+      "sidewalk": [
+        "right"
+      ],
+      "foot": [],
+      "way_ids": [
+        254244750
+      ],
+      "lon": 55.26198906609261,
+      "lat": 25.192715443174873,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 10026655915,
+      "v": 5818624661,
+      "length_m": 124.69650722441831,
+      "highway": "service",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        1095923678
+      ],
+      "lon": 55.26295928057922,
+      "lat": 25.193452166668855,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 5818624661,
+      "v": 10877193687,
+      "length_m": 99.53205829079147,
+      "highway": "tertiary",
+      "name": "Unnamed",
+      "sidewalk": [
+        "both"
+      ],
+      "foot": [],
+      "way_ids": [
+        475035478
+      ],
+      "lon": 55.2636641492364,
+      "lat": 25.194122300618947,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 10877193687,
+      "v": 10035936312,
+      "length_m": 124.7375233393684,
+      "highway": "['footway', 'service']",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        1095857049,
+        1169799508
+      ],
+      "lon": 55.264522693351665,
+      "lat": 25.193911079069906,
+      "check": "Confirm public access, crossing continuity and ground level"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 10035936312,
+      "v": 3852524805,
+      "length_m": 103.20146285245497,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        380568967
+      ],
+      "lon": 55.26515643331784,
+      "lat": 25.19360411609557,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 3852524805,
+      "v": 10035986701,
+      "length_m": 19.606394789412132,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        1095857061
+      ],
+      "lon": 55.26567651792271,
+      "lat": 25.19375367652907,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 10035986701,
+      "v": 3852524806,
+      "length_m": 4.410668716978706,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        1095857063
+      ],
+      "lon": 55.26576670000177,
+      "lat": 25.193683500000773,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 3852524806,
+      "v": 3852524810,
+      "length_m": 23.628542489704866,
+      "highway": "residential",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        382055249
+      ],
+      "lon": 55.26589685231173,
+      "lat": 25.193657398167687,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 3852524810,
+      "v": 3851764198,
+      "length_m": 84.0766076790325,
+      "highway": "tertiary",
+      "name": "\u0634\u0627\u0631\u0639 \u0627\u0644\u0645\u0633\u062a\u0642\u0628\u0644",
+      "sidewalk": [
+        "right"
+      ],
+      "foot": [],
+      "way_ids": [
+        484101121
+      ],
+      "lon": 55.266278899370505,
+      "lat": 25.19396800021311,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 3851764198,
+      "v": 4768385934,
+      "length_m": 31.0752086228864,
+      "highway": "tertiary_link",
+      "name": "Unnamed",
+      "sidewalk": [
+        "right"
+      ],
+      "foot": [],
+      "way_ids": [
+        381969457
+      ],
+      "lon": 55.266610283959935,
+      "lat": 25.194386147190713,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 4768385934,
+      "v": 4768385947,
+      "length_m": 3.974083020787295,
+      "highway": "footway",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        484101162
+      ],
+      "lon": 55.266646400000035,
+      "lat": 25.194524200001325,
+      "check": "Confirm public access, crossing continuity and ground level"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 4768385947,
+      "v": 4768385933,
+      "length_m": 9.223613471399105,
+      "highway": "footway",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        484101165
+      ],
+      "lon": 55.26670130000757,
+      "lat": 25.194496900004644,
+      "check": "Confirm public access, crossing continuity and ground level"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 4768385933,
+      "v": 4768385948,
+      "length_m": 51.162318117959394,
+      "highway": "footway",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        484101165
+      ],
+      "lon": 55.26692965885295,
+      "lat": 25.19432049141656,
+      "check": "Confirm public access, crossing continuity and ground level"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 4768385948,
+      "v": 3851764191,
+      "length_m": 14.330475206010187,
+      "highway": "footway",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        484101158
+      ],
+      "lon": 55.26710140552056,
+      "lat": 25.194113376791407,
+      "check": "Confirm public access, crossing continuity and ground level"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 3851764191,
+      "v": 3852524816,
+      "length_m": 94.12508400074685,
+      "highway": "['tertiary_link', 'tertiary']",
+      "name": "\u0634\u0627\u0631\u0639 \u0627\u0644\u0645\u0633\u062a\u0642\u0628\u0644",
+      "sidewalk": [
+        "right",
+        "right"
+      ],
+      "foot": [],
+      "way_ids": [
+        381969456,
+        484101145,
+        484101152
+      ],
+      "lon": 55.2667131660655,
+      "lat": 25.19380324582328,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 3852524816,
+      "v": 6573317926,
+      "length_m": 19.43722850629374,
+      "highway": "unclassified",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        80529434
+      ],
+      "lon": 55.266413290153636,
+      "lat": 25.193401502683574,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 6573317926,
+      "v": 6573317927,
+      "length_m": 23.65709863406357,
+      "highway": "service",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        699977948
+      ],
+      "lon": 55.266466999355345,
+      "lat": 25.193222033443725,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 6573317927,
+      "v": 10042319077,
+      "length_m": 38.48603668934624,
+      "highway": "service",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        382055250
+      ],
+      "lon": 55.266678250132614,
+      "lat": 25.1930209500792,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    },
+    {
+      "route": "best_evaluated",
+      "u": 10042319077,
+      "v": 10042319080,
+      "length_m": 6.1070460137849665,
+      "highway": "service",
+      "name": "Unnamed",
+      "sidewalk": [],
+      "foot": [],
+      "way_ids": [
+        382055250
+      ],
+      "lon": 55.266846250003354,
+      "lat": 25.192890000001963,
+      "check": "Confirm continuous public sidewalk and legal crossing; a road centre line is not a pedestrian survey"
+    }
+  ],
+  "origin": {
+    "osm_node": 13950306651,
+    "name": "Business Bay Metro Bus Stop Landside 2",
+    "lon": 55.2614374,
+    "lat": 25.1910917,
+    "graph_node": 10035986672,
+    "snap_distance_m": 23.947557540125782,
+    "endpoint_status": "requires_entrance_verification"
+  },
+  "destination": {
+    "osm_node": 6513845885,
+    "name": "Choithrams",
+    "lon": 55.2668184,
+    "lat": 25.1927499,
+    "graph_node": 10042319080,
+    "snap_distance_m": 14.4481657598218,
+    "endpoint_status": "requires_entrance_verification"
+  }
+}

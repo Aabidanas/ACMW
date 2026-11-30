@@ -1,0 +1,6412 @@
+{
+  "departure": "2026-11-30T12:00:00+04:00",
+  "arrival_deadline": null,
+  "dataset_id": "f50e9c97bd965e31b8a11302",
+  "model": "flat-ground building shadows; time sampled in <=30 s chunks; centred <=5 min shadow buckets",
+  "comparison_metric": "modelled_sun_time_s",
+  "metric_definition": "Known-building-model unshaded proxy, including unresolved-height influence; not observed or confirmed sunlight",
+  "max_detour_seconds": 120,
+  "height_scenario": "central",
+  "baseline": {
+    "walking_time_s": 807.5008458190314,
+    "distance_m": 1049.7510995647408,
+    "arrival": "2026-11-30T12:13:27.500846+04:00",
+    "modelled_sun_time_s": 501.0171052016535,
+    "modelled_shade_time_s": 306.4837406173779,
+    "sun_outside_unknown_envelope_s": 38.293550916004875,
+    "unknown_time_s": 462.7235542856486,
+    "night_time_s": 0,
+    "unmodelled_path_time_s": 0.0,
+    "longest_modelled_unshaded_s": 203.3358072546526,
+    "longest_sun_outside_unknown_envelope_s": 19.423193094200478,
+    "fingerprint": [
+      {
+        "category": "unknown",
+        "start_s": 0.0,
+        "duration_s": 103.63243514287919,
+        "length_m": 134.72216568574297,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 103.63243514287919,
+        "duration_s": 99.70337211177342,
+        "length_m": 129.61438374530545,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 203.3358072546526,
+        "duration_s": 11.817259932724756,
+        "length_m": 15.362437912542184,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 215.15306718737736,
+        "duration_s": 41.80741493913393,
+        "length_m": 54.34963942087411,
+        "quality_flags": [
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 256.9604821265113,
+        "duration_s": 4.39077411013795,
+        "length_m": 5.708006343179335,
+        "quality_flags": [
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 261.35125623664925,
+        "duration_s": 85.54273580980409,
+        "length_m": 111.20555655274532,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 346.8939920464534,
+        "duration_s": 110.99831914483794,
+        "length_m": 144.2978148882893,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 457.89231119129124,
+        "duration_s": 18.01276505296395,
+        "length_m": 23.416594568853135,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 475.9050762442552,
+        "duration_s": 40.80195227943438,
+        "length_m": 53.04253796326469,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 516.7070285236896,
+        "duration_s": 6.49780267460909,
+        "length_m": 8.447143476991817,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "sun",
+        "start_s": 523.2048311982987,
+        "duration_s": 19.423193094200478,
+        "length_m": 25.250151022460624,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 542.6280242924992,
+        "duration_s": 12.930197774546707,
+        "length_m": 16.80925710691072,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "sun",
+        "start_s": 555.5582220670459,
+        "duration_s": 7.627458498295387,
+        "length_m": 9.915696047784003,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "sun",
+        "start_s": 563.1856805653413,
+        "duration_s": 11.242899323509013,
+        "length_m": 14.615769120561717,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 574.4285798888503,
+        "duration_s": 24.802931783637117,
+        "length_m": 32.243811318728255,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 599.2315116724875,
+        "duration_s": 3.5233354483191612,
+        "length_m": 4.58033608281491,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 602.7548471208066,
+        "duration_s": 1.6189418955565458,
+        "length_m": 2.1046244642235097,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 604.3737890163632,
+        "duration_s": 18.66748969223893,
+        "length_m": 24.267736599910613,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 623.0412787086021,
+        "duration_s": 116.73517147665515,
+        "length_m": 151.7557229196517,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 739.7764501852573,
+        "duration_s": 51.42921280079094,
+        "length_m": 66.85797664102822,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 791.2056629860482,
+        "duration_s": 1.7866242276321032,
+        "length_m": 2.322611495921734,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 792.9922872136804,
+        "duration_s": 14.508558605351155,
+        "length_m": 18.861126186956504,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      }
+    ],
+    "exposure_supported": true,
+    "strategy": "shortest",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          55.261355734295584,
+          25.19111362202888
+        ],
+        [
+          55.2612438,
+          25.1907684
+        ],
+        [
+          55.2612158,
+          25.190685999999996
+        ],
+        [
+          55.2611857,
+          25.190605299999998
+        ],
+        [
+          55.2611495,
+          25.1905266
+        ],
+        [
+          55.2611076,
+          25.1904503
+        ],
+        [
+          55.2610599,
+          25.190376800000003
+        ],
+        [
+          55.2610068,
+          25.1903064
+        ],
+        [
+          55.2608887,
+          25.190175499999995
+        ],
+        [
+          55.2607677,
+          25.190041799999992
+        ],
+        [
+          55.2607671,
+          25.19004109999999
+        ],
+        [
+          55.2607406,
+          25.190003399999995
+        ],
+        [
+          55.2607248,
+          25.1899694
+        ],
+        [
+          55.2607179,
+          25.1899374
+        ],
+        [
+          55.2607165,
+          25.1899049
+        ],
+        [
+          55.2607207,
+          25.1898725
+        ],
+        [
+          55.2607304,
+          25.1898411
+        ],
+        [
+          55.2607454,
+          25.1898115
+        ],
+        [
+          55.2607653,
+          25.1897843
+        ],
+        [
+          55.2608457,
+          25.189689299999998
+        ],
+        [
+          55.2614346,
+          25.1892526
+        ],
+        [
+          55.2614938,
+          25.189245999999997
+        ],
+        [
+          55.2615534,
+          25.189244099999996
+        ],
+        [
+          55.2616129,
+          25.189246999999998
+        ],
+        [
+          55.2616753,
+          25.189256399999994
+        ],
+        [
+          55.2616892,
+          25.189213399999996
+        ],
+        [
+          55.261775,
+          25.1891493
+        ],
+        [
+          55.2618637,
+          25.189076099999998
+        ],
+        [
+          55.2620966,
+          25.188882
+        ],
+        [
+          55.262271,
+          25.1890827
+        ],
+        [
+          55.2624327,
+          25.189258499999998
+        ],
+        [
+          55.2635408,
+          25.1904631
+        ],
+        [
+          55.2640768,
+          25.191017399999996
+        ],
+        [
+          55.264164,
+          25.191090000000003
+        ],
+        [
+          55.2642488,
+          25.191164899999997
+        ],
+        [
+          55.2643313,
+          25.1912419
+        ],
+        [
+          55.2646465,
+          25.191556000000002
+        ],
+        [
+          55.2650369,
+          25.191855099999998
+        ],
+        [
+          55.2660234,
+          25.192928799999994
+        ],
+        [
+          55.2660572,
+          25.192963199999998
+        ],
+        [
+          55.2660949,
+          25.192994199999998
+        ],
+        [
+          55.266136,
+          25.1930214
+        ],
+        [
+          55.26618,
+          25.1930445
+        ],
+        [
+          55.2662264,
+          25.1930633
+        ],
+        [
+          55.2662748,
+          25.193077499999998
+        ],
+        [
+          55.2663337,
+          25.193138699999995
+        ],
+        [
+          55.2663709,
+          25.193158499999996
+        ],
+        [
+          55.2664127,
+          25.193168200000002
+        ],
+        [
+          55.2664559,
+          25.193167199999998
+        ],
+        [
+          55.2664971,
+          25.193155399999995
+        ],
+        [
+          55.2665331,
+          25.1931338
+        ],
+        [
+          55.2668234,
+          25.192908099999993
+        ],
+        [
+          55.2668691,
+          25.1928719
+        ],
+        [
+          55.26690694194747,
+          25.19284167559024
+        ]
+      ]
+    },
+    "quality_flags": [
+      "public_access_not_explicit",
+      "road_centreline_sidewalk_alignment_unverified",
+      "sidewalk_tag_missing"
+    ],
+    "height_provenance_near_route": {
+      "corridor_m": 100,
+      "features": 28,
+      "sources": {
+        "osm_explicit": 14,
+        "global_building_atlas": 8,
+        "osm_floor_estimate": 6
+      },
+      "unmodelled_features": 0,
+      "interpretation": "Proximity diagnostic, not complete shadow-influence coverage or calibrated confidence"
+    }
+  },
+  "origin_access_point": {
+    "coordinate": [
+      55.261355734295584,
+      25.19111362202888
+    ],
+    "off_network_distance_m": 8.581929256361107,
+    "last_metre_connection": "unverified_not_included"
+  },
+  "destination_access_point": {
+    "coordinate": [
+      55.26690694194747,
+      25.19284167559024
+    ],
+    "off_network_distance_m": 13.527485640165919,
+    "last_metre_connection": "unverified_not_included"
+  },
+  "navigation_status": "computational_not_field_verified",
+  "status": "improvement_found",
+  "recommendation": {
+    "walking_time_s": 834.9078494585654,
+    "distance_m": 1085.380204296135,
+    "arrival": "2026-11-30T12:13:54.907849+04:00",
+    "modelled_sun_time_s": 245.8579529348186,
+    "modelled_shade_time_s": 589.0498965237467,
+    "sun_outside_unknown_envelope_s": 40.29287295078286,
+    "unknown_time_s": 205.56507998403575,
+    "night_time_s": 0,
+    "unmodelled_path_time_s": 0.0,
+    "longest_modelled_unshaded_s": 86.03374590862582,
+    "longest_sun_outside_unknown_envelope_s": 40.29287295078286,
+    "fingerprint": [
+      {
+        "category": "unknown",
+        "start_s": 0.0,
+        "duration_s": 50.72112438396171,
+        "length_m": 65.93746169915022,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 50.72112438396171,
+        "duration_s": 150.95478782202792,
+        "length_m": 196.2412241686363,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 201.67591220598962,
+        "duration_s": 3.3063288423343424,
+        "length_m": 4.298227495034645,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 204.98224104832397,
+        "duration_s": 18.961450667558132,
+        "length_m": 24.64988586782557,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 223.9436917158821,
+        "duration_s": 76.95893950507134,
+        "length_m": 100.04662135659274,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 300.9026312209534,
+        "duration_s": 21.027427815323364,
+        "length_m": 27.335656159920372,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 321.9300590362768,
+        "duration_s": 4.797778060146164,
+        "length_m": 6.237111478190014,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 326.727837096423,
+        "duration_s": 35.05462928233179,
+        "length_m": 45.57101806703133,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 361.7824663787548,
+        "duration_s": 28.562055766535323,
+        "length_m": 37.13067249649592,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "sun",
+        "start_s": 390.3445221452901,
+        "duration_s": 40.29287295078286,
+        "length_m": 52.380734836017716,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 430.63739509607296,
+        "duration_s": 17.178817191307626,
+        "length_m": 22.332462348699913,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 447.8162122873806,
+        "duration_s": 68.09757892097355,
+        "length_m": 88.52685259726562,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 515.9137912083542,
+        "duration_s": 25.96858505781812,
+        "length_m": 33.759160575163556,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 541.8823762661723,
+        "duration_s": 26.1306903140785,
+        "length_m": 33.96989740830205,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 568.0130665802508,
+        "duration_s": 2.389658769600978,
+        "length_m": 3.1065564004812716,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 570.4027253498517,
+        "duration_s": 60.214291579610254,
+        "length_m": 78.27857905349333,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 630.617016929462,
+        "duration_s": 13.769783205879286,
+        "length_m": 17.90071816764307,
+        "quality_flags": [
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 644.3868001353413,
+        "duration_s": 46.76136280654839,
+        "length_m": 60.78977164851291,
+        "quality_flags": [
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 691.1481629418898,
+        "duration_s": 31.09987926841098,
+        "length_m": 40.42984304893427,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 722.2480422103008,
+        "duration_s": 2.475094763502083,
+        "length_m": 3.2176231925527077,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 724.7231369738029,
+        "duration_s": 38.828936737892214,
+        "length_m": 50.477617759259886,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 763.5520737116951,
+        "duration_s": 55.06059291388709,
+        "length_m": 71.57877078805322,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 818.6126666255822,
+        "duration_s": 1.7866242276321032,
+        "length_m": 2.322611495921734,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 820.3992908532143,
+        "duration_s": 14.508558605351155,
+        "length_m": 18.861126186956504,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      }
+    ],
+    "exposure_supported": true,
+    "strategy": "balanced@12:00:00",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          55.261355734295584,
+          25.19111362202888
+        ],
+        [
+          55.2614185,
+          25.191307199999997
+        ],
+        [
+          55.26148340000001,
+          25.1915071
+        ],
+        [
+          55.261507900000005,
+          25.191558999999998
+        ],
+        [
+          55.2615355,
+          25.1916096
+        ],
+        [
+          55.2615662,
+          25.191658799999995
+        ],
+        [
+          55.2615998,
+          25.191706399999998
+        ],
+        [
+          55.2616366,
+          25.191725199999997
+        ],
+        [
+          55.2616649,
+          25.19175359999999
+        ],
+        [
+          55.261682,
+          25.191788600000002
+        ],
+        [
+          55.2616861,
+          25.191826699999996
+        ],
+        [
+          55.2616765,
+          25.191863899999998
+        ],
+        [
+          55.2616711,
+          25.191902200000005
+        ],
+        [
+          55.261671,
+          25.1919408
+        ],
+        [
+          55.2616762,
+          25.191979100000005
+        ],
+        [
+          55.2616853,
+          25.192016499999998
+        ],
+        [
+          55.261711,
+          25.192099399999996
+        ],
+        [
+          55.2617616,
+          25.19226039999999
+        ],
+        [
+          55.2617954,
+          25.1923524
+        ],
+        [
+          55.2618342,
+          25.19244279999999
+        ],
+        [
+          55.261878,
+          25.192531299999995
+        ],
+        [
+          55.2619264,
+          25.1926178
+        ],
+        [
+          55.2619796,
+          25.192701999999993
+        ],
+        [
+          55.2620372,
+          25.1927838
+        ],
+        [
+          55.2620992,
+          25.1928629
+        ],
+        [
+          55.2621655,
+          25.192939099999997
+        ],
+        [
+          55.2624393,
+          25.1932433
+        ],
+        [
+          55.2625765,
+          25.193233699999997
+        ],
+        [
+          55.2627059,
+          25.193232899999998
+        ],
+        [
+          55.2628003,
+          25.193293899999997
+        ],
+        [
+          55.2629259,
+          25.1934141
+        ],
+        [
+          55.2632258,
+          25.193756100000005
+        ],
+        [
+          55.2632584,
+          25.193819299999998
+        ],
+        [
+          55.263224,
+          25.193918699999994
+        ],
+        [
+          55.2641043,
+          25.194325899999995
+        ],
+        [
+          55.2648596,
+          25.194676799999996
+        ],
+        [
+          55.2649588,
+          25.194726500000005
+        ],
+        [
+          55.2650545,
+          25.194779299999997
+        ],
+        [
+          55.26514650000001,
+          25.194837399999997
+        ],
+        [
+          55.2652342,
+          25.194900500000003
+        ],
+        [
+          55.2653264,
+          25.1949763
+        ],
+        [
+          55.2655569,
+          25.195214699999998
+        ],
+        [
+          55.2655671,
+          25.1952253
+        ],
+        [
+          55.2656718,
+          25.195283399999997
+        ],
+        [
+          55.265711700000004,
+          25.1952966
+        ],
+        [
+          55.2657536,
+          25.1953027
+        ],
+        [
+          55.26579610000001,
+          25.195301499999996
+        ],
+        [
+          55.26583750000001,
+          25.195292999999992
+        ],
+        [
+          55.2658764,
+          25.195277499999996
+        ],
+        [
+          55.2661543,
+          25.1950622
+        ],
+        [
+          55.2664847,
+          25.1947982
+        ],
+        [
+          55.2665234,
+          25.194760499999997
+        ],
+        [
+          55.2665567,
+          25.1947187
+        ],
+        [
+          55.266584,
+          25.194673599999998
+        ],
+        [
+          55.266605,
+          25.1946257
+        ],
+        [
+          55.26661930000001,
+          25.194575900000004
+        ],
+        [
+          55.2666267,
+          25.1945249
+        ],
+        [
+          55.2666661,
+          25.194523499999995
+        ],
+        [
+          55.2667365,
+          25.194470299999995
+        ],
+        [
+          55.2669985,
+          25.194267099999994
+        ],
+        [
+          55.2670858,
+          25.194204699999997
+        ],
+        [
+          55.2671259,
+          25.1941741
+        ],
+        [
+          55.2670877,
+          25.194079400000003
+        ],
+        [
+          55.2670902,
+          25.194050999999998
+        ],
+        [
+          55.2670017,
+          25.194009699999995
+        ],
+        [
+          55.2669031,
+          25.193939999999998
+        ],
+        [
+          55.266814800000006,
+          25.193877899999997
+        ],
+        [
+          55.2667365,
+          25.1938256
+        ],
+        [
+          55.266515000000005,
+          25.193613400000007
+        ],
+        [
+          55.2664001,
+          25.1934883
+        ],
+        [
+          55.2664091,
+          25.193445199999996
+        ],
+        [
+          55.2664133,
+          25.193401399999992
+        ],
+        [
+          55.2664127,
+          25.19335749999999
+        ],
+        [
+          55.2664078,
+          25.193313999999994
+        ],
+        [
+          55.26642480000001,
+          25.193282300000003
+        ],
+        [
+          55.2664444,
+          25.193251799999995
+        ],
+        [
+          55.2664665,
+          25.193222699999996
+        ],
+        [
+          55.2665331,
+          25.1931338
+        ],
+        [
+          55.2668234,
+          25.192908099999993
+        ],
+        [
+          55.2668691,
+          25.1928719
+        ],
+        [
+          55.26690694194747,
+          25.19284167559024
+        ]
+      ]
+    },
+    "quality_flags": [
+      "public_access_not_explicit",
+      "road_centreline_sidewalk_alignment_unverified",
+      "sidewalk_tag_missing"
+    ],
+    "height_provenance_near_route": {
+      "corridor_m": 100,
+      "features": 27,
+      "sources": {
+        "osm_explicit": 13,
+        "osm_floor_estimate": 9,
+        "global_building_atlas": 5
+      },
+      "unmodelled_features": 0,
+      "interpretation": "Proximity diagnostic, not complete shadow-influence coverage or calibrated confidence"
+    }
+  },
+  "balanced": {
+    "walking_time_s": 823.7592756982278,
+    "distance_m": 1070.8870584076963,
+    "arrival": "2026-11-30T12:13:43.759276+04:00",
+    "modelled_sun_time_s": 256.726199973089,
+    "modelled_shade_time_s": 567.0330757251389,
+    "sun_outside_unknown_envelope_s": 40.29287295078286,
+    "unknown_time_s": 216.43332702230614,
+    "night_time_s": 0,
+    "unmodelled_path_time_s": 0.0,
+    "longest_modelled_unshaded_s": 86.03374590862582,
+    "longest_sun_outside_unknown_envelope_s": 40.29287295078286,
+    "fingerprint": [
+      {
+        "category": "unknown",
+        "start_s": 0.0,
+        "duration_s": 50.72112438396171,
+        "length_m": 65.93746169915022,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 50.72112438396171,
+        "duration_s": 150.95478782202792,
+        "length_m": 196.2412241686363,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 201.67591220598962,
+        "duration_s": 33.136026548162874,
+        "length_m": 43.07683451261174,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 234.8119387541525,
+        "duration_s": 75.96954652178694,
+        "length_m": 98.76041047832302,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 310.7814852759394,
+        "duration_s": 4.797778060146164,
+        "length_m": 6.237111478190014,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 315.5792633360856,
+        "duration_s": 35.05462928233179,
+        "length_m": 45.57101806703133,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 350.6338926184174,
+        "duration_s": 28.562055766535323,
+        "length_m": 37.13067249649592,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "sun",
+        "start_s": 379.1959483849527,
+        "duration_s": 40.29287295078286,
+        "length_m": 52.380734836017716,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 419.48882133573557,
+        "duration_s": 17.178817191307626,
+        "length_m": 22.332462348699913,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 436.6676385270432,
+        "duration_s": 68.09757892097355,
+        "length_m": 88.52685259726562,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 504.76521744801676,
+        "duration_s": 25.96858505781812,
+        "length_m": 33.759160575163556,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 530.7338025058349,
+        "duration_s": 26.1306903140785,
+        "length_m": 33.96989740830205,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 556.8644928199134,
+        "duration_s": 2.389658769600978,
+        "length_m": 3.1065564004812716,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 559.2541515895143,
+        "duration_s": 60.214291579610254,
+        "length_m": 78.27857905349333,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 619.4684431691246,
+        "duration_s": 13.769783205879286,
+        "length_m": 17.90071816764307,
+        "quality_flags": [
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 633.2382263750039,
+        "duration_s": 46.76136280654839,
+        "length_m": 60.78977164851291,
+        "quality_flags": [
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 679.9995891815524,
+        "duration_s": 31.09987926841098,
+        "length_m": 40.42984304893427,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 711.0994684499634,
+        "duration_s": 2.475094763502083,
+        "length_m": 3.2176231925527077,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 713.5745632134655,
+        "duration_s": 38.828936737892214,
+        "length_m": 50.477617759259886,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 752.4034999513577,
+        "duration_s": 55.06059291388709,
+        "length_m": 71.57877078805322,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "unknown",
+        "start_s": 807.4640928652448,
+        "duration_s": 1.7866242276321032,
+        "length_m": 2.322611495921734,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      },
+      {
+        "category": "shade",
+        "start_s": 809.2507170928768,
+        "duration_s": 14.508558605351155,
+        "length_m": 18.861126186956504,
+        "quality_flags": [
+          "road_centreline_sidewalk_alignment_unverified",
+          "sidewalk_tag_missing",
+          "public_access_not_explicit"
+        ]
+      }
+    ],
+    "exposure_supported": true,
+    "strategy": "balanced@12:00:00",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          55.261355734295584,
+          25.19111362202888
+        ],
+        [
+          55.2614185,
+          25.191307199999997
+        ],
+        [
+          55.26148340000001,
+          25.1915071
+        ],
+        [
+          55.261507900000005,
+          25.191558999999998
+        ],
+        [
+          55.2615355,
+          25.1916096
+        ],
+        [
+          55.2615662,
+          25.191658799999995
+        ],
+        [
+          55.2615998,
+          25.191706399999998
+        ],
+        [
+          55.2616366,
+          25.191725199999997
+        ],
+        [
+          55.2616649,
+          25.19175359999999
+        ],
+        [
+          55.261682,
+          25.191788600000002
+        ],
+        [
+          55.2616861,
+          25.191826699999996
+        ],
+        [
+          55.2616765,
+          25.191863899999998
+        ],
+        [
+          55.2616711,
+          25.191902200000005
+        ],
+        [
+          55.261671,
+          25.1919408
+        ],
+        [
+          55.2616762,
+          25.191979100000005
+        ],
+        [
+          55.2616853,
+          25.192016499999998
+        ],
+        [
+          55.261711,
+          25.192099399999996
+        ],
+        [
+          55.2617616,
+          25.19226039999999
+        ],
+        [
+          55.2617954,
+          25.1923524
+        ],
+        [
+          55.2618342,
+          25.19244279999999
+        ],
+        [
+          55.261878,
+          25.192531299999995
+        ],
+        [
+          55.2619264,
+          25.1926178
+        ],
+        [
+          55.2619796,
+          25.192701999999993
+        ],
+        [
+          55.2620372,
+          25.1927838
+        ],
+        [
+          55.2620992,
+          25.1928629
+        ],
+        [
+          55.2621655,
+          25.192939099999997
+        ],
+        [
+          55.2624393,
+          25.1932433
+        ],
+        [
+          55.2624902,
+          25.1933036
+        ],
+        [
+          55.2625383,
+          25.193365700000005
+        ],
+        [
+          55.2625836,
+          25.1934295
+        ],
+        [
+          55.2627043,
+          25.1935588
+        ],
+        [
+          55.2627833,
+          25.193632699999995
+        ],
+        [
+          55.2628673,
+          25.19370189999999
+        ],
+        [
+          55.2629559,
+          25.193766299999997
+        ],
+        [
+          55.2630489,
+          25.1938254
+        ],
+        [
+          55.2631457,
+          25.193879100000004
+        ],
+        [
+          55.263224,
+          25.193918699999994
+        ],
+        [
+          55.2641043,
+          25.194325899999995
+        ],
+        [
+          55.2648596,
+          25.194676799999996
+        ],
+        [
+          55.2649588,
+          25.194726500000005
+        ],
+        [
+          55.2650545,
+          25.194779299999997
+        ],
+        [
+          55.26514650000001,
+          25.194837399999997
+        ],
+        [
+          55.2652342,
+          25.194900500000003
+        ],
+        [
+          55.2653264,
+          25.1949763
+        ],
+        [
+          55.2655569,
+          25.195214699999998
+        ],
+        [
+          55.2655671,
+          25.1952253
+        ],
+        [
+          55.2656718,
+          25.195283399999997
+        ],
+        [
+          55.265711700000004,
+          25.1952966
+        ],
+        [
+          55.2657536,
+          25.1953027
+        ],
+        [
+          55.26579610000001,
+          25.195301499999996
+        ],
+        [
+          55.26583750000001,
+          25.195292999999992
+        ],
+        [
+          55.2658764,
+          25.195277499999996
+        ],
+        [
+          55.2661543,
+          25.1950622
+        ],
+        [
+          55.2664847,
+          25.1947982
+        ],
+        [
+          55.2665234,
+          25.194760499999997
+        ],
+        [
+          55.2665567,
+          25.1947187
+        ],
+        [
+          55.266584,
+          25.194673599999998
+        ],
+        [
+          55.266605,
+          25.1946257
+        ],
+        [
+          55.26661930000001,
+          25.194575900000004
+        ],
+        [
+          55.2666267,
+          25.1945249
+        ],
+        [
+          55.2666661,
+          25.194523499999995
+        ],
+        [
+          55.2667365,
+          25.194470299999995
+        ],
+        [
+          55.2669985,
+          25.194267099999994
+        ],
+        [
+          55.2670858,
+          25.194204699999997
+        ],
+        [
+          55.2671259,
+          25.1941741
+        ],
+        [
+          55.2670877,
+          25.194079400000003
+        ],
+        [
+          55.2670902,
+          25.194050999999998
+        ],
+        [
+          55.2670017,
+          25.194009699999995
+        ],
+        [
+          55.2669031,
+          25.193939999999998
+        ],
+        [
+          55.266814800000006,
+          25.193877899999997
+        ],
+        [
+          55.2667365,
+          25.1938256
+        ],
+        [
+          55.266515000000005,
+          25.193613400000007
+        ],
+        [
+          55.2664001,
+          25.1934883
+        ],
+        [
+          55.2664091,
+          25.193445199999996
+        ],
+        [
+          55.2664133,
+          25.193401399999992
+        ],
+        [
+          55.2664127,
+          25.19335749999999
+        ],
+        [
+          55.2664078,
+          25.193313999999994
+        ],
+        [
+          55.26642480000001,
+          25.193282300000003
+        ],
+        [
+          55.2664444,
+          25.193251799999995
+        ],
+        [
+          55.2664665,
+          25.193222699999996
+        ],
+        [
+          55.2665331,
+          25.1931338
+        ],
+        [
+          55.2668234,
+          25.192908099999993
+        ],
+        [
+          55.2668691,
+          25.1928719
+        ],
+        [
+          55.26690694194747,
+          25.19284167559024
+        ]
+      ]
+    },
+    "quality_flags": [
+      "public_access_not_explicit",
+      "road_centreline_sidewalk_alignment_unverified",
+      "sidewalk_tag_missing"
+    ],
+    "height_provenance_near_route": {
+      "corridor_m": 100,
+      "features": 27,
+      "sources": {
+        "osm_explicit": 13,
+        "osm_floor_estimate": 9,
+        "global_building_atlas": 5
+      },
+      "unmodelled_features": 0,
+      "interpretation": "Proximity diagnostic, not complete shadow-influence coverage or calibrated confidence"
+    }
+  },
+  "candidates": [
+    {
+      "walking_time_s": 807.5008458190314,
+      "distance_m": 1049.7510995647408,
+      "arrival": "2026-11-30T12:13:27.500846+04:00",
+      "modelled_sun_time_s": 501.0171052016535,
+      "modelled_shade_time_s": 306.4837406173779,
+      "sun_outside_unknown_envelope_s": 38.293550916004875,
+      "unknown_time_s": 462.7235542856486,
+      "night_time_s": 0,
+      "unmodelled_path_time_s": 0.0,
+      "longest_modelled_unshaded_s": 203.3358072546526,
+      "longest_sun_outside_unknown_envelope_s": 19.423193094200478,
+      "fingerprint": [
+        {
+          "category": "unknown",
+          "start_s": 0.0,
+          "duration_s": 103.63243514287919,
+          "length_m": 134.72216568574297,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 103.63243514287919,
+          "duration_s": 99.70337211177342,
+          "length_m": 129.61438374530545,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 203.3358072546526,
+          "duration_s": 11.817259932724756,
+          "length_m": 15.362437912542184,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 215.15306718737736,
+          "duration_s": 41.80741493913393,
+          "length_m": 54.34963942087411,
+          "quality_flags": [
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 256.9604821265113,
+          "duration_s": 4.39077411013795,
+          "length_m": 5.708006343179335,
+          "quality_flags": [
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 261.35125623664925,
+          "duration_s": 85.54273580980409,
+          "length_m": 111.20555655274532,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 346.8939920464534,
+          "duration_s": 110.99831914483794,
+          "length_m": 144.2978148882893,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 457.89231119129124,
+          "duration_s": 18.01276505296395,
+          "length_m": 23.416594568853135,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 475.9050762442552,
+          "duration_s": 40.80195227943438,
+          "length_m": 53.04253796326469,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 516.7070285236896,
+          "duration_s": 6.49780267460909,
+          "length_m": 8.447143476991817,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "sun",
+          "start_s": 523.2048311982987,
+          "duration_s": 19.423193094200478,
+          "length_m": 25.250151022460624,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 542.6280242924992,
+          "duration_s": 12.930197774546707,
+          "length_m": 16.80925710691072,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "sun",
+          "start_s": 555.5582220670459,
+          "duration_s": 7.627458498295387,
+          "length_m": 9.915696047784003,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "sun",
+          "start_s": 563.1856805653413,
+          "duration_s": 11.242899323509013,
+          "length_m": 14.615769120561717,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 574.4285798888503,
+          "duration_s": 24.802931783637117,
+          "length_m": 32.243811318728255,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 599.2315116724875,
+          "duration_s": 3.5233354483191612,
+          "length_m": 4.58033608281491,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 602.7548471208066,
+          "duration_s": 1.6189418955565458,
+          "length_m": 2.1046244642235097,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 604.3737890163632,
+          "duration_s": 18.66748969223893,
+          "length_m": 24.267736599910613,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 623.0412787086021,
+          "duration_s": 116.73517147665515,
+          "length_m": 151.7557229196517,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 739.7764501852573,
+          "duration_s": 51.42921280079094,
+          "length_m": 66.85797664102822,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 791.2056629860482,
+          "duration_s": 1.7866242276321032,
+          "length_m": 2.322611495921734,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 792.9922872136804,
+          "duration_s": 14.508558605351155,
+          "length_m": 18.861126186956504,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        }
+      ],
+      "exposure_supported": true,
+      "strategy": "shortest",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            55.261355734295584,
+            25.19111362202888
+          ],
+          [
+            55.2612438,
+            25.1907684
+          ],
+          [
+            55.2612158,
+            25.190685999999996
+          ],
+          [
+            55.2611857,
+            25.190605299999998
+          ],
+          [
+            55.2611495,
+            25.1905266
+          ],
+          [
+            55.2611076,
+            25.1904503
+          ],
+          [
+            55.2610599,
+            25.190376800000003
+          ],
+          [
+            55.2610068,
+            25.1903064
+          ],
+          [
+            55.2608887,
+            25.190175499999995
+          ],
+          [
+            55.2607677,
+            25.190041799999992
+          ],
+          [
+            55.2607671,
+            25.19004109999999
+          ],
+          [
+            55.2607406,
+            25.190003399999995
+          ],
+          [
+            55.2607248,
+            25.1899694
+          ],
+          [
+            55.2607179,
+            25.1899374
+          ],
+          [
+            55.2607165,
+            25.1899049
+          ],
+          [
+            55.2607207,
+            25.1898725
+          ],
+          [
+            55.2607304,
+            25.1898411
+          ],
+          [
+            55.2607454,
+            25.1898115
+          ],
+          [
+            55.2607653,
+            25.1897843
+          ],
+          [
+            55.2608457,
+            25.189689299999998
+          ],
+          [
+            55.2614346,
+            25.1892526
+          ],
+          [
+            55.2614938,
+            25.189245999999997
+          ],
+          [
+            55.2615534,
+            25.189244099999996
+          ],
+          [
+            55.2616129,
+            25.189246999999998
+          ],
+          [
+            55.2616753,
+            25.189256399999994
+          ],
+          [
+            55.2616892,
+            25.189213399999996
+          ],
+          [
+            55.261775,
+            25.1891493
+          ],
+          [
+            55.2618637,
+            25.189076099999998
+          ],
+          [
+            55.2620966,
+            25.188882
+          ],
+          [
+            55.262271,
+            25.1890827
+          ],
+          [
+            55.2624327,
+            25.189258499999998
+          ],
+          [
+            55.2635408,
+            25.1904631
+          ],
+          [
+            55.2640768,
+            25.191017399999996
+          ],
+          [
+            55.264164,
+            25.191090000000003
+          ],
+          [
+            55.2642488,
+            25.191164899999997
+          ],
+          [
+            55.2643313,
+            25.1912419
+          ],
+          [
+            55.2646465,
+            25.191556000000002
+          ],
+          [
+            55.2650369,
+            25.191855099999998
+          ],
+          [
+            55.2660234,
+            25.192928799999994
+          ],
+          [
+            55.2660572,
+            25.192963199999998
+          ],
+          [
+            55.2660949,
+            25.192994199999998
+          ],
+          [
+            55.266136,
+            25.1930214
+          ],
+          [
+            55.26618,
+            25.1930445
+          ],
+          [
+            55.2662264,
+            25.1930633
+          ],
+          [
+            55.2662748,
+            25.193077499999998
+          ],
+          [
+            55.2663337,
+            25.193138699999995
+          ],
+          [
+            55.2663709,
+            25.193158499999996
+          ],
+          [
+            55.2664127,
+            25.193168200000002
+          ],
+          [
+            55.2664559,
+            25.193167199999998
+          ],
+          [
+            55.2664971,
+            25.193155399999995
+          ],
+          [
+            55.2665331,
+            25.1931338
+          ],
+          [
+            55.2668234,
+            25.192908099999993
+          ],
+          [
+            55.2668691,
+            25.1928719
+          ],
+          [
+            55.26690694194747,
+            25.19284167559024
+          ]
+        ]
+      },
+      "quality_flags": [
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing"
+      ],
+      "height_provenance_near_route": {
+        "corridor_m": 100,
+        "features": 28,
+        "sources": {
+          "osm_explicit": 14,
+          "global_building_atlas": 8,
+          "osm_floor_estimate": 6
+        },
+        "unmodelled_features": 0,
+        "interpretation": "Proximity diagnostic, not complete shadow-influence coverage or calibrated confidence"
+      }
+    },
+    {
+      "walking_time_s": 810.4672497360854,
+      "distance_m": 1053.607424656911,
+      "arrival": "2026-11-30T12:13:30.467250+04:00",
+      "modelled_sun_time_s": 482.5209871657697,
+      "modelled_shade_time_s": 327.94626257031564,
+      "sun_outside_unknown_envelope_s": 38.293550916004875,
+      "unknown_time_s": 444.2274362497648,
+      "night_time_s": 0,
+      "unmodelled_path_time_s": 0.0,
+      "longest_modelled_unshaded_s": 203.3358072546526,
+      "longest_sun_outside_unknown_envelope_s": 19.423193094200478,
+      "fingerprint": [
+        {
+          "category": "unknown",
+          "start_s": 0.0,
+          "duration_s": 103.63243514287919,
+          "length_m": 134.72216568574297,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 103.63243514287919,
+          "duration_s": 99.70337211177342,
+          "length_m": 129.61438374530545,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 203.3358072546526,
+          "duration_s": 11.817259932724756,
+          "length_m": 15.362437912542184,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 215.15306718737736,
+          "duration_s": 41.80741493913393,
+          "length_m": 54.34963942087411,
+          "quality_flags": [
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 256.9604821265113,
+          "duration_s": 4.39077411013795,
+          "length_m": 5.708006343179335,
+          "quality_flags": [
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 261.35125623664925,
+          "duration_s": 41.33553232747639,
+          "length_m": 53.73619202571932,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 302.68678856412566,
+          "duration_s": 10.428368818069014,
+          "length_m": 13.556879463489718,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 313.1151573821947,
+          "duration_s": 9.216632153519651,
+          "length_m": 11.981621799575546,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 322.33178953571434,
+          "duration_s": 15.282716628374917,
+          "length_m": 19.867531616887394,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 337.6145061640892,
+          "duration_s": 101.8931421567585,
+          "length_m": 132.46108480378606,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 439.5076483208477,
+          "duration_s": 21.351066787497526,
+          "length_m": 27.756386823746784,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 460.8587151083452,
+          "duration_s": 18.01276505296395,
+          "length_m": 23.416594568853135,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 478.8714801613092,
+          "duration_s": 40.80195227943438,
+          "length_m": 53.04253796326469,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 519.6734324407436,
+          "duration_s": 6.49780267460909,
+          "length_m": 8.447143476991817,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "sun",
+          "start_s": 526.1712351153527,
+          "duration_s": 19.423193094200478,
+          "length_m": 25.250151022460624,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 545.5944282095531,
+          "duration_s": 12.930197774546707,
+          "length_m": 16.80925710691072,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "sun",
+          "start_s": 558.5246259840999,
+          "duration_s": 7.627458498295387,
+          "length_m": 9.915696047784003,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "sun",
+          "start_s": 566.1520844823953,
+          "duration_s": 11.242899323509013,
+          "length_m": 14.615769120561717,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 577.3949838059043,
+          "duration_s": 24.802931783637117,
+          "length_m": 32.243811318728255,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 602.1979155895415,
+          "duration_s": 3.5233354483191612,
+          "length_m": 4.58033608281491,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 605.7212510378606,
+          "duration_s": 1.6189418955565458,
+          "length_m": 2.1046244642235097,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 607.3401929334171,
+          "duration_s": 18.66748969223893,
+          "length_m": 24.267736599910613,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 626.0076826256561,
+          "duration_s": 116.73517147665515,
+          "length_m": 151.7557229196517,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 742.7428541023113,
+          "duration_s": 51.42921280079094,
+          "length_m": 66.85797664102822,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 794.1720669031022,
+          "duration_s": 1.7866242276321032,
+          "length_m": 2.322611495921734,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 795.9586911307342,
+          "duration_s": 14.508558605351155,
+          "length_m": 18.861126186956504,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        }
+      ],
+      "exposure_supported": true,
+      "strategy": "length@12:00:00",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            55.261355734295584,
+            25.19111362202888
+          ],
+          [
+            55.2612438,
+            25.1907684
+          ],
+          [
+            55.2612158,
+            25.190685999999996
+          ],
+          [
+            55.2611857,
+            25.190605299999998
+          ],
+          [
+            55.2611495,
+            25.1905266
+          ],
+          [
+            55.2611076,
+            25.1904503
+          ],
+          [
+            55.2610599,
+            25.190376800000003
+          ],
+          [
+            55.2610068,
+            25.1903064
+          ],
+          [
+            55.2608887,
+            25.190175499999995
+          ],
+          [
+            55.2607677,
+            25.190041799999992
+          ],
+          [
+            55.2607671,
+            25.19004109999999
+          ],
+          [
+            55.2607406,
+            25.190003399999995
+          ],
+          [
+            55.2607248,
+            25.1899694
+          ],
+          [
+            55.2607179,
+            25.1899374
+          ],
+          [
+            55.2607165,
+            25.1899049
+          ],
+          [
+            55.2607207,
+            25.1898725
+          ],
+          [
+            55.2607304,
+            25.1898411
+          ],
+          [
+            55.2607454,
+            25.1898115
+          ],
+          [
+            55.2607653,
+            25.1897843
+          ],
+          [
+            55.2608457,
+            25.189689299999998
+          ],
+          [
+            55.2614346,
+            25.1892526
+          ],
+          [
+            55.2614938,
+            25.189245999999997
+          ],
+          [
+            55.2615534,
+            25.189244099999996
+          ],
+          [
+            55.2616129,
+            25.189246999999998
+          ],
+          [
+            55.2616753,
+            25.189256399999994
+          ],
+          [
+            55.2616892,
+            25.189213399999996
+          ],
+          [
+            55.261775,
+            25.1891493
+          ],
+          [
+            55.2618637,
+            25.189076099999998
+          ],
+          [
+            55.2620966,
+            25.188882
+          ],
+          [
+            55.262271,
+            25.1890827
+          ],
+          [
+            55.2624327,
+            25.189258499999998
+          ],
+          [
+            55.2624992,
+            25.1892834
+          ],
+          [
+            55.2625637,
+            25.189312299999997
+          ],
+          [
+            55.2626258,
+            25.189345099999997
+          ],
+          [
+            55.2626854,
+            25.1893816
+          ],
+          [
+            55.262726,
+            25.189410899999995
+          ],
+          [
+            55.2628242,
+            25.189508500000002
+          ],
+          [
+            55.2631169,
+            25.1898424
+          ],
+          [
+            55.2633794,
+            25.1901407
+          ],
+          [
+            55.2634077,
+            25.190178500000002
+          ],
+          [
+            55.2634323,
+            25.190218300000005
+          ],
+          [
+            55.2634531,
+            25.1902598
+          ],
+          [
+            55.2635408,
+            25.1904631
+          ],
+          [
+            55.2640768,
+            25.191017399999996
+          ],
+          [
+            55.264164,
+            25.191090000000003
+          ],
+          [
+            55.2642488,
+            25.191164899999997
+          ],
+          [
+            55.2643313,
+            25.1912419
+          ],
+          [
+            55.2646465,
+            25.191556000000002
+          ],
+          [
+            55.2650369,
+            25.191855099999998
+          ],
+          [
+            55.2660234,
+            25.192928799999994
+          ],
+          [
+            55.2660572,
+            25.192963199999998
+          ],
+          [
+            55.2660949,
+            25.192994199999998
+          ],
+          [
+            55.266136,
+            25.1930214
+          ],
+          [
+            55.26618,
+            25.1930445
+          ],
+          [
+            55.2662264,
+            25.1930633
+          ],
+          [
+            55.2662748,
+            25.193077499999998
+          ],
+          [
+            55.2663337,
+            25.193138699999995
+          ],
+          [
+            55.2663709,
+            25.193158499999996
+          ],
+          [
+            55.2664127,
+            25.193168200000002
+          ],
+          [
+            55.2664559,
+            25.193167199999998
+          ],
+          [
+            55.2664971,
+            25.193155399999995
+          ],
+          [
+            55.2665331,
+            25.1931338
+          ],
+          [
+            55.2668234,
+            25.192908099999993
+          ],
+          [
+            55.2668691,
+            25.1928719
+          ],
+          [
+            55.26690694194747,
+            25.19284167559024
+          ]
+        ]
+      },
+      "quality_flags": [
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing"
+      ],
+      "height_provenance_near_route": {
+        "corridor_m": 100,
+        "features": 28,
+        "sources": {
+          "osm_explicit": 14,
+          "global_building_atlas": 8,
+          "osm_floor_estimate": 6
+        },
+        "unmodelled_features": 0,
+        "interpretation": "Proximity diagnostic, not complete shadow-influence coverage or calibrated confidence"
+      }
+    },
+    {
+      "walking_time_s": 810.6818020164029,
+      "distance_m": 1053.8863426213238,
+      "arrival": "2026-11-30T12:13:30.681802+04:00",
+      "modelled_sun_time_s": 564.3218995981427,
+      "modelled_shade_time_s": 246.35990241826016,
+      "sun_outside_unknown_envelope_s": 45.44627847610552,
+      "unknown_time_s": 518.8756211220373,
+      "night_time_s": 0,
+      "unmodelled_path_time_s": 0.0,
+      "longest_modelled_unshaded_s": 432.45141254357185,
+      "longest_sun_outside_unknown_envelope_s": 40.07500134641101,
+      "fingerprint": [
+        {
+          "category": "unknown",
+          "start_s": 0.0,
+          "duration_s": 17.19770182774416,
+          "length_m": 22.357012376067413,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 17.19770182774416,
+          "duration_s": 35.8112566321361,
+          "length_m": 46.55463362177693,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 53.00895845988026,
+          "duration_s": 17.717832300266224,
+          "length_m": 23.033181990346094,
+          "quality_flags": [
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 70.72679076014649,
+          "duration_s": 130.84156972702382,
+          "length_m": 170.09404064513095,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "sun",
+          "start_s": 201.5683604871703,
+          "duration_s": 5.371277129694511,
+          "length_m": 6.982660268602865,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 206.93963761686481,
+          "duration_s": 168.33365264180725,
+          "length_m": 218.83374843434933,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "sun",
+          "start_s": 375.27329025867203,
+          "duration_s": 40.07500134641101,
+          "length_m": 52.09750175033431,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 415.348291605083,
+          "duration_s": 17.103120938488757,
+          "length_m": 22.234057220035385,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 432.45141254357173,
+          "duration_s": 66.95072979359354,
+          "length_m": 87.03594873167161,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 499.4021423371653,
+          "duration_s": 29.21028079702524,
+          "length_m": 37.97336503613282,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 528.6124231341905,
+          "duration_s": 23.012339954954292,
+          "length_m": 29.91604194144058,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 551.6247630891448,
+          "duration_s": 64.91828062291356,
+          "length_m": 84.39376480978763,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 616.5430437120584,
+          "duration_s": 3.6177089811205163,
+          "length_m": 4.703021675456672,
+          "quality_flags": [
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 620.1607526931789,
+          "duration_s": 46.76136280654839,
+          "length_m": 60.78977164851291,
+          "quality_flags": [
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 666.9221154997274,
+          "duration_s": 31.09987926841098,
+          "length_m": 40.42984304893427,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 698.0219947681384,
+          "duration_s": 2.475094763502083,
+          "length_m": 3.2176231925527077,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 700.4970895316404,
+          "duration_s": 38.828936737892214,
+          "length_m": 50.477617759259886,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 739.3260262695327,
+          "duration_s": 55.06059291388709,
+          "length_m": 71.57877078805322,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 794.3866191834197,
+          "duration_s": 1.7866242276321032,
+          "length_m": 2.322611495921734,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 796.1732434110518,
+          "duration_s": 14.508558605351155,
+          "length_m": 18.861126186956504,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        }
+      ],
+      "exposure_supported": true,
+      "strategy": "length@12:00:00",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            55.261355734295584,
+            25.19111362202888
+          ],
+          [
+            55.2614185,
+            25.191307199999997
+          ],
+          [
+            55.2614571,
+            25.1913161
+          ],
+          [
+            55.2614891,
+            25.191319800000002
+          ],
+          [
+            55.2615217,
+            25.191321699999996
+          ],
+          [
+            55.2615542,
+            25.191319500000002
+          ],
+          [
+            55.2615861,
+            25.1913131
+          ],
+          [
+            55.2616169,
+            25.191302999999998
+          ],
+          [
+            55.2617271,
+            25.1912137
+          ],
+          [
+            55.2617564,
+            25.1911927
+          ],
+          [
+            55.261790000000005,
+            25.1911783
+          ],
+          [
+            55.2618268,
+            25.191173700000007
+          ],
+          [
+            55.26200480000001,
+            25.191043299999993
+          ],
+          [
+            55.2620089,
+            25.191023099999995
+          ],
+          [
+            55.2620183,
+            25.1910045
+          ],
+          [
+            55.262032500000004,
+            25.190988500000003
+          ],
+          [
+            55.2622055,
+            25.1908519
+          ],
+          [
+            55.2622398,
+            25.190831299999996
+          ],
+          [
+            55.2622772,
+            25.190815499999996
+          ],
+          [
+            55.2623135,
+            25.190805699999995
+          ],
+          [
+            55.2623613,
+            25.1908003
+          ],
+          [
+            55.2623844,
+            25.190779700000004
+          ],
+          [
+            55.2624102,
+            25.190762100000004
+          ],
+          [
+            55.2624385,
+            25.190747900000005
+          ],
+          [
+            55.2624687,
+            25.190737399999993
+          ],
+          [
+            55.2625475,
+            25.1909718
+          ],
+          [
+            55.2626073,
+            25.191147700000002
+          ],
+          [
+            55.2626121,
+            25.191162099999996
+          ],
+          [
+            55.26274260000001,
+            25.191566200000004
+          ],
+          [
+            55.2627597,
+            25.1916127
+          ],
+          [
+            55.2627789,
+            25.1916585
+          ],
+          [
+            55.2628107,
+            25.191725000000005
+          ],
+          [
+            55.2628467,
+            25.191789700000005
+          ],
+          [
+            55.2628869,
+            25.191852400000002
+          ],
+          [
+            55.2629309,
+            25.191913
+          ],
+          [
+            55.2629787,
+            25.191971099999996
+          ],
+          [
+            55.2630556,
+            25.192049299999997
+          ],
+          [
+            55.263199300000004,
+            25.192195600000005
+          ],
+          [
+            55.2634032,
+            25.1924031
+          ],
+          [
+            55.2634412,
+            25.1924418
+          ],
+          [
+            55.2636208,
+            25.1926385
+          ],
+          [
+            55.2637493,
+            25.1927773
+          ],
+          [
+            55.2638284,
+            25.192863799999998
+          ],
+          [
+            55.2639021,
+            25.192938399999996
+          ],
+          [
+            55.2639462,
+            25.192981299999996
+          ],
+          [
+            55.2639927,
+            25.1930221
+          ],
+          [
+            55.26404140000001,
+            25.193060799999998
+          ],
+          [
+            55.2640922,
+            25.193097199999997
+          ],
+          [
+            55.2641416,
+            25.193129199999998
+          ],
+          [
+            55.2641926,
+            25.193158999999994
+          ],
+          [
+            55.2642451,
+            25.193186599999994
+          ],
+          [
+            55.2642989,
+            25.193211999999995
+          ],
+          [
+            55.2645895,
+            25.193340999999997
+          ],
+          [
+            55.2647004,
+            25.193392399999997
+          ],
+          [
+            55.2654907,
+            25.193759300000004
+          ],
+          [
+            55.2655515,
+            25.193787699999998
+          ],
+          [
+            55.2656107,
+            25.193818800000003
+          ],
+          [
+            55.2656516,
+            25.193777999999995
+          ],
+          [
+            55.2656721,
+            25.1937573
+          ],
+          [
+            55.2656949,
+            25.193738600000003
+          ],
+          [
+            55.2657186,
+            25.1937211
+          ],
+          [
+            55.26575270000001,
+            25.1936988
+          ],
+          [
+            55.2657807,
+            25.193668200000005
+          ],
+          [
+            55.2658267,
+            25.193659899999997
+          ],
+          [
+            55.2658735,
+            25.193656499999996
+          ],
+          [
+            55.2659203,
+            25.193658300000003
+          ],
+          [
+            55.2659666,
+            25.19366499999999
+          ],
+          [
+            55.2660117,
+            25.1936766
+          ],
+          [
+            55.2665461,
+            25.194259399999996
+          ],
+          [
+            55.2667365,
+            25.194470299999995
+          ],
+          [
+            55.2669985,
+            25.194267099999994
+          ],
+          [
+            55.2670858,
+            25.194204699999997
+          ],
+          [
+            55.2671259,
+            25.1941741
+          ],
+          [
+            55.2670877,
+            25.194079400000003
+          ],
+          [
+            55.2670902,
+            25.194050999999998
+          ],
+          [
+            55.2670017,
+            25.194009699999995
+          ],
+          [
+            55.2669031,
+            25.193939999999998
+          ],
+          [
+            55.266814800000006,
+            25.193877899999997
+          ],
+          [
+            55.2667365,
+            25.1938256
+          ],
+          [
+            55.266515000000005,
+            25.193613400000007
+          ],
+          [
+            55.2664001,
+            25.1934883
+          ],
+          [
+            55.2664091,
+            25.193445199999996
+          ],
+          [
+            55.2664133,
+            25.193401399999992
+          ],
+          [
+            55.2664127,
+            25.19335749999999
+          ],
+          [
+            55.2664078,
+            25.193313999999994
+          ],
+          [
+            55.26642480000001,
+            25.193282300000003
+          ],
+          [
+            55.2664444,
+            25.193251799999995
+          ],
+          [
+            55.2664665,
+            25.193222699999996
+          ],
+          [
+            55.2665331,
+            25.1931338
+          ],
+          [
+            55.2668234,
+            25.192908099999993
+          ],
+          [
+            55.2668691,
+            25.1928719
+          ],
+          [
+            55.26690694194747,
+            25.19284167559024
+          ]
+        ]
+      },
+      "quality_flags": [
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing"
+      ],
+      "height_provenance_near_route": {
+        "corridor_m": 100,
+        "features": 29,
+        "sources": {
+          "osm_explicit": 13,
+          "osm_floor_estimate": 9,
+          "global_building_atlas": 7
+        },
+        "unmodelled_features": 0,
+        "interpretation": "Proximity diagnostic, not complete shadow-influence coverage or calibrated confidence"
+      }
+    },
+    {
+      "walking_time_s": 823.7592756982278,
+      "distance_m": 1070.8870584076963,
+      "arrival": "2026-11-30T12:13:43.759276+04:00",
+      "modelled_sun_time_s": 256.726199973089,
+      "modelled_shade_time_s": 567.0330757251389,
+      "sun_outside_unknown_envelope_s": 40.29287295078286,
+      "unknown_time_s": 216.43332702230614,
+      "night_time_s": 0,
+      "unmodelled_path_time_s": 0.0,
+      "longest_modelled_unshaded_s": 86.03374590862582,
+      "longest_sun_outside_unknown_envelope_s": 40.29287295078286,
+      "fingerprint": [
+        {
+          "category": "unknown",
+          "start_s": 0.0,
+          "duration_s": 50.72112438396171,
+          "length_m": 65.93746169915022,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 50.72112438396171,
+          "duration_s": 150.95478782202792,
+          "length_m": 196.2412241686363,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 201.67591220598962,
+          "duration_s": 33.136026548162874,
+          "length_m": 43.07683451261174,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 234.8119387541525,
+          "duration_s": 75.96954652178694,
+          "length_m": 98.76041047832302,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 310.7814852759394,
+          "duration_s": 4.797778060146164,
+          "length_m": 6.237111478190014,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 315.5792633360856,
+          "duration_s": 35.05462928233179,
+          "length_m": 45.57101806703133,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 350.6338926184174,
+          "duration_s": 28.562055766535323,
+          "length_m": 37.13067249649592,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "sun",
+          "start_s": 379.1959483849527,
+          "duration_s": 40.29287295078286,
+          "length_m": 52.380734836017716,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 419.48882133573557,
+          "duration_s": 17.178817191307626,
+          "length_m": 22.332462348699913,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 436.6676385270432,
+          "duration_s": 68.09757892097355,
+          "length_m": 88.52685259726562,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 504.76521744801676,
+          "duration_s": 25.96858505781812,
+          "length_m": 33.759160575163556,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 530.7338025058349,
+          "duration_s": 26.1306903140785,
+          "length_m": 33.96989740830205,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 556.8644928199134,
+          "duration_s": 2.389658769600978,
+          "length_m": 3.1065564004812716,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 559.2541515895143,
+          "duration_s": 60.214291579610254,
+          "length_m": 78.27857905349333,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 619.4684431691246,
+          "duration_s": 13.769783205879286,
+          "length_m": 17.90071816764307,
+          "quality_flags": [
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 633.2382263750039,
+          "duration_s": 46.76136280654839,
+          "length_m": 60.78977164851291,
+          "quality_flags": [
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 679.9995891815524,
+          "duration_s": 31.09987926841098,
+          "length_m": 40.42984304893427,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 711.0994684499634,
+          "duration_s": 2.475094763502083,
+          "length_m": 3.2176231925527077,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 713.5745632134655,
+          "duration_s": 38.828936737892214,
+          "length_m": 50.477617759259886,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 752.4034999513577,
+          "duration_s": 55.06059291388709,
+          "length_m": 71.57877078805322,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 807.4640928652448,
+          "duration_s": 1.7866242276321032,
+          "length_m": 2.322611495921734,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 809.2507170928768,
+          "duration_s": 14.508558605351155,
+          "length_m": 18.861126186956504,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        }
+      ],
+      "exposure_supported": true,
+      "strategy": "balanced@12:00:00",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            55.261355734295584,
+            25.19111362202888
+          ],
+          [
+            55.2614185,
+            25.191307199999997
+          ],
+          [
+            55.26148340000001,
+            25.1915071
+          ],
+          [
+            55.261507900000005,
+            25.191558999999998
+          ],
+          [
+            55.2615355,
+            25.1916096
+          ],
+          [
+            55.2615662,
+            25.191658799999995
+          ],
+          [
+            55.2615998,
+            25.191706399999998
+          ],
+          [
+            55.2616366,
+            25.191725199999997
+          ],
+          [
+            55.2616649,
+            25.19175359999999
+          ],
+          [
+            55.261682,
+            25.191788600000002
+          ],
+          [
+            55.2616861,
+            25.191826699999996
+          ],
+          [
+            55.2616765,
+            25.191863899999998
+          ],
+          [
+            55.2616711,
+            25.191902200000005
+          ],
+          [
+            55.261671,
+            25.1919408
+          ],
+          [
+            55.2616762,
+            25.191979100000005
+          ],
+          [
+            55.2616853,
+            25.192016499999998
+          ],
+          [
+            55.261711,
+            25.192099399999996
+          ],
+          [
+            55.2617616,
+            25.19226039999999
+          ],
+          [
+            55.2617954,
+            25.1923524
+          ],
+          [
+            55.2618342,
+            25.19244279999999
+          ],
+          [
+            55.261878,
+            25.192531299999995
+          ],
+          [
+            55.2619264,
+            25.1926178
+          ],
+          [
+            55.2619796,
+            25.192701999999993
+          ],
+          [
+            55.2620372,
+            25.1927838
+          ],
+          [
+            55.2620992,
+            25.1928629
+          ],
+          [
+            55.2621655,
+            25.192939099999997
+          ],
+          [
+            55.2624393,
+            25.1932433
+          ],
+          [
+            55.2624902,
+            25.1933036
+          ],
+          [
+            55.2625383,
+            25.193365700000005
+          ],
+          [
+            55.2625836,
+            25.1934295
+          ],
+          [
+            55.2627043,
+            25.1935588
+          ],
+          [
+            55.2627833,
+            25.193632699999995
+          ],
+          [
+            55.2628673,
+            25.19370189999999
+          ],
+          [
+            55.2629559,
+            25.193766299999997
+          ],
+          [
+            55.2630489,
+            25.1938254
+          ],
+          [
+            55.2631457,
+            25.193879100000004
+          ],
+          [
+            55.263224,
+            25.193918699999994
+          ],
+          [
+            55.2641043,
+            25.194325899999995
+          ],
+          [
+            55.2648596,
+            25.194676799999996
+          ],
+          [
+            55.2649588,
+            25.194726500000005
+          ],
+          [
+            55.2650545,
+            25.194779299999997
+          ],
+          [
+            55.26514650000001,
+            25.194837399999997
+          ],
+          [
+            55.2652342,
+            25.194900500000003
+          ],
+          [
+            55.2653264,
+            25.1949763
+          ],
+          [
+            55.2655569,
+            25.195214699999998
+          ],
+          [
+            55.2655671,
+            25.1952253
+          ],
+          [
+            55.2656718,
+            25.195283399999997
+          ],
+          [
+            55.265711700000004,
+            25.1952966
+          ],
+          [
+            55.2657536,
+            25.1953027
+          ],
+          [
+            55.26579610000001,
+            25.195301499999996
+          ],
+          [
+            55.26583750000001,
+            25.195292999999992
+          ],
+          [
+            55.2658764,
+            25.195277499999996
+          ],
+          [
+            55.2661543,
+            25.1950622
+          ],
+          [
+            55.2664847,
+            25.1947982
+          ],
+          [
+            55.2665234,
+            25.194760499999997
+          ],
+          [
+            55.2665567,
+            25.1947187
+          ],
+          [
+            55.266584,
+            25.194673599999998
+          ],
+          [
+            55.266605,
+            25.1946257
+          ],
+          [
+            55.26661930000001,
+            25.194575900000004
+          ],
+          [
+            55.2666267,
+            25.1945249
+          ],
+          [
+            55.2666661,
+            25.194523499999995
+          ],
+          [
+            55.2667365,
+            25.194470299999995
+          ],
+          [
+            55.2669985,
+            25.194267099999994
+          ],
+          [
+            55.2670858,
+            25.194204699999997
+          ],
+          [
+            55.2671259,
+            25.1941741
+          ],
+          [
+            55.2670877,
+            25.194079400000003
+          ],
+          [
+            55.2670902,
+            25.194050999999998
+          ],
+          [
+            55.2670017,
+            25.194009699999995
+          ],
+          [
+            55.2669031,
+            25.193939999999998
+          ],
+          [
+            55.266814800000006,
+            25.193877899999997
+          ],
+          [
+            55.2667365,
+            25.1938256
+          ],
+          [
+            55.266515000000005,
+            25.193613400000007
+          ],
+          [
+            55.2664001,
+            25.1934883
+          ],
+          [
+            55.2664091,
+            25.193445199999996
+          ],
+          [
+            55.2664133,
+            25.193401399999992
+          ],
+          [
+            55.2664127,
+            25.19335749999999
+          ],
+          [
+            55.2664078,
+            25.193313999999994
+          ],
+          [
+            55.26642480000001,
+            25.193282300000003
+          ],
+          [
+            55.2664444,
+            25.193251799999995
+          ],
+          [
+            55.2664665,
+            25.193222699999996
+          ],
+          [
+            55.2665331,
+            25.1931338
+          ],
+          [
+            55.2668234,
+            25.192908099999993
+          ],
+          [
+            55.2668691,
+            25.1928719
+          ],
+          [
+            55.26690694194747,
+            25.19284167559024
+          ]
+        ]
+      },
+      "quality_flags": [
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing"
+      ],
+      "height_provenance_near_route": {
+        "corridor_m": 100,
+        "features": 27,
+        "sources": {
+          "osm_explicit": 13,
+          "osm_floor_estimate": 9,
+          "global_building_atlas": 5
+        },
+        "unmodelled_features": 0,
+        "interpretation": "Proximity diagnostic, not complete shadow-influence coverage or calibrated confidence"
+      }
+    },
+    {
+      "walking_time_s": 834.9078494585654,
+      "distance_m": 1085.380204296135,
+      "arrival": "2026-11-30T12:13:54.907849+04:00",
+      "modelled_sun_time_s": 245.8579529348186,
+      "modelled_shade_time_s": 589.0498965237467,
+      "sun_outside_unknown_envelope_s": 40.29287295078286,
+      "unknown_time_s": 205.56507998403575,
+      "night_time_s": 0,
+      "unmodelled_path_time_s": 0.0,
+      "longest_modelled_unshaded_s": 86.03374590862582,
+      "longest_sun_outside_unknown_envelope_s": 40.29287295078286,
+      "fingerprint": [
+        {
+          "category": "unknown",
+          "start_s": 0.0,
+          "duration_s": 50.72112438396171,
+          "length_m": 65.93746169915022,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 50.72112438396171,
+          "duration_s": 150.95478782202792,
+          "length_m": 196.2412241686363,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 201.67591220598962,
+          "duration_s": 3.3063288423343424,
+          "length_m": 4.298227495034645,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 204.98224104832397,
+          "duration_s": 18.961450667558132,
+          "length_m": 24.64988586782557,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 223.9436917158821,
+          "duration_s": 76.95893950507134,
+          "length_m": 100.04662135659274,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 300.9026312209534,
+          "duration_s": 21.027427815323364,
+          "length_m": 27.335656159920372,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 321.9300590362768,
+          "duration_s": 4.797778060146164,
+          "length_m": 6.237111478190014,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 326.727837096423,
+          "duration_s": 35.05462928233179,
+          "length_m": 45.57101806703133,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 361.7824663787548,
+          "duration_s": 28.562055766535323,
+          "length_m": 37.13067249649592,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "sun",
+          "start_s": 390.3445221452901,
+          "duration_s": 40.29287295078286,
+          "length_m": 52.380734836017716,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 430.63739509607296,
+          "duration_s": 17.178817191307626,
+          "length_m": 22.332462348699913,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 447.8162122873806,
+          "duration_s": 68.09757892097355,
+          "length_m": 88.52685259726562,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 515.9137912083542,
+          "duration_s": 25.96858505781812,
+          "length_m": 33.759160575163556,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 541.8823762661723,
+          "duration_s": 26.1306903140785,
+          "length_m": 33.96989740830205,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 568.0130665802508,
+          "duration_s": 2.389658769600978,
+          "length_m": 3.1065564004812716,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 570.4027253498517,
+          "duration_s": 60.214291579610254,
+          "length_m": 78.27857905349333,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 630.617016929462,
+          "duration_s": 13.769783205879286,
+          "length_m": 17.90071816764307,
+          "quality_flags": [
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 644.3868001353413,
+          "duration_s": 46.76136280654839,
+          "length_m": 60.78977164851291,
+          "quality_flags": [
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 691.1481629418898,
+          "duration_s": 31.09987926841098,
+          "length_m": 40.42984304893427,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 722.2480422103008,
+          "duration_s": 2.475094763502083,
+          "length_m": 3.2176231925527077,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 724.7231369738029,
+          "duration_s": 38.828936737892214,
+          "length_m": 50.477617759259886,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 763.5520737116951,
+          "duration_s": 55.06059291388709,
+          "length_m": 71.57877078805322,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 818.6126666255822,
+          "duration_s": 1.7866242276321032,
+          "length_m": 2.322611495921734,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 820.3992908532143,
+          "duration_s": 14.508558605351155,
+          "length_m": 18.861126186956504,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        }
+      ],
+      "exposure_supported": true,
+      "strategy": "balanced@12:00:00",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            55.261355734295584,
+            25.19111362202888
+          ],
+          [
+            55.2614185,
+            25.191307199999997
+          ],
+          [
+            55.26148340000001,
+            25.1915071
+          ],
+          [
+            55.261507900000005,
+            25.191558999999998
+          ],
+          [
+            55.2615355,
+            25.1916096
+          ],
+          [
+            55.2615662,
+            25.191658799999995
+          ],
+          [
+            55.2615998,
+            25.191706399999998
+          ],
+          [
+            55.2616366,
+            25.191725199999997
+          ],
+          [
+            55.2616649,
+            25.19175359999999
+          ],
+          [
+            55.261682,
+            25.191788600000002
+          ],
+          [
+            55.2616861,
+            25.191826699999996
+          ],
+          [
+            55.2616765,
+            25.191863899999998
+          ],
+          [
+            55.2616711,
+            25.191902200000005
+          ],
+          [
+            55.261671,
+            25.1919408
+          ],
+          [
+            55.2616762,
+            25.191979100000005
+          ],
+          [
+            55.2616853,
+            25.192016499999998
+          ],
+          [
+            55.261711,
+            25.192099399999996
+          ],
+          [
+            55.2617616,
+            25.19226039999999
+          ],
+          [
+            55.2617954,
+            25.1923524
+          ],
+          [
+            55.2618342,
+            25.19244279999999
+          ],
+          [
+            55.261878,
+            25.192531299999995
+          ],
+          [
+            55.2619264,
+            25.1926178
+          ],
+          [
+            55.2619796,
+            25.192701999999993
+          ],
+          [
+            55.2620372,
+            25.1927838
+          ],
+          [
+            55.2620992,
+            25.1928629
+          ],
+          [
+            55.2621655,
+            25.192939099999997
+          ],
+          [
+            55.2624393,
+            25.1932433
+          ],
+          [
+            55.2625765,
+            25.193233699999997
+          ],
+          [
+            55.2627059,
+            25.193232899999998
+          ],
+          [
+            55.2628003,
+            25.193293899999997
+          ],
+          [
+            55.2629259,
+            25.1934141
+          ],
+          [
+            55.2632258,
+            25.193756100000005
+          ],
+          [
+            55.2632584,
+            25.193819299999998
+          ],
+          [
+            55.263224,
+            25.193918699999994
+          ],
+          [
+            55.2641043,
+            25.194325899999995
+          ],
+          [
+            55.2648596,
+            25.194676799999996
+          ],
+          [
+            55.2649588,
+            25.194726500000005
+          ],
+          [
+            55.2650545,
+            25.194779299999997
+          ],
+          [
+            55.26514650000001,
+            25.194837399999997
+          ],
+          [
+            55.2652342,
+            25.194900500000003
+          ],
+          [
+            55.2653264,
+            25.1949763
+          ],
+          [
+            55.2655569,
+            25.195214699999998
+          ],
+          [
+            55.2655671,
+            25.1952253
+          ],
+          [
+            55.2656718,
+            25.195283399999997
+          ],
+          [
+            55.265711700000004,
+            25.1952966
+          ],
+          [
+            55.2657536,
+            25.1953027
+          ],
+          [
+            55.26579610000001,
+            25.195301499999996
+          ],
+          [
+            55.26583750000001,
+            25.195292999999992
+          ],
+          [
+            55.2658764,
+            25.195277499999996
+          ],
+          [
+            55.2661543,
+            25.1950622
+          ],
+          [
+            55.2664847,
+            25.1947982
+          ],
+          [
+            55.2665234,
+            25.194760499999997
+          ],
+          [
+            55.2665567,
+            25.1947187
+          ],
+          [
+            55.266584,
+            25.194673599999998
+          ],
+          [
+            55.266605,
+            25.1946257
+          ],
+          [
+            55.26661930000001,
+            25.194575900000004
+          ],
+          [
+            55.2666267,
+            25.1945249
+          ],
+          [
+            55.2666661,
+            25.194523499999995
+          ],
+          [
+            55.2667365,
+            25.194470299999995
+          ],
+          [
+            55.2669985,
+            25.194267099999994
+          ],
+          [
+            55.2670858,
+            25.194204699999997
+          ],
+          [
+            55.2671259,
+            25.1941741
+          ],
+          [
+            55.2670877,
+            25.194079400000003
+          ],
+          [
+            55.2670902,
+            25.194050999999998
+          ],
+          [
+            55.2670017,
+            25.194009699999995
+          ],
+          [
+            55.2669031,
+            25.193939999999998
+          ],
+          [
+            55.266814800000006,
+            25.193877899999997
+          ],
+          [
+            55.2667365,
+            25.1938256
+          ],
+          [
+            55.266515000000005,
+            25.193613400000007
+          ],
+          [
+            55.2664001,
+            25.1934883
+          ],
+          [
+            55.2664091,
+            25.193445199999996
+          ],
+          [
+            55.2664133,
+            25.193401399999992
+          ],
+          [
+            55.2664127,
+            25.19335749999999
+          ],
+          [
+            55.2664078,
+            25.193313999999994
+          ],
+          [
+            55.26642480000001,
+            25.193282300000003
+          ],
+          [
+            55.2664444,
+            25.193251799999995
+          ],
+          [
+            55.2664665,
+            25.193222699999996
+          ],
+          [
+            55.2665331,
+            25.1931338
+          ],
+          [
+            55.2668234,
+            25.192908099999993
+          ],
+          [
+            55.2668691,
+            25.1928719
+          ],
+          [
+            55.26690694194747,
+            25.19284167559024
+          ]
+        ]
+      },
+      "quality_flags": [
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing"
+      ],
+      "height_provenance_near_route": {
+        "corridor_m": 100,
+        "features": 27,
+        "sources": {
+          "osm_explicit": 13,
+          "osm_floor_estimate": 9,
+          "global_building_atlas": 5
+        },
+        "unmodelled_features": 0,
+        "interpretation": "Proximity diagnostic, not complete shadow-influence coverage or calibrated confidence"
+      }
+    },
+    {
+      "walking_time_s": 829.502041399638,
+      "distance_m": 1078.3526538195295,
+      "arrival": "2026-11-30T12:13:49.502041+04:00",
+      "modelled_sun_time_s": 253.32292478697698,
+      "modelled_shade_time_s": 576.179116612661,
+      "sun_outside_unknown_envelope_s": 40.29287295078286,
+      "unknown_time_s": 213.03005183619413,
+      "night_time_s": 0,
+      "unmodelled_path_time_s": 0.0,
+      "longest_modelled_unshaded_s": 86.03374590862582,
+      "longest_sun_outside_unknown_envelope_s": 40.29287295078286,
+      "fingerprint": [
+        {
+          "category": "unknown",
+          "start_s": 0.0,
+          "duration_s": 50.72112438396171,
+          "length_m": 65.93746169915022,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 50.72112438396171,
+          "duration_s": 40.297715060123245,
+          "length_m": 52.387029578160224,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 91.01883944408496,
+          "duration_s": 4.244599020071179,
+          "length_m": 5.517978726092534,
+          "quality_flags": [
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 95.26343846415614,
+          "duration_s": 115.55851462935566,
+          "length_m": 150.22606901816235,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 210.8219530935118,
+          "duration_s": 29.732751362050855,
+          "length_m": 38.652576770666116,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 240.55470445556264,
+          "duration_s": 75.96954652178694,
+          "length_m": 98.76041047832302,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 316.52425097734965,
+          "duration_s": 4.797778060146164,
+          "length_m": 6.237111478190014,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 321.32202903749584,
+          "duration_s": 35.05462928233179,
+          "length_m": 45.57101806703133,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 356.37665831982764,
+          "duration_s": 28.562055766535323,
+          "length_m": 37.13067249649592,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "sun",
+          "start_s": 384.93871408636295,
+          "duration_s": 40.29287295078286,
+          "length_m": 52.380734836017716,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 425.2315870371458,
+          "duration_s": 17.178817191307626,
+          "length_m": 22.332462348699913,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 442.41040422845344,
+          "duration_s": 68.09757892097355,
+          "length_m": 88.52685259726562,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 510.507983149427,
+          "duration_s": 25.96858505781812,
+          "length_m": 33.759160575163556,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 536.4765682072451,
+          "duration_s": 26.1306903140785,
+          "length_m": 33.96989740830205,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 562.6072585213236,
+          "duration_s": 2.389658769600978,
+          "length_m": 3.1065564004812716,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 564.9969172909246,
+          "duration_s": 60.214291579610254,
+          "length_m": 78.27857905349333,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 625.2112088705348,
+          "duration_s": 13.769783205879286,
+          "length_m": 17.90071816764307,
+          "quality_flags": [
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 638.9809920764142,
+          "duration_s": 46.76136280654839,
+          "length_m": 60.78977164851291,
+          "quality_flags": [
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 685.7423548829627,
+          "duration_s": 31.09987926841098,
+          "length_m": 40.42984304893427,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 716.8422341513736,
+          "duration_s": 2.475094763502083,
+          "length_m": 3.2176231925527077,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 719.3173289148757,
+          "duration_s": 38.828936737892214,
+          "length_m": 50.477617759259886,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 758.146265652768,
+          "duration_s": 55.06059291388709,
+          "length_m": 71.57877078805322,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 813.206858566655,
+          "duration_s": 1.7866242276321032,
+          "length_m": 2.322611495921734,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 814.993482794287,
+          "duration_s": 14.508558605351155,
+          "length_m": 18.861126186956504,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        }
+      ],
+      "exposure_supported": true,
+      "strategy": "balanced@12:00:00",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            55.261355734295584,
+            25.19111362202888
+          ],
+          [
+            55.2614185,
+            25.191307199999997
+          ],
+          [
+            55.26148340000001,
+            25.1915071
+          ],
+          [
+            55.261507900000005,
+            25.191558999999998
+          ],
+          [
+            55.2615355,
+            25.1916096
+          ],
+          [
+            55.2615662,
+            25.191658799999995
+          ],
+          [
+            55.2615998,
+            25.191706399999998
+          ],
+          [
+            55.2616366,
+            25.191725199999997
+          ],
+          [
+            55.2616649,
+            25.19175359999999
+          ],
+          [
+            55.261682,
+            25.191788600000002
+          ],
+          [
+            55.2616861,
+            25.191826699999996
+          ],
+          [
+            55.2616765,
+            25.191863899999998
+          ],
+          [
+            55.2616711,
+            25.191902200000005
+          ],
+          [
+            55.261671,
+            25.1919408
+          ],
+          [
+            55.2616762,
+            25.191979100000005
+          ],
+          [
+            55.2616853,
+            25.192016499999998
+          ],
+          [
+            55.261711,
+            25.192099399999996
+          ],
+          [
+            55.2616595,
+            25.1921163
+          ],
+          [
+            55.2617872,
+            25.192461
+          ],
+          [
+            55.2618199,
+            25.192536499999996
+          ],
+          [
+            55.2618689,
+            25.192630500000003
+          ],
+          [
+            55.261923,
+            25.192721599999995
+          ],
+          [
+            55.2619846,
+            25.1928091
+          ],
+          [
+            55.262052600000004,
+            25.192892599999997
+          ],
+          [
+            55.2621265,
+            25.1929718
+          ],
+          [
+            55.2624086,
+            25.1932657
+          ],
+          [
+            55.2624646,
+            25.193322299999995
+          ],
+          [
+            55.2625229,
+            25.193377
+          ],
+          [
+            55.2625836,
+            25.1934295
+          ],
+          [
+            55.2627043,
+            25.1935588
+          ],
+          [
+            55.2627833,
+            25.193632699999995
+          ],
+          [
+            55.2628673,
+            25.19370189999999
+          ],
+          [
+            55.2629559,
+            25.193766299999997
+          ],
+          [
+            55.2630489,
+            25.1938254
+          ],
+          [
+            55.2631457,
+            25.193879100000004
+          ],
+          [
+            55.263224,
+            25.193918699999994
+          ],
+          [
+            55.2641043,
+            25.194325899999995
+          ],
+          [
+            55.2648596,
+            25.194676799999996
+          ],
+          [
+            55.2649588,
+            25.194726500000005
+          ],
+          [
+            55.2650545,
+            25.194779299999997
+          ],
+          [
+            55.26514650000001,
+            25.194837399999997
+          ],
+          [
+            55.2652342,
+            25.194900500000003
+          ],
+          [
+            55.2653264,
+            25.1949763
+          ],
+          [
+            55.2655569,
+            25.195214699999998
+          ],
+          [
+            55.2655671,
+            25.1952253
+          ],
+          [
+            55.2656718,
+            25.195283399999997
+          ],
+          [
+            55.265711700000004,
+            25.1952966
+          ],
+          [
+            55.2657536,
+            25.1953027
+          ],
+          [
+            55.26579610000001,
+            25.195301499999996
+          ],
+          [
+            55.26583750000001,
+            25.195292999999992
+          ],
+          [
+            55.2658764,
+            25.195277499999996
+          ],
+          [
+            55.2661543,
+            25.1950622
+          ],
+          [
+            55.2664847,
+            25.1947982
+          ],
+          [
+            55.2665234,
+            25.194760499999997
+          ],
+          [
+            55.2665567,
+            25.1947187
+          ],
+          [
+            55.266584,
+            25.194673599999998
+          ],
+          [
+            55.266605,
+            25.1946257
+          ],
+          [
+            55.26661930000001,
+            25.194575900000004
+          ],
+          [
+            55.2666267,
+            25.1945249
+          ],
+          [
+            55.2666661,
+            25.194523499999995
+          ],
+          [
+            55.2667365,
+            25.194470299999995
+          ],
+          [
+            55.2669985,
+            25.194267099999994
+          ],
+          [
+            55.2670858,
+            25.194204699999997
+          ],
+          [
+            55.2671259,
+            25.1941741
+          ],
+          [
+            55.2670877,
+            25.194079400000003
+          ],
+          [
+            55.2670902,
+            25.194050999999998
+          ],
+          [
+            55.2670017,
+            25.194009699999995
+          ],
+          [
+            55.2669031,
+            25.193939999999998
+          ],
+          [
+            55.266814800000006,
+            25.193877899999997
+          ],
+          [
+            55.2667365,
+            25.1938256
+          ],
+          [
+            55.266515000000005,
+            25.193613400000007
+          ],
+          [
+            55.2664001,
+            25.1934883
+          ],
+          [
+            55.2664091,
+            25.193445199999996
+          ],
+          [
+            55.2664133,
+            25.193401399999992
+          ],
+          [
+            55.2664127,
+            25.19335749999999
+          ],
+          [
+            55.2664078,
+            25.193313999999994
+          ],
+          [
+            55.26642480000001,
+            25.193282300000003
+          ],
+          [
+            55.2664444,
+            25.193251799999995
+          ],
+          [
+            55.2664665,
+            25.193222699999996
+          ],
+          [
+            55.2665331,
+            25.1931338
+          ],
+          [
+            55.2668234,
+            25.192908099999993
+          ],
+          [
+            55.2668691,
+            25.1928719
+          ],
+          [
+            55.26690694194747,
+            25.19284167559024
+          ]
+        ]
+      },
+      "quality_flags": [
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing"
+      ],
+      "height_provenance_near_route": {
+        "corridor_m": 100,
+        "features": 27,
+        "sources": {
+          "osm_explicit": 13,
+          "osm_floor_estimate": 9,
+          "global_building_atlas": 5
+        },
+        "unmodelled_features": 0,
+        "interpretation": "Proximity diagnostic, not complete shadow-influence coverage or calibrated confidence"
+      }
+    },
+    {
+      "walking_time_s": 842.2199597511649,
+      "distance_m": 1094.8859476765144,
+      "arrival": "2026-11-30T12:14:02.219960+04:00",
+      "modelled_sun_time_s": 245.8579529348186,
+      "modelled_shade_time_s": 596.3620068163464,
+      "sun_outside_unknown_envelope_s": 40.29287295078286,
+      "unknown_time_s": 205.56507998403575,
+      "night_time_s": 0,
+      "unmodelled_path_time_s": 0.0,
+      "longest_modelled_unshaded_s": 86.03374590862582,
+      "longest_sun_outside_unknown_envelope_s": 40.29287295078286,
+      "fingerprint": [
+        {
+          "category": "unknown",
+          "start_s": 0.0,
+          "duration_s": 50.72112438396171,
+          "length_m": 65.93746169915022,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 50.72112438396171,
+          "duration_s": 150.95478782202792,
+          "length_m": 196.2412241686363,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 201.67591220598962,
+          "duration_s": 3.3063288423343424,
+          "length_m": 4.298227495034645,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 204.98224104832397,
+          "duration_s": 18.961450667558132,
+          "length_m": 24.64988586782557,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 223.9436917158821,
+          "duration_s": 76.95893950507134,
+          "length_m": 100.04662135659274,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 300.9026312209534,
+          "duration_s": 21.027427815323364,
+          "length_m": 27.335656159920372,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 321.9300590362768,
+          "duration_s": 4.797778060146164,
+          "length_m": 6.237111478190014,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 326.727837096423,
+          "duration_s": 35.05462928233179,
+          "length_m": 45.57101806703133,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 361.7824663787548,
+          "duration_s": 28.562055766535323,
+          "length_m": 37.13067249649592,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "sun",
+          "start_s": 390.3445221452901,
+          "duration_s": 40.29287295078286,
+          "length_m": 52.380734836017716,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 430.63739509607296,
+          "duration_s": 17.178817191307626,
+          "length_m": 22.332462348699913,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 447.8162122873806,
+          "duration_s": 68.09757892097355,
+          "length_m": 88.52685259726562,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 515.9137912083542,
+          "duration_s": 16.089213961747493,
+          "length_m": 20.91597815027174,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 532.0030051701017,
+          "duration_s": 6.75400614129441,
+          "length_m": 8.780207983682734,
+          "quality_flags": [
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 538.7570113113961,
+          "duration_s": 36.56816556145438,
+          "length_m": 47.538615229890695,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 575.3251768728504,
+          "duration_s": 2.389658769600978,
+          "length_m": 3.1065564004812716,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 577.7148356424514,
+          "duration_s": 60.214291579610254,
+          "length_m": 78.27857905349333,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 637.9291272220617,
+          "duration_s": 13.769783205879286,
+          "length_m": 17.90071816764307,
+          "quality_flags": [
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 651.698910427941,
+          "duration_s": 46.76136280654839,
+          "length_m": 60.78977164851291,
+          "quality_flags": [
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 698.4602732344895,
+          "duration_s": 31.09987926841098,
+          "length_m": 40.42984304893427,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 729.5601525029005,
+          "duration_s": 2.475094763502083,
+          "length_m": 3.2176231925527077,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 732.0352472664025,
+          "duration_s": 38.828936737892214,
+          "length_m": 50.477617759259886,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 770.8641840042948,
+          "duration_s": 55.06059291388709,
+          "length_m": 71.57877078805322,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 825.9247769181818,
+          "duration_s": 1.7866242276321032,
+          "length_m": 2.322611495921734,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 827.7114011458139,
+          "duration_s": 14.508558605351155,
+          "length_m": 18.861126186956504,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        }
+      ],
+      "exposure_supported": true,
+      "strategy": "sun-proxy@12:00:00",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            55.261355734295584,
+            25.19111362202888
+          ],
+          [
+            55.2614185,
+            25.191307199999997
+          ],
+          [
+            55.26148340000001,
+            25.1915071
+          ],
+          [
+            55.261507900000005,
+            25.191558999999998
+          ],
+          [
+            55.2615355,
+            25.1916096
+          ],
+          [
+            55.2615662,
+            25.191658799999995
+          ],
+          [
+            55.2615998,
+            25.191706399999998
+          ],
+          [
+            55.2616366,
+            25.191725199999997
+          ],
+          [
+            55.2616649,
+            25.19175359999999
+          ],
+          [
+            55.261682,
+            25.191788600000002
+          ],
+          [
+            55.2616861,
+            25.191826699999996
+          ],
+          [
+            55.2616765,
+            25.191863899999998
+          ],
+          [
+            55.2616711,
+            25.191902200000005
+          ],
+          [
+            55.261671,
+            25.1919408
+          ],
+          [
+            55.2616762,
+            25.191979100000005
+          ],
+          [
+            55.2616853,
+            25.192016499999998
+          ],
+          [
+            55.261711,
+            25.192099399999996
+          ],
+          [
+            55.2617616,
+            25.19226039999999
+          ],
+          [
+            55.2617954,
+            25.1923524
+          ],
+          [
+            55.2618342,
+            25.19244279999999
+          ],
+          [
+            55.261878,
+            25.192531299999995
+          ],
+          [
+            55.2619264,
+            25.1926178
+          ],
+          [
+            55.2619796,
+            25.192701999999993
+          ],
+          [
+            55.2620372,
+            25.1927838
+          ],
+          [
+            55.2620992,
+            25.1928629
+          ],
+          [
+            55.2621655,
+            25.192939099999997
+          ],
+          [
+            55.2624393,
+            25.1932433
+          ],
+          [
+            55.2625765,
+            25.193233699999997
+          ],
+          [
+            55.2627059,
+            25.193232899999998
+          ],
+          [
+            55.2628003,
+            25.193293899999997
+          ],
+          [
+            55.2629259,
+            25.1934141
+          ],
+          [
+            55.2632258,
+            25.193756100000005
+          ],
+          [
+            55.2632584,
+            25.193819299999998
+          ],
+          [
+            55.263224,
+            25.193918699999994
+          ],
+          [
+            55.2641043,
+            25.194325899999995
+          ],
+          [
+            55.2648596,
+            25.194676799999996
+          ],
+          [
+            55.2649588,
+            25.194726500000005
+          ],
+          [
+            55.2650545,
+            25.194779299999997
+          ],
+          [
+            55.26514650000001,
+            25.194837399999997
+          ],
+          [
+            55.2652342,
+            25.194900500000003
+          ],
+          [
+            55.2653264,
+            25.1949763
+          ],
+          [
+            55.2655569,
+            25.195214699999998
+          ],
+          [
+            55.2655671,
+            25.1952253
+          ],
+          [
+            55.2656718,
+            25.195283399999997
+          ],
+          [
+            55.265711700000004,
+            25.1952966
+          ],
+          [
+            55.2657536,
+            25.1953027
+          ],
+          [
+            55.2657624,
+            25.1953403
+          ],
+          [
+            55.2657908,
+            25.1953719
+          ],
+          [
+            55.265809,
+            25.195351700000003
+          ],
+          [
+            55.265840700000005,
+            25.195313199999998
+          ],
+          [
+            55.2658764,
+            25.195277499999996
+          ],
+          [
+            55.2661543,
+            25.1950622
+          ],
+          [
+            55.2664847,
+            25.1947982
+          ],
+          [
+            55.2665234,
+            25.194760499999997
+          ],
+          [
+            55.2665567,
+            25.1947187
+          ],
+          [
+            55.266584,
+            25.194673599999998
+          ],
+          [
+            55.266605,
+            25.1946257
+          ],
+          [
+            55.26661930000001,
+            25.194575900000004
+          ],
+          [
+            55.2666267,
+            25.1945249
+          ],
+          [
+            55.2666661,
+            25.194523499999995
+          ],
+          [
+            55.2667365,
+            25.194470299999995
+          ],
+          [
+            55.2669985,
+            25.194267099999994
+          ],
+          [
+            55.2670858,
+            25.194204699999997
+          ],
+          [
+            55.2671259,
+            25.1941741
+          ],
+          [
+            55.2670877,
+            25.194079400000003
+          ],
+          [
+            55.2670902,
+            25.194050999999998
+          ],
+          [
+            55.2670017,
+            25.194009699999995
+          ],
+          [
+            55.2669031,
+            25.193939999999998
+          ],
+          [
+            55.266814800000006,
+            25.193877899999997
+          ],
+          [
+            55.2667365,
+            25.1938256
+          ],
+          [
+            55.266515000000005,
+            25.193613400000007
+          ],
+          [
+            55.2664001,
+            25.1934883
+          ],
+          [
+            55.2664091,
+            25.193445199999996
+          ],
+          [
+            55.2664133,
+            25.193401399999992
+          ],
+          [
+            55.2664127,
+            25.19335749999999
+          ],
+          [
+            55.2664078,
+            25.193313999999994
+          ],
+          [
+            55.26642480000001,
+            25.193282300000003
+          ],
+          [
+            55.2664444,
+            25.193251799999995
+          ],
+          [
+            55.2664665,
+            25.193222699999996
+          ],
+          [
+            55.2665331,
+            25.1931338
+          ],
+          [
+            55.2668234,
+            25.192908099999993
+          ],
+          [
+            55.2668691,
+            25.1928719
+          ],
+          [
+            55.26690694194747,
+            25.19284167559024
+          ]
+        ]
+      },
+      "quality_flags": [
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing"
+      ],
+      "height_provenance_near_route": {
+        "corridor_m": 100,
+        "features": 27,
+        "sources": {
+          "osm_explicit": 13,
+          "osm_floor_estimate": 9,
+          "global_building_atlas": 5
+        },
+        "unmodelled_features": 0,
+        "interpretation": "Proximity diagnostic, not complete shadow-influence coverage or calibrated confidence"
+      }
+    },
+    {
+      "walking_time_s": 848.7851446282516,
+      "distance_m": 1103.4206880167271,
+      "arrival": "2026-11-30T12:14:08.785145+04:00",
+      "modelled_sun_time_s": 245.8579529348186,
+      "modelled_shade_time_s": 602.927191693433,
+      "sun_outside_unknown_envelope_s": 40.29287295078286,
+      "unknown_time_s": 205.56507998403575,
+      "night_time_s": 0,
+      "unmodelled_path_time_s": 0.0,
+      "longest_modelled_unshaded_s": 86.03374590862582,
+      "longest_sun_outside_unknown_envelope_s": 40.29287295078286,
+      "fingerprint": [
+        {
+          "category": "unknown",
+          "start_s": 0.0,
+          "duration_s": 50.72112438396171,
+          "length_m": 65.93746169915022,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 50.72112438396171,
+          "duration_s": 150.95478782202792,
+          "length_m": 196.2412241686363,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 201.67591220598962,
+          "duration_s": 3.3063288423343424,
+          "length_m": 4.298227495034645,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 204.98224104832397,
+          "duration_s": 18.961450667558132,
+          "length_m": 24.64988586782557,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 223.9436917158821,
+          "duration_s": 76.95893950507134,
+          "length_m": 100.04662135659274,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 300.9026312209534,
+          "duration_s": 21.027427815323364,
+          "length_m": 27.335656159920372,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 321.9300590362768,
+          "duration_s": 4.797778060146164,
+          "length_m": 6.237111478190014,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 326.727837096423,
+          "duration_s": 35.05462928233179,
+          "length_m": 45.57101806703133,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 361.7824663787548,
+          "duration_s": 28.562055766535323,
+          "length_m": 37.13067249649592,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "sun",
+          "start_s": 390.3445221452901,
+          "duration_s": 40.29287295078286,
+          "length_m": 52.380734836017716,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 430.63739509607296,
+          "duration_s": 17.178817191307626,
+          "length_m": 22.332462348699913,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 447.8162122873806,
+          "duration_s": 134.07414946255648,
+          "length_m": 174.2963943013234,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 581.8903617499369,
+          "duration_s": 2.389658769600978,
+          "length_m": 3.1065564004812716,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 584.2800205195379,
+          "duration_s": 60.214291579610254,
+          "length_m": 78.27857905349333,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 644.4943120991481,
+          "duration_s": 13.769783205879286,
+          "length_m": 17.90071816764307,
+          "quality_flags": [
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 658.2640953050275,
+          "duration_s": 46.76136280654839,
+          "length_m": 60.78977164851291,
+          "quality_flags": [
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 705.025458111576,
+          "duration_s": 31.09987926841098,
+          "length_m": 40.42984304893427,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 736.125337379987,
+          "duration_s": 2.475094763502083,
+          "length_m": 3.2176231925527077,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 738.600432143489,
+          "duration_s": 38.828936737892214,
+          "length_m": 50.477617759259886,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 777.4293688813813,
+          "duration_s": 55.06059291388709,
+          "length_m": 71.57877078805322,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "unknown",
+          "start_s": 832.4899617952683,
+          "duration_s": 1.7866242276321032,
+          "length_m": 2.322611495921734,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        },
+        {
+          "category": "shade",
+          "start_s": 834.2765860229003,
+          "duration_s": 14.508558605351155,
+          "length_m": 18.861126186956504,
+          "quality_flags": [
+            "road_centreline_sidewalk_alignment_unverified",
+            "sidewalk_tag_missing",
+            "public_access_not_explicit"
+          ]
+        }
+      ],
+      "exposure_supported": true,
+      "strategy": "sun-proxy@12:00:00",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            55.261355734295584,
+            25.19111362202888
+          ],
+          [
+            55.2614185,
+            25.191307199999997
+          ],
+          [
+            55.26148340000001,
+            25.1915071
+          ],
+          [
+            55.261507900000005,
+            25.191558999999998
+          ],
+          [
+            55.2615355,
+            25.1916096
+          ],
+          [
+            55.2615662,
+            25.191658799999995
+          ],
+          [
+            55.2615998,
+            25.191706399999998
+          ],
+          [
+            55.2616366,
+            25.191725199999997
+          ],
+          [
+            55.2616649,
+            25.19175359999999
+          ],
+          [
+            55.261682,
+            25.191788600000002
+          ],
+          [
+            55.2616861,
+            25.191826699999996
+          ],
+          [
+            55.2616765,
+            25.191863899999998
+          ],
+          [
+            55.2616711,
+            25.191902200000005
+          ],
+          [
+            55.261671,
+            25.1919408
+          ],
+          [
+            55.2616762,
+            25.191979100000005
+          ],
+          [
+            55.2616853,
+            25.192016499999998
+          ],
+          [
+            55.261711,
+            25.192099399999996
+          ],
+          [
+            55.2617616,
+            25.19226039999999
+          ],
+          [
+            55.2617954,
+            25.1923524
+          ],
+          [
+            55.2618342,
+            25.19244279999999
+          ],
+          [
+            55.261878,
+            25.192531299999995
+          ],
+          [
+            55.2619264,
+            25.1926178
+          ],
+          [
+            55.2619796,
+            25.192701999999993
+          ],
+          [
+            55.2620372,
+            25.1927838
+          ],
+          [
+            55.2620992,
+            25.1928629
+          ],
+          [
+            55.2621655,
+            25.192939099999997
+          ],
+          [
+            55.2624393,
+            25.1932433
+          ],
+          [
+            55.2625765,
+            25.193233699999997
+          ],
+          [
+            55.2627059,
+            25.193232899999998
+          ],
+          [
+            55.2628003,
+            25.193293899999997
+          ],
+          [
+            55.2629259,
+            25.1934141
+          ],
+          [
+            55.2632258,
+            25.193756100000005
+          ],
+          [
+            55.2632584,
+            25.193819299999998
+          ],
+          [
+            55.263224,
+            25.193918699999994
+          ],
+          [
+            55.2641043,
+            25.194325899999995
+          ],
+          [
+            55.2648596,
+            25.194676799999996
+          ],
+          [
+            55.2649588,
+            25.194726500000005
+          ],
+          [
+            55.2650545,
+            25.194779299999997
+          ],
+          [
+            55.26514650000001,
+            25.194837399999997
+          ],
+          [
+            55.2652342,
+            25.194900500000003
+          ],
+          [
+            55.2653264,
+            25.1949763
+          ],
+          [
+            55.2655569,
+            25.195214699999998
+          ],
+          [
+            55.2655671,
+            25.1952253
+          ],
+          [
+            55.2657597,
+            25.195436599999997
+          ],
+          [
+            55.2657908,
+            25.1953719
+          ],
+          [
+            55.265809,
+            25.195351700000003
+          ],
+          [
+            55.265840700000005,
+            25.195313199999998
+          ],
+          [
+            55.2658764,
+            25.195277499999996
+          ],
+          [
+            55.2661543,
+            25.1950622
+          ],
+          [
+            55.2664847,
+            25.1947982
+          ],
+          [
+            55.2665234,
+            25.194760499999997
+          ],
+          [
+            55.2665567,
+            25.1947187
+          ],
+          [
+            55.266584,
+            25.194673599999998
+          ],
+          [
+            55.266605,
+            25.1946257
+          ],
+          [
+            55.26661930000001,
+            25.194575900000004
+          ],
+          [
+            55.2666267,
+            25.1945249
+          ],
+          [
+            55.2666661,
+            25.194523499999995
+          ],
+          [
+            55.2667365,
+            25.194470299999995
+          ],
+          [
+            55.2669985,
+            25.194267099999994
+          ],
+          [
+            55.2670858,
+            25.194204699999997
+          ],
+          [
+            55.2671259,
+            25.1941741
+          ],
+          [
+            55.2670877,
+            25.194079400000003
+          ],
+          [
+            55.2670902,
+            25.194050999999998
+          ],
+          [
+            55.2670017,
+            25.194009699999995
+          ],
+          [
+            55.2669031,
+            25.193939999999998
+          ],
+          [
+            55.266814800000006,
+            25.193877899999997
+          ],
+          [
+            55.2667365,
+            25.1938256
+          ],
+          [
+            55.266515000000005,
+            25.193613400000007
+          ],
+          [
+            55.2664001,
+            25.1934883
+          ],
+          [
+            55.2664091,
+            25.193445199999996
+          ],
+          [
+            55.2664133,
+            25.193401399999992
+          ],
+          [
+            55.2664127,
+            25.19335749999999
+          ],
+          [
+            55.2664078,
+            25.193313999999994
+          ],
+          [
+            55.26642480000001,
+            25.193282300000003
+          ],
+          [
+            55.2664444,
+            25.193251799999995
+          ],
+          [
+            55.2664665,
+            25.193222699999996
+          ],
+          [
+            55.2665331,
+            25.1931338
+          ],
+          [
+            55.2668234,
+            25.192908099999993
+          ],
+          [
+            55.2668691,
+            25.1928719
+          ],
+          [
+            55.26690694194747,
+            25.19284167559024
+          ]
+        ]
+      },
+      "quality_flags": [
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing"
+      ],
+      "height_provenance_near_route": {
+        "corridor_m": 100,
+        "features": 27,
+        "sources": {
+          "osm_explicit": 13,
+          "osm_floor_estimate": 9,
+          "global_building_atlas": 5
+        },
+        "unmodelled_features": 0,
+        "interpretation": "Proximity diagnostic, not complete shadow-influence coverage or calibrated confidence"
+      }
+    }
+  ],
+  "rejected_candidates": [],
+  "candidate_count": 8,
+  "additional_walking_time_s": 27.40700363953397,
+  "modelled_sun_reduction_s": 255.15915226683492,
+  "modelled_sun_reduction_pct": 50.928231714591135,
+  "route_overlap_fraction": 0.04731424558734413,
+  "optimality": "best evaluated candidate; no global optimum guarantee",
+  "runtime_s": 6.698861200013198
+}

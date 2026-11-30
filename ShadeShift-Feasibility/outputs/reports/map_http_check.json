@@ -1,0 +1,22 @@
+{
+  "checks": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/assets/index-wmjWR4cv.js",
+      "status": 200
+    },
+    {
+      "path": "/assets/index-DNgogedP.css",
+      "status": 200
+    }
+  ],
+  "real_context_counts": {
+    "roads": 2140,
+    "water": 34,
+    "places": 139
+  },
+  "context_status": 200
+}

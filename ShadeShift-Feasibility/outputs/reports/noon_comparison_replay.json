@@ -1,0 +1,22 @@
+{
+  "status": "replay_matches_saved_results_within_0.01_seconds",
+  "source": "focused_proof.json; cached UTM graph polylines intersected with cached noon shadow union",
+  "routes": [
+    {
+      "label": "Shortest route",
+      "distance_m": 1026.4542316178135,
+      "walk_s": 789.5801781675489,
+      "sun_s": 562.4323559575059,
+      "shade_s": 227.14782221004296
+    },
+    {
+      "label": "Shade-focused route",
+      "distance_m": 1119.5878586521928,
+      "walk_s": 861.221429732456,
+      "sun_s": 340.9162074949124,
+      "shade_s": 520.3052222375436
+    }
+  ],
+  "sun_saved_s": 221.51614846259355,
+  "additional_walk_s": 71.64125156490718
+}

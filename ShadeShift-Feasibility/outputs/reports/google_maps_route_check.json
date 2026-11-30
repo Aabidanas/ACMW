@@ -1,0 +1,35 @@
+{
+  "route": "Business Bay Metro Bus Stop Landside 2 access point to Choithrams access point",
+  "method": "Manual Google Maps Street View visual inspection through browser UI",
+  "scope": "Selected checkpoints on one route only; user requested bounded usage",
+  "observations": [
+    {
+      "checkpoint": "P3",
+      "url": "https://www.google.com/maps/place/25%C2%B011'31.1%22N+55%C2%B015'42.0%22E/@25.1920281,55.2616821,4a,75y,90t/data=!3m7!1e1!3m5!1s-9aZdGIW2_uldqWE9NX5ow!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3D-9aZdGIW2_uldqWE9NX5ow%26yaw%3D0!7i16384!8i8192!4m4!3m3!8m2!3d25.1919833!4d55.2616772!5m1!1e4?hl=en&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+      "imagery_date": "Jan 2026",
+      "observation": "Paved sidewalk and a zebra crossing visible locally beside a multi-lane road; continuous route and precise sidewalk alignment not yet established."
+    },
+    {
+      "checkpoint": "P4",
+      "url": "https://www.google.com/maps/place/25%C2%B011'36.4%22N+55%C2%B015'46.7%22E/@25.1934726,55.2629998,4a,75y,90t/data=!3m7!1e1!3m5!1srhIY6qQzh31DCIor-XTyjQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DrhIY6qQzh31DCIor-XTyjQ%26yaw%3D0!7i16384!8i8192!4m4!3m3!8m2!3d25.1934522!4d55.2629593?hl=en&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+      "imagery_date": "Jan 2023",
+      "observation": "Hotel/forecourt turning area, paved frontage, roadside and bare/unpaved ground visible. Continuous public sidewalk through the selected service-road segment not established; imagery is old."
+    },
+    {
+      "checkpoint": "P5",
+      "url": "https://www.google.com/maps/place/25%C2%B011'38.3%22N+55%C2%B015'58.6%22E/@25.1939995,55.2662996,3a,75y,237.75h,90t/data=!3m7!1e1!3m5!1sGzZLcPOs5rRd6HE6D7bpyQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DGzZLcPOs5rRd6HE6D7bpyQ%26yaw%3D237.75046!7i16384!8i8192!4m4!3m3!8m2!3d25.193968!4d55.2662789?hl=en&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+      "imagery_date": "Feb 2026",
+      "observation": "Al Mustaqbal Street: paved pedestrian frontage/sidewalk visible beside the carriageway. This does not establish correct sidewalk side, crossing continuity or end-to-end route access."
+    }
+  ],
+  "not_checked": [
+    "Actual P1 bus-stop connector",
+    "Actual P2 shop entrance connector",
+    "All intermediate crossings",
+    "Current access permissions",
+    "Building heights",
+    "Actual November 30 noon shadows"
+  ],
+  "verdict": "PARTIALLY_SUPPORTED_NOT_VERIFIED",
+  "reason": "Local sidewalks visible at P3/P5; public continuity at service-road P4 remains unresolved, based on Jan 2023 imagery. Road-centre-line shadow calculation must be moved to verified sidewalk geometry before claiming observed savings."
+}

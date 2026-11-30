@@ -1,0 +1,51 @@
+Scenario 1 trade_off_uncertain
+Scenario 2 trade_off_uncertain
+Scenario 3 trade_off_uncertain
+Scenario 4 partial_exposure
+Scenario 5 trade_off_uncertain
+Scenario 6 partial_exposure
+Scenario 7 no_improvement
+Scenario 8 no_improvement
+Scenario 9 no_improvement
+Scenario 10 trade_off_uncertain
+Scenario 11 trade_off_uncertain
+Scenario 12 trade_off_uncertain
+Scenario 13 trade_off_uncertain
+Scenario 14 trade_off_uncertain
+Scenario 15 trade_off_uncertain
+Scenario 16 trade_off_uncertain
+Scenario 17 trade_off_uncertain
+Scenario 18 trade_off_uncertain
+Scenario 19 trade_off_uncertain
+Scenario 20 trade_off_uncertain
+Scenario 21 trade_off_uncertain
+Scenario 22 trade_off_uncertain
+Scenario 23 trade_off_uncertain
+Scenario 24 trade_off_uncertain
+Scenario 25 no_improvement
+Scenario 26 trade_off_uncertain
+Scenario 27 no_improvement
+{
+  "scenarios": 27,
+  "outcomes": {
+    "trade_off_uncertain": 20,
+    "partial_exposure": 2,
+    "no_improvement": 5
+  },
+  "old_exposure_unavailable": 15,
+  "recovered_with_partial_results": 15,
+  "source_backed_verified_deck_heights": 0,
+  "structure_review": {
+    "review_targets": 7,
+    "verified_elevations_applied": 0,
+    "blocked_edges": 0
+  },
+  "departure_status": "departure_trade_off_uncertain",
+  "runtime_s": 350.8289275999414,
+  "shadow_cache_stats": {
+    "hits": 26280,
+    "disk_hits": 261,
+    "computed": 0,
+    "compute_seconds": 0.0
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "scenarios": 27,
+  "outcomes": {
+    "trade_off_uncertain": 20,
+    "partial_exposure": 2,
+    "no_improvement": 5
+  },
+  "old_exposure_unavailable": 15,
+  "recovered_with_partial_results": 15,
+  "source_backed_verified_deck_heights": 0,
+  "structure_review": {
+    "review_targets": 7,
+    "verified_elevations_applied": 0,
+    "blocked_edges": 0
+  },
+  "departure_status": "departure_trade_off_uncertain",
+  "runtime_s": 350.8289275999414,
+  "shadow_cache_stats": {
+    "hits": 26280,
+    "disk_hits": 261,
+    "computed": 0,
+    "compute_seconds": 0.0
+  }
+}

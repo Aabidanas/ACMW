@@ -1,0 +1,566 @@
+[
+  {
+    "area": "jlt",
+    "gba_core": {
+      "buildings": 150,
+      "usable": 150,
+      "usable_pct": 100.0,
+      "area_weighted_pct": 100.0
+    },
+    "gba_extraction": {
+      "buildings": 1291,
+      "usable": 1291,
+      "usable_pct": 100.0,
+      "area_weighted_pct": 100.0
+    },
+    "matched_pairs": 347,
+    "ambiguous_osm": 0,
+    "ambiguous_gba": 5,
+    "conservative_unknown_fills": 47,
+    "combined_core": {
+      "buildings": 114,
+      "usable": 87,
+      "usable_pct": 76.31578947368422,
+      "area_weighted_pct": 83.32100785253945
+    },
+    "combined_extraction": {
+      "buildings": 1008,
+      "usable": 346,
+      "usable_pct": 34.32539682539682,
+      "area_weighted_pct": 57.574591110831115
+    },
+    "median_delta_vs_osm_m": -27.580126334960937,
+    "median_abs_delta_vs_osm_m": 38.4957056159668,
+    "highrise_matches": 27,
+    "highrise_median_ratio": 0.4009469412947353,
+    "largest_conflicts": [
+      {
+        "osm_id": "way/1137607706",
+        "gba_id": "msUnitedArabEmirates_123023132_9372ARE",
+        "iou": 0.6007910959170967,
+        "osm_height": 360.0,
+        "gba_height": 86.85059356689453,
+        "osm_area_m2": 9984.537419753844,
+        "area_name": "jlt",
+        "delta_m": -273.14940643310547
+      },
+      {
+        "osm_id": "way/196657196",
+        "gba_id": "msUnitedArabEmirates_123023132_132112ARE",
+        "iou": 0.5872995830522465,
+        "osm_height": 188.591952,
+        "gba_height": 43.66112518310547,
+        "osm_area_m2": 2094.726753770231,
+        "area_name": "jlt",
+        "delta_m": -144.93082681689452
+      },
+      {
+        "osm_id": "way/196657209",
+        "gba_id": "msUnitedArabEmirates_123023132_16699ARE",
+        "iou": 0.5456718705528193,
+        "osm_height": 188.591952,
+        "gba_height": 45.374778747558594,
+        "osm_area_m2": 2180.841811243744,
+        "area_name": "jlt",
+        "delta_m": -143.2171732524414
+      },
+      {
+        "osm_id": "way/196657210",
+        "gba_id": "msUnitedArabEmirates_123023132_72090ARE",
+        "iou": 0.5528224556119313,
+        "osm_height": 188.591952,
+        "gba_height": 48.382728576660156,
+        "osm_area_m2": 1633.9011168698999,
+        "area_name": "jlt",
+        "delta_m": -140.20922342333984
+      },
+      {
+        "osm_id": "way/190961659",
+        "gba_id": "msUnitedArabEmirates_123023132_111402ARE",
+        "iou": 0.6656780517999843,
+        "osm_height": 159.891984,
+        "gba_height": 22.916711807250977,
+        "osm_area_m2": 1181.111533999062,
+        "area_name": "jlt",
+        "delta_m": -136.97527219274903
+      },
+      {
+        "osm_id": "way/196657219",
+        "gba_id": "msUnitedArabEmirates_123023132_3627ARE",
+        "iou": 0.6198179185915709,
+        "osm_height": 160.934,
+        "gba_height": 25.147186279296875,
+        "osm_area_m2": 1563.310091250827,
+        "area_name": "jlt",
+        "delta_m": -135.78681372070312
+      },
+      {
+        "osm_id": "way/1557572092",
+        "gba_id": "msUnitedArabEmirates_123023132_160971ARE",
+        "iou": 0.7063982438645526,
+        "osm_height": 169.999152,
+        "gba_height": 42.7096061706543,
+        "osm_area_m2": 3185.2052662011206,
+        "area_name": "jlt",
+        "delta_m": -127.28954582934571
+      },
+      {
+        "osm_id": "way/100959731",
+        "gba_id": "msUnitedArabEmirates_123023132_34245ARE",
+        "iou": 0.7777352280295184,
+        "osm_height": 190.0,
+        "gba_height": 64.05706024169922,
+        "osm_area_m2": 3790.413974881337,
+        "area_name": "jlt",
+        "delta_m": -125.94293975830078
+      },
+      {
+        "osm_id": "way/195258180",
+        "gba_id": "msUnitedArabEmirates_123023132_131235ARE",
+        "iou": 0.5047738469089782,
+        "osm_height": 153.000456,
+        "gba_height": 29.266828536987305,
+        "osm_area_m2": 843.1996630285324,
+        "area_name": "jlt",
+        "delta_m": -123.73362746301271
+      },
+      {
+        "osm_id": "way/190961660",
+        "gba_id": "msUnitedArabEmirates_123023132_116352ARE",
+        "iou": 0.5052200616258758,
+        "osm_height": 148.49856,
+        "gba_height": 28.624324798583984,
+        "osm_area_m2": 1050.2426464203734,
+        "area_name": "jlt",
+        "delta_m": -119.87423520141601
+      },
+      {
+        "osm_id": "way/191367464",
+        "gba_id": "msUnitedArabEmirates_123023132_118792ARE",
+        "iou": 0.550389956665511,
+        "osm_height": 160.0,
+        "gba_height": 47.5738639831543,
+        "osm_area_m2": 1466.3122510656754,
+        "area_name": "jlt",
+        "delta_m": -112.4261360168457
+      },
+      {
+        "osm_id": "way/182059353",
+        "gba_id": "msUnitedArabEmirates_123023132_135524ARE",
+        "iou": 0.5956811349039373,
+        "osm_height": 151.000968,
+        "gba_height": 39.60935974121094,
+        "osm_area_m2": 1278.2800321153654,
+        "area_name": "jlt",
+        "delta_m": -111.39160825878906
+      },
+      {
+        "osm_id": "way/195291791",
+        "gba_id": "msUnitedArabEmirates_123023132_29190ARE",
+        "iou": 0.5294890536643372,
+        "osm_height": 165.000432,
+        "gba_height": 76.29591369628906,
+        "osm_area_m2": 1718.2954965355425,
+        "area_name": "jlt",
+        "delta_m": -88.70451830371093
+      },
+      {
+        "osm_id": "way/243996075",
+        "gba_id": "msUnitedArabEmirates_123023132_145319ARE",
+        "iou": 0.5136765305842792,
+        "osm_height": 143.5,
+        "gba_height": 56.890228271484375,
+        "osm_area_m2": 1181.7204718618634,
+        "area_name": "jlt",
+        "delta_m": -86.60977172851562
+      },
+      {
+        "osm_id": "way/913845706",
+        "gba_id": "msUnitedArabEmirates_123023132_91423ARE",
+        "iou": 0.5537772521447925,
+        "osm_height": 86.4,
+        "gba_height": 3.8633670806884766,
+        "osm_area_m2": 2531.23173555676,
+        "area_name": "jlt",
+        "delta_m": -82.53663291931153
+      }
+    ],
+    "runtime_total_s": 381.00212369998917
+  },
+  {
+    "area": "marina",
+    "gba_core": {
+      "buildings": 172,
+      "usable": 172,
+      "usable_pct": 100.0,
+      "area_weighted_pct": 100.0
+    },
+    "gba_extraction": {
+      "buildings": 764,
+      "usable": 764,
+      "usable_pct": 100.0,
+      "area_weighted_pct": 100.0
+    },
+    "matched_pairs": 187,
+    "ambiguous_osm": 0,
+    "ambiguous_gba": 9,
+    "conservative_unknown_fills": 34,
+    "combined_core": {
+      "buildings": 161,
+      "usable": 119,
+      "usable_pct": 73.91304347826086,
+      "area_weighted_pct": 63.103354976378796
+    },
+    "combined_extraction": {
+      "buildings": 707,
+      "usable": 376,
+      "usable_pct": 53.18246110325319,
+      "area_weighted_pct": 65.43708404822235
+    },
+    "median_delta_vs_osm_m": -27.52506361352539,
+    "median_abs_delta_vs_osm_m": 50.40771484375,
+    "highrise_matches": 31,
+    "highrise_median_ratio": 0.45537826950485644,
+    "largest_conflicts": [
+      {
+        "osm_id": "way/700483115",
+        "gba_id": "msUnitedArabEmirates_123023132_154397ARE",
+        "iou": 0.5763467326764016,
+        "osm_height": 410.0,
+        "gba_height": 39.905860900878906,
+        "osm_area_m2": 1789.053629754756,
+        "area_name": "marina",
+        "delta_m": -370.0941390991211
+      },
+      {
+        "osm_id": "way/186351097",
+        "gba_id": "msUnitedArabEmirates_123023132_68837ARE",
+        "iou": 0.5313855563418227,
+        "osm_height": 395.0,
+        "gba_height": 72.52899169921875,
+        "osm_area_m2": 3117.3882863450954,
+        "area_name": "marina",
+        "delta_m": -322.47100830078125
+      },
+      {
+        "osm_id": "way/195527258",
+        "gba_id": "msUnitedArabEmirates_123023132_158545ARE",
+        "iou": 0.8466899198089286,
+        "osm_height": 232.0,
+        "gba_height": 47.83646774291992,
+        "osm_area_m2": 3353.274816995372,
+        "area_name": "marina",
+        "delta_m": -184.16353225708008
+      },
+      {
+        "osm_id": "way/196657196",
+        "gba_id": "msUnitedArabEmirates_123023132_132112ARE",
+        "iou": 0.5872995830522465,
+        "osm_height": 188.591952,
+        "gba_height": 43.66112518310547,
+        "osm_area_m2": 2094.726753770231,
+        "area_name": "marina",
+        "delta_m": -144.93082681689452
+      },
+      {
+        "osm_id": "way/196657209",
+        "gba_id": "msUnitedArabEmirates_123023132_16699ARE",
+        "iou": 0.5456718705528193,
+        "osm_height": 188.591952,
+        "gba_height": 45.374778747558594,
+        "osm_area_m2": 2180.841811243744,
+        "area_name": "marina",
+        "delta_m": -143.2171732524414
+      },
+      {
+        "osm_id": "way/196657210",
+        "gba_id": "msUnitedArabEmirates_123023132_72090ARE",
+        "iou": 0.5528224556119313,
+        "osm_height": 188.591952,
+        "gba_height": 48.382728576660156,
+        "osm_area_m2": 1633.9011168698999,
+        "area_name": "marina",
+        "delta_m": -140.20922342333984
+      },
+      {
+        "osm_id": "way/196657219",
+        "gba_id": "msUnitedArabEmirates_123023132_3627ARE",
+        "iou": 0.6198179185915709,
+        "osm_height": 160.934,
+        "gba_height": 25.147186279296875,
+        "osm_area_m2": 1563.310091250827,
+        "area_name": "marina",
+        "delta_m": -135.78681372070312
+      },
+      {
+        "osm_id": "way/539713580",
+        "gba_id": "msUnitedArabEmirates_123023132_84853ARE",
+        "iou": 0.5370683883251458,
+        "osm_height": 192.7,
+        "gba_height": 59.54319763183594,
+        "osm_area_m2": 2419.9809073847346,
+        "area_name": "marina",
+        "delta_m": -133.15680236816405
+      },
+      {
+        "osm_id": "way/1557572092",
+        "gba_id": "msUnitedArabEmirates_123023132_160971ARE",
+        "iou": 0.7063982438645526,
+        "osm_height": 169.999152,
+        "gba_height": 42.7096061706543,
+        "osm_area_m2": 3185.2052662011206,
+        "area_name": "marina",
+        "delta_m": -127.28954582934571
+      },
+      {
+        "osm_id": "way/100959731",
+        "gba_id": "msUnitedArabEmirates_123023132_34245ARE",
+        "iou": 0.7777352280295184,
+        "osm_height": 190.0,
+        "gba_height": 64.05706024169922,
+        "osm_area_m2": 3790.413974881337,
+        "area_name": "marina",
+        "delta_m": -125.94293975830078
+      },
+      {
+        "osm_id": "way/195258180",
+        "gba_id": "msUnitedArabEmirates_123023132_131235ARE",
+        "iou": 0.5047738469089782,
+        "osm_height": 153.000456,
+        "gba_height": 29.266828536987305,
+        "osm_area_m2": 843.1996630285324,
+        "area_name": "marina",
+        "delta_m": -123.73362746301271
+      },
+      {
+        "osm_id": "way/110235879",
+        "gba_id": "msUnitedArabEmirates_123023132_106430ARE",
+        "iou": 0.5661016863085097,
+        "osm_height": 215.0,
+        "gba_height": 99.64169311523438,
+        "osm_area_m2": 3268.7328579243294,
+        "area_name": "marina",
+        "delta_m": -115.35830688476562
+      },
+      {
+        "osm_id": "way/1491743597",
+        "gba_id": "msUnitedArabEmirates_123023132_106430ARE",
+        "iou": 0.5047455902239081,
+        "osm_height": 215.0,
+        "gba_height": 99.64169311523438,
+        "osm_area_m2": 1639.3398807240073,
+        "area_name": "marina",
+        "delta_m": -115.35830688476562
+      },
+      {
+        "osm_id": "way/191367464",
+        "gba_id": "msUnitedArabEmirates_123023132_118792ARE",
+        "iou": 0.550389956665511,
+        "osm_height": 160.0,
+        "gba_height": 47.5738639831543,
+        "osm_area_m2": 1466.3122510656754,
+        "area_name": "marina",
+        "delta_m": -112.4261360168457
+      },
+      {
+        "osm_id": "way/266357929",
+        "gba_id": "msUnitedArabEmirates_123023132_15901ARE",
+        "iou": 0.7323138662241965,
+        "osm_height": 9.6,
+        "gba_height": 110.9377670288086,
+        "osm_area_m2": 4710.280062676868,
+        "area_name": "marina",
+        "delta_m": 101.3377670288086
+      }
+    ],
+    "runtime_total_s": 382.5344525000546
+  },
+  {
+    "area": "business_bay",
+    "gba_core": {
+      "buildings": 117,
+      "usable": 117,
+      "usable_pct": 100.0,
+      "area_weighted_pct": 100.0
+    },
+    "gba_extraction": {
+      "buildings": 810,
+      "usable": 810,
+      "usable_pct": 100.0,
+      "area_weighted_pct": 99.99999999999999
+    },
+    "matched_pairs": 437,
+    "ambiguous_osm": 0,
+    "ambiguous_gba": 13,
+    "conservative_unknown_fills": 213,
+    "combined_core": {
+      "buildings": 205,
+      "usable": 194,
+      "usable_pct": 94.6341463414634,
+      "area_weighted_pct": 94.7621458396571
+    },
+    "combined_extraction": {
+      "buildings": 1389,
+      "usable": 807,
+      "usable_pct": 58.09935205183585,
+      "area_weighted_pct": 89.62887617785043
+    },
+    "median_delta_vs_osm_m": -2.1696300506591797,
+    "median_abs_delta_vs_osm_m": 31.383190155029297,
+    "highrise_matches": 60,
+    "highrise_median_ratio": 0.3580993418378102,
+    "largest_conflicts": [
+      {
+        "osm_id": "way/446646206",
+        "gba_id": "osm446646206ARE",
+        "iou": 0.9999956728328631,
+        "osm_height": 521.6,
+        "gba_height": 60.57850646972656,
+        "osm_area_m2": 7594.907657260864,
+        "area_name": "business_bay",
+        "delta_m": -461.02149353027346
+      },
+      {
+        "osm_id": "way/1047612077",
+        "gba_id": "osm1047612077ARE",
+        "iou": 0.9999999999740988,
+        "osm_height": 279.0,
+        "gba_height": 9.771763801574707,
+        "osm_area_m2": 1982.9828604604686,
+        "area_name": "business_bay",
+        "delta_m": -269.2282361984253
+      },
+      {
+        "osm_id": "way/238284905",
+        "gba_id": "osm238284905ARE",
+        "iou": 0.9999990741453867,
+        "osm_height": 330.0,
+        "gba_height": 71.81608581542969,
+        "osm_area_m2": 5910.093573117185,
+        "area_name": "business_bay",
+        "delta_m": -258.1839141845703
+      },
+      {
+        "osm_id": "way/1047612078",
+        "gba_id": "osm1047612078ARE",
+        "iou": 0.9999776590656948,
+        "osm_height": 288.0,
+        "gba_height": 83.49779510498047,
+        "osm_area_m2": 966.7010059418668,
+        "area_name": "business_bay",
+        "delta_m": -204.50220489501953
+      },
+      {
+        "osm_id": "way/253488759",
+        "gba_id": "osm253488759ARE",
+        "iou": 0.9999999999574452,
+        "osm_height": 262.8,
+        "gba_height": 60.733543395996094,
+        "osm_area_m2": 1820.0021954939616,
+        "area_name": "business_bay",
+        "delta_m": -202.06645660400392
+      },
+      {
+        "osm_id": "way/1146969101",
+        "gba_id": "osm1146969101ARE",
+        "iou": 0.9999999999752928,
+        "osm_height": 258.0,
+        "gba_height": 55.94264221191406,
+        "osm_area_m2": 2557.567189817105,
+        "area_name": "business_bay",
+        "delta_m": -202.05735778808594
+      },
+      {
+        "osm_id": "way/838984831",
+        "gba_id": "osm838984831ARE",
+        "iou": 0.9999999999763911,
+        "osm_height": 254.6,
+        "gba_height": 53.729312896728516,
+        "osm_area_m2": 1909.3259379878452,
+        "area_name": "business_bay",
+        "delta_m": -200.87068710327148
+      },
+      {
+        "osm_id": "way/532853124",
+        "gba_id": "osm532853124ARE",
+        "iou": 0.9999999999231142,
+        "osm_height": 200.0,
+        "gba_height": 6.675904273986816,
+        "osm_area_m2": 831.0431480391085,
+        "area_name": "business_bay",
+        "delta_m": -193.32409572601318
+      },
+      {
+        "osm_id": "way/203296254",
+        "gba_id": "osm203296254ARE",
+        "iou": 0.9999999999647634,
+        "osm_height": 285.0,
+        "gba_height": 104.66024780273438,
+        "osm_area_m2": 1414.214119707374,
+        "area_name": "business_bay",
+        "delta_m": -180.33975219726562
+      },
+      {
+        "osm_id": "way/723560000",
+        "gba_id": "osm723560000ARE",
+        "iou": 0.9999999999778793,
+        "osm_height": 193.0,
+        "gba_height": 41.40492248535156,
+        "osm_area_m2": 1440.2685868307908,
+        "area_name": "business_bay",
+        "delta_m": -151.59507751464844
+      },
+      {
+        "osm_id": "way/399873549",
+        "gba_id": "osm399873549ARE",
+        "iou": 0.9999999999630119,
+        "osm_height": 210.0,
+        "gba_height": 59.46786117553711,
+        "osm_area_m2": 2172.1821361989487,
+        "area_name": "business_bay",
+        "delta_m": -150.5321388244629
+      },
+      {
+        "osm_id": "way/106309509",
+        "gba_id": "osm106309509ARE",
+        "iou": 0.9999999999632819,
+        "osm_height": 192.0,
+        "gba_height": 45.943607330322266,
+        "osm_area_m2": 1473.4541376918555,
+        "area_name": "business_bay",
+        "delta_m": -146.05639266967773
+      },
+      {
+        "osm_id": "way/934736560",
+        "gba_id": "osm934736560ARE",
+        "iou": 0.9999999999533495,
+        "osm_height": 168.0,
+        "gba_height": 22.479137420654297,
+        "osm_area_m2": 1693.043202156525,
+        "area_name": "business_bay",
+        "delta_m": -145.5208625793457
+      },
+      {
+        "osm_id": "way/399871824",
+        "gba_id": "osm399871824ARE",
+        "iou": 0.9999999999550495,
+        "osm_height": 170.0,
+        "gba_height": 31.488832473754883,
+        "osm_area_m2": 964.2859330077797,
+        "area_name": "business_bay",
+        "delta_m": -138.51116752624512
+      },
+      {
+        "osm_id": "way/532853132",
+        "gba_id": "osm532853132ARE",
+        "iou": 0.9999999999599959,
+        "osm_height": 163.0,
+        "gba_height": 26.81435203552246,
+        "osm_area_m2": 1066.4162451249108,
+        "area_name": "business_bay",
+        "delta_m": -136.18564796447754
+      }
+    ],
+    "runtime_total_s": 385.3894469999941
+  }
+]

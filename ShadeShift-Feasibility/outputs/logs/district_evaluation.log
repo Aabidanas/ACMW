@@ -1,0 +1,32 @@
+Evaluated POI 13950624362 to 10586177999
+Evaluated POI 13950624362 to 13950306633
+Evaluated POI 10120829758 to 10586177999
+Evaluated POI 13950624362 to 13947882091
+Evaluated POI 10120829758 to 13950306633
+Evaluated POI 10120829758 to 13947882091
+Evaluated POI 2418678459 to 13947882091
+Evaluated POI 2418678459 to 10586177999
+Evaluated POI 13947882091 to 3875117260
+Evaluated POI 4417188615 to 10586177999
+Evaluated POI 3875117260 to 10586177999
+Evaluated POI 2418678459 to 13950306633
+Evaluated POI 13950306633 to 3875117260
+Evaluated POI 4417188615 to 13950306633
+Evaluated POI 4417188615 to 13947882091
+Evaluated POI 13950624362 to 13947882094
+Evaluated POI 13950624362 to 13313172701
+Evaluated POI 13947882096 to 10586177999
+{
+  "acquisition_uncovered_m2": 1.6060258639069612e-09,
+  "grid_cells": 44,
+  "cells_with_data_gaps": 44,
+  "named_pairs_tested": 18,
+  "screening_routes_found": 18,
+  "mapped_path_routes_found": 0,
+  "core_highrise_osm_gba_pairs": 36,
+  "core_highrise_median_gba_osm_ratio": 0.2947702135358538,
+  "known_noon_contributors_to_test_routes": 126,
+  "road_centreline_edge_pct": 79.34579439252336,
+  "regression_example_status": "computational_route_not_field_verified",
+  "runtime_s": 12.585733599960804
+}

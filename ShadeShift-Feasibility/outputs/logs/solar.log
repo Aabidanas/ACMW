@@ -1,0 +1,170 @@
+[
+  {
+    "time": "2026-11-30T09:00:00+04:00",
+    "elevation_deg": 24.74200550305885,
+    "azimuth_deg": 131.56008312043718,
+    "shadow_bearing_deg": 311.5600831204372,
+    "shadow_20m_m": 43.399279738883926,
+    "supported_daylight": true
+  },
+  {
+    "time": "2026-11-30T12:00:00+04:00",
+    "elevation_deg": 43.24488205917592,
+    "azimuth_deg": 177.43946098514465,
+    "shadow_bearing_deg": 357.43946098514465,
+    "shadow_20m_m": 21.264431810558897,
+    "supported_daylight": true
+  },
+  {
+    "time": "2026-11-30T15:00:00+04:00",
+    "elevation_deg": 27.368237589371738,
+    "azimuth_deg": 225.4943622757645,
+    "shadow_bearing_deg": 45.4943622757645,
+    "shadow_20m_m": 38.63631877401641,
+    "supported_daylight": true
+  },
+  {
+    "time": "2026-11-30T17:00:00+04:00",
+    "elevation_deg": 5.3085687265704,
+    "azimuth_deg": 243.13233649569696,
+    "shadow_bearing_deg": 63.13233649569696,
+    "shadow_20m_m": null,
+    "supported_daylight": false
+  },
+  {
+    "time": "2026-11-30T06:36:53.577056+04:00",
+    "elevation_deg": -2.758164644887117,
+    "azimuth_deg": 112.57389908403324,
+    "shadow_bearing_deg": 292.57389908403326,
+    "shadow_20m_m": null,
+    "supported_daylight": false
+  },
+  {
+    "time": "2026-11-30T12:07:54+04:00",
+    "elevation_deg": 43.284590047565324,
+    "azimuth_deg": 179.9582731189137,
+    "shadow_bearing_deg": 359.95827311891367,
+    "shadow_20m_m": 21.234924150930187,
+    "supported_daylight": true
+  },
+  {
+    "time": "2026-11-30T17:39:00.759547+04:00",
+    "elevation_deg": -2.7530215871187522,
+    "azimuth_deg": 247.3410277010512,
+    "shadow_bearing_deg": 67.34102770105119,
+    "shadow_20m_m": null,
+    "supported_daylight": false
+  },
+  {
+    "time": "2026-12-01T09:00:00+04:00",
+    "elevation_deg": 24.571125961597502,
+    "azimuth_deg": 131.62326073550423,
+    "shadow_bearing_deg": 311.62326073550423,
+    "shadow_20m_m": 43.74201520161843,
+    "supported_daylight": true
+  },
+  {
+    "time": "2026-12-01T12:00:00+04:00",
+    "elevation_deg": 43.08318240956003,
+    "azimuth_deg": 177.3316162787679,
+    "shadow_bearing_deg": 357.3316162787679,
+    "shadow_20m_m": 21.385044234717128,
+    "supported_daylight": true
+  },
+  {
+    "time": "2026-12-01T15:00:00+04:00",
+    "elevation_deg": 27.314925109133675,
+    "azimuth_deg": 225.30172236528495,
+    "shadow_bearing_deg": 45.301722365284945,
+    "shadow_20m_m": 38.72453621659847,
+    "supported_daylight": true
+  },
+  {
+    "time": "2026-12-01T17:00:00+04:00",
+    "elevation_deg": 5.306223280829002,
+    "azimuth_deg": 242.95273957704492,
+    "shadow_bearing_deg": 62.952739577044895,
+    "shadow_20m_m": null,
+    "supported_daylight": false
+  },
+  {
+    "time": "2026-12-01T06:37:36.443613+04:00",
+    "elevation_deg": -2.7547884925104285,
+    "azimuth_deg": 112.75329305755275,
+    "shadow_bearing_deg": 292.75329305755275,
+    "shadow_20m_m": null,
+    "supported_daylight": false
+  },
+  {
+    "time": "2026-12-01T12:08:16+04:00",
+    "elevation_deg": 43.126546319524564,
+    "azimuth_deg": 179.95748017519713,
+    "shadow_bearing_deg": 359.95748017519713,
+    "shadow_20m_m": 21.352627625170385,
+    "supported_daylight": true
+  },
+  {
+    "time": "2026-12-01T17:39:02.639824+04:00",
+    "elevation_deg": -2.7505725916682877,
+    "azimuth_deg": 247.1656734107084,
+    "shadow_bearing_deg": 67.1656734107084,
+    "shadow_20m_m": null,
+    "supported_daylight": false
+  },
+  {
+    "time": "2026-06-21T09:00:00+04:00",
+    "elevation_deg": 44.39600722046123,
+    "azimuth_deg": 80.99002055196175,
+    "shadow_bearing_deg": 260.9900205519617,
+    "shadow_20m_m": 20.42617488489987,
+    "supported_daylight": true
+  },
+  {
+    "time": "2026-06-21T12:00:00+04:00",
+    "elevation_deg": 84.89646332560311,
+    "azimuth_deg": 107.55477630290594,
+    "shadow_bearing_deg": 287.5547763029059,
+    "shadow_20m_m": 1.7861968196452376,
+    "supported_daylight": true
+  },
+  {
+    "time": "2026-06-21T15:00:00+04:00",
+    "elevation_deg": 53.91940305061842,
+    "azimuth_deg": 275.9530346421407,
+    "shadow_bearing_deg": 95.95303464214072,
+    "shadow_20m_m": 14.573878945215693,
+    "supported_daylight": true
+  },
+  {
+    "time": "2026-06-21T17:00:00+04:00",
+    "elevation_deg": 27.23119682353083,
+    "azimuth_deg": 284.6728538832995,
+    "shadow_bearing_deg": 104.67285388329952,
+    "shadow_20m_m": 38.86372692814321,
+    "supported_daylight": true
+  },
+  {
+    "time": "2026-06-21T05:20:28.273437+04:00",
+    "elevation_deg": -2.6895538718101903,
+    "azimuth_deg": 62.44523834279164,
+    "shadow_bearing_deg": 242.44523834279164,
+    "shadow_20m_m": null,
+    "supported_daylight": false
+  },
+  {
+    "time": "2026-06-21T12:21:08+04:00",
+    "elevation_deg": 88.36649757558637,
+    "azimuth_deg": 179.2605947194152,
+    "shadow_bearing_deg": 359.26059471941517,
+    "shadow_20m_m": 0.5703544530882949,
+    "supported_daylight": true
+  },
+  {
+    "time": "2026-06-21T19:21:58.750736+04:00",
+    "elevation_deg": -2.685979275241351,
+    "azimuth_deg": 297.5528609720649,
+    "shadow_bearing_deg": 117.55286097206488,
+    "shadow_20m_m": null,
+    "supported_daylight": false
+  }
+]

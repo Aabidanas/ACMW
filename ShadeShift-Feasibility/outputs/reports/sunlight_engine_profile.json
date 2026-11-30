@@ -1,0 +1,13 @@
+{
+  "december1_state_s": 5.507271699956618,
+  "state_valid": true,
+  "state_cache_stats": {
+    "hits": 343,
+    "disk_hits": 3,
+    "computed": 1,
+    "compute_seconds": 5.497784100007266
+  },
+  "cached_noon_comparison_s": 6.323793799965642,
+  "status": "improvement_found",
+  "saving_s": 255.15915226683492
+}

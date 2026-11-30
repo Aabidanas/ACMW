@@ -1,0 +1,240 @@
+[
+  {
+    "file": "data\\raw\\air_quality.json",
+    "bytes": 2608,
+    "sha256": "28d7d7dc7a34b5fe7304c2883507696b075edf199bd65f829ebd9726714d1b44",
+    "filesystem_mtime_utc": "2026-11-30T08:32:40.519536+00:00",
+    "source": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=25.19&longitude=55.267&timezone=Asia%2FDubai&forecast_days=2&hourly=dust%2Cpm10%2Cpm2_5%2Cus_aqi%2Ceuropean_aqi%2Cuv_index&domains=cams_global"
+  },
+  {
+    "file": "data\\raw\\business_bay.osm",
+    "bytes": 9012006,
+    "sha256": "8b5f68c31b2dc4dfd0b539f59b01e726354925aa110b589c29dba4a8a930ee9c",
+    "filesystem_mtime_utc": "2026-11-30T08:08:43.049855+00:00",
+    "source": "https://api.openstreetmap.org/api/0.6/map?bbox=55.25508739307802,25.17922026590011,55.278912606921985,25.200779734099893"
+  },
+  {
+    "file": "data\\raw\\business_bay_buffer.osm",
+    "bytes": 19588236,
+    "sha256": "7317b38237322adb48db8dcb1e7e9f15c18cc597463d0e39f0276657876fd322",
+    "filesystem_mtime_utc": "2026-11-30T08:29:46.448756+00:00",
+    "source": "See acquisition scripts / source_probes.json; merged files derive from retained raw inputs"
+  },
+  {
+    "file": "data\\raw\\business_bay_buffer.osm.error",
+    "bytes": 95,
+    "sha256": "829b89c978d1f6ea5e4d17e0b5396980c0c38744023479dba83b49eb91196575",
+    "filesystem_mtime_utc": "2026-11-30T08:29:22.735575+00:00",
+    "source": "See acquisition scripts / source_probes.json; merged files derive from retained raw inputs"
+  },
+  {
+    "file": "data\\raw\\business_bay_buffer_0.osm",
+    "bytes": 4651391,
+    "sha256": "e772612db7c7165ed24b65a13f03c24980c6b9d0d0f3b657b054e98042d07162",
+    "filesystem_mtime_utc": "2026-11-30T08:29:25.898098+00:00",
+    "source": "https://api.openstreetmap.org/api/0.6/map?bbox=55.24913108961703,25.17383039885016,55.267,25.19"
+  },
+  {
+    "file": "data\\raw\\business_bay_buffer_1.osm",
+    "bytes": 5360962,
+    "sha256": "06a333e2eb316f1ea7ad1b4593650a74ffb7e04fa52373e434ac13404f4064f1",
+    "filesystem_mtime_utc": "2026-11-30T08:29:29.886763+00:00",
+    "source": "https://api.openstreetmap.org/api/0.6/map?bbox=55.24913108961703,25.19,55.267,25.206169601149842"
+  },
+  {
+    "file": "data\\raw\\business_bay_buffer_2.osm",
+    "bytes": 4229754,
+    "sha256": "0e7e1aa1e180ff622250ce1dfcda7fdf7587ec870df8f6975eab2a758b8b0fa5",
+    "filesystem_mtime_utc": "2026-11-30T08:29:33.738115+00:00",
+    "source": "https://api.openstreetmap.org/api/0.6/map?bbox=55.267,25.17383039885016,55.284868910382976,25.19"
+  },
+  {
+    "file": "data\\raw\\business_bay_buffer_3.osm",
+    "bytes": 6972968,
+    "sha256": "1f55e8e51d5c6716ac6baa706703a1e53d62d255e328a19ebd503ed2ddd83115",
+    "filesystem_mtime_utc": "2026-11-30T08:29:37.181933+00:00",
+    "source": "https://api.openstreetmap.org/api/0.6/map?bbox=55.267,25.19,55.284868910382976,25.206169601149842"
+  },
+  {
+    "file": "data\\raw\\dm.html",
+    "bytes": 76709,
+    "sha256": "f6f6bef4f88f6561da07f9821b51310d3dd20befca56811590d6276279031196",
+    "filesystem_mtime_utc": "2026-11-30T08:06:44.578716+00:00",
+    "source": "See acquisition scripts / source_probes.json; merged files derive from retained raw inputs"
+  },
+  {
+    "file": "data\\raw\\gba_dubai_heights.json",
+    "bytes": 96530814,
+    "sha256": "d94cfd5842896135045e0a138f78a4cce68ee7bd7f9ce874336a3ed03163a9e8",
+    "filesystem_mtime_utc": "2026-11-30T08:26:59.915594+00:00",
+    "source": "https://huggingface.co/datasets/zhu-xlab/GBA.LoD1/resolve/main/LoD1/africa/e055_n30_e060_n25.json"
+  },
+  {
+    "file": "data\\raw\\gba_dubai_odbl.geojson",
+    "bytes": 331130704,
+    "sha256": "90880a7afeb5f9a5f8f018ba143619ab7297b825cd8b5d0a3de2c875cbc63c1e",
+    "filesystem_mtime_utc": "2026-11-30T08:27:35.501643+00:00",
+    "source": "https://huggingface.co/datasets/zhu-xlab/GBA.ODbLPolygon/resolve/main/africa/e055_n30_e060_n25.geojson"
+  },
+  {
+    "file": "data\\raw\\gba_dubai_polygon.geojson",
+    "bytes": 220428876,
+    "sha256": "bbb02d179f0d8755400547056943f5a54461452a8d0c578ce6e86b47fdadd22f",
+    "filesystem_mtime_utc": "2026-11-30T08:27:55.017279+00:00",
+    "source": "https://huggingface.co/datasets/zhu-xlab/GBA.LoD1/resolve/main/Polygon/africa/e055_n30_e060_n25.geojson"
+  },
+  {
+    "file": "data\\raw\\gba_height_index.geojson",
+    "bytes": 346670,
+    "sha256": "045d7fef05d2d68d2ade123a7dd18690b14cdfd9039a938c992ff9564d5eb455",
+    "filesystem_mtime_utc": "2026-11-30T08:25:59.574381+00:00",
+    "source": "https://huggingface.co/datasets/zhu-xlab/GBA.LoD1/resolve/main/representative/height_zip.geojson"
+  },
+  {
+    "file": "data\\raw\\gba_hf_readme.md",
+    "bytes": 4524,
+    "sha256": "a7725b6ef81c57c3abe11e948a712cba77ea35171a4a804680d4fd10df860166",
+    "filesystem_mtime_utc": "2026-11-30T08:23:54.794602+00:00",
+    "source": "https://huggingface.co/datasets/zhu-xlab/GBA.LoD1/resolve/main/README.md"
+  },
+  {
+    "file": "data\\raw\\gba_lod1_index.geojson",
+    "bytes": 204506,
+    "sha256": "8e14c5ba7d89bf149737dd5d7cca5de74387f774d6b74b3a6ee86776b0afce7b",
+    "filesystem_mtime_utc": "2026-11-30T08:23:53.077770+00:00",
+    "source": "https://huggingface.co/datasets/zhu-xlab/GBA.LoD1/resolve/main/representative/lod1.geojson"
+  },
+  {
+    "file": "data\\raw\\GBA_LoD1_LoD1_tree.json",
+    "bytes": 50404,
+    "sha256": "260fc7df1b7cd98f7f5ddb5b22f993c10a69e19efeef94bef4ca95474c624bd3",
+    "filesystem_mtime_utc": "2026-11-30T08:25:57.626349+00:00",
+    "source": "https://huggingface.co/api/datasets/zhu-xlab/GBA.LoD1/tree/main/LoD1/africa"
+  },
+  {
+    "file": "data\\raw\\GBA_LoD1_Polygon_tree.json",
+    "bytes": 51551,
+    "sha256": "7e34895e6e639f09cbb32012905e90bfe4873389a4e9e498700207c86e24db39",
+    "filesystem_mtime_utc": "2026-11-30T08:25:58.207689+00:00",
+    "source": "https://huggingface.co/api/datasets/zhu-xlab/GBA.LoD1/tree/main/Polygon/africa"
+  },
+  {
+    "file": "data\\raw\\GBA_ODbLPolygon_root_tree.json",
+    "bytes": 48700,
+    "sha256": "3802bb1db75b9319752d790bfedde757b4435aa6a5091429e469e1d5f0312136",
+    "filesystem_mtime_utc": "2026-11-30T08:25:58.770940+00:00",
+    "source": "https://huggingface.co/api/datasets/zhu-xlab/GBA.ODbLPolygon/tree/main/africa"
+  },
+  {
+    "file": "data\\raw\\gba_produce.py",
+    "bytes": 6428,
+    "sha256": "e775f6aed0225ba21e0e28ea4113ad4e6d707bcc89585ea888897b19bb911a88",
+    "filesystem_mtime_utc": "2026-11-30T08:23:54.132981+00:00",
+    "source": "https://huggingface.co/datasets/zhu-xlab/GBA.LoD1/resolve/main/produce_lod1.py"
+  },
+  {
+    "file": "data\\raw\\gba_readme.md",
+    "bytes": 7661,
+    "sha256": "457739ed96b61d3eaa8eb085942b1d67727974f6b869bd564fd1921e45d26f0b",
+    "filesystem_mtime_utc": "2026-11-30T08:06:43.783772+00:00",
+    "source": "See acquisition scripts / source_probes.json; merged files derive from retained raw inputs"
+  },
+  {
+    "file": "data\\raw\\gba_tree.json",
+    "bytes": 555,
+    "sha256": "b5b5963b45d59b9b92c5023c6e7f404d9efd934047b04d6eb5c52b6ddf75a48b",
+    "filesystem_mtime_utc": "2026-11-30T08:06:44.171349+00:00",
+    "source": "See acquisition scripts / source_probes.json; merged files derive from retained raw inputs"
+  },
+  {
+    "file": "data\\raw\\jlt.osm",
+    "bytes": 8971884,
+    "sha256": "d05887696ecba1f33b70790bdfc479c0e7bdfbfb493b3e63157f1385eae3b9d9",
+    "filesystem_mtime_utc": "2026-11-30T08:08:37.137239+00:00",
+    "source": "https://api.openstreetmap.org/api/0.6/map?bbox=55.129598944811846,25.06072026590011,55.153401055188155,25.08227973409989"
+  },
+  {
+    "file": "data\\raw\\jlt_overture.geojson",
+    "bytes": 791932,
+    "sha256": "574b9406e6ddc77803194b6a358860945db7469e959caccb1c08bd5bc7b11fdd",
+    "filesystem_mtime_utc": "2026-11-30T08:25:02.991596+00:00",
+    "source": "Official overturemaps CLI, release 2026-11-18.0, bbox 55.1296,25.0607,55.1534,25.0823"
+  },
+  {
+    "file": "data\\raw\\jlt_overture.geojson.state",
+    "bytes": 384,
+    "sha256": "57ae6329acce3892dd9b5401d0f069efafb9903f456b725d68cf9fa4a5ae3ad9",
+    "filesystem_mtime_utc": "2026-11-30T08:25:02.991596+00:00",
+    "source": "See acquisition scripts / source_probes.json; merged files derive from retained raw inputs"
+  },
+  {
+    "file": "data\\raw\\marina.osm",
+    "bytes": 7852109,
+    "sha256": "f286000a42a8f102ebc546cc1df63bb3a5d00a315a8708d2f2d58475d7f35ae4",
+    "filesystem_mtime_utc": "2026-11-30T08:08:39.855480+00:00",
+    "source": "https://api.openstreetmap.org/api/0.6/map?bbox=55.12709807003718,25.06972026590011,55.15090192996283,25.091279734099892"
+  },
+  {
+    "file": "data\\raw\\network_probe.json",
+    "bytes": 156,
+    "sha256": "7cd905d731bc5983f218aa91824747ef52e7b2cef4a2bf4aa2adba91dc3e61e6",
+    "filesystem_mtime_utc": "2026-11-30T08:04:01.925215+00:00",
+    "source": "See acquisition scripts / source_probes.json; merged files derive from retained raw inputs"
+  },
+  {
+    "file": "data\\raw\\osm_probe_0.json.error",
+    "bytes": 534,
+    "sha256": "8084e21e11df846a2e41bb93ddaf66961aa2ef71e9a9fc1f46debc960b303042",
+    "filesystem_mtime_utc": "2026-11-30T08:05:52.312626+00:00",
+    "source": "See acquisition scripts / source_probes.json; merged files derive from retained raw inputs"
+  },
+  {
+    "file": "data\\raw\\overture_catalog.json",
+    "bytes": 10979,
+    "sha256": "6ffc4a25985e49db010e6dd64c1d6c2017ba77968f4b9d18b3a9cd4baf26679a",
+    "filesystem_mtime_utc": "2026-11-30T08:24:11.107220+00:00",
+    "source": "https://stac.overturemaps.org/catalog.json"
+  },
+  {
+    "file": "data\\raw\\pulse.html",
+    "bytes": 464846,
+    "sha256": "b1b425aff614443bb5c0bd8e5beb2fe5c54446ac03a34bebf80d0d791410c17b",
+    "filesystem_mtime_utc": "2026-11-30T08:06:50.455283+00:00",
+    "source": "See acquisition scripts / source_probes.json; merged files derive from retained raw inputs"
+  },
+  {
+    "file": "data\\raw\\pulse_building.html",
+    "bytes": 464846,
+    "sha256": "72d00fbd980cf06f19fda919f57ec5c39644f2c95fad3a6e395f8367acc1c554",
+    "filesystem_mtime_utc": "2026-11-30T08:24:10.443439+00:00",
+    "source": "https://www.dubaipulse.gov.ae/data/dm-registration/dm_building_information-open"
+  },
+  {
+    "file": "data\\raw\\pulse_ckan_search.json",
+    "bytes": 464846,
+    "sha256": "72ec3559a9fc3ac933162bf01cd2365eacb1b8ee0748cb6e885f967158ea8e4e",
+    "filesystem_mtime_utc": "2026-11-30T08:26:04.567652+00:00",
+    "source": "https://www.dubaipulse.gov.ae/api/3/action/package_search?q=building&rows=10"
+  },
+  {
+    "file": "data\\raw\\pulse_floor.html",
+    "bytes": 464847,
+    "sha256": "84cc074bf8e979dd2f0872e74e49d2b143260f852a11397f6895bc79fe169a37",
+    "filesystem_mtime_utc": "2026-11-30T08:24:05.148342+00:00",
+    "source": "https://www.dubaipulse.gov.ae/data/dm-registration/dm_building_floor_level_information-open"
+  },
+  {
+    "file": "data\\raw\\study_areas.json",
+    "bytes": 808,
+    "sha256": "b8324584c74df1661ad456ce21a9d5c03a460cd728248e180bfeb2034f1e912c",
+    "filesystem_mtime_utc": "2026-11-30T08:08:43.053002+00:00",
+    "source": "See acquisition scripts / source_probes.json; merged files derive from retained raw inputs"
+  },
+  {
+    "file": "data\\raw\\weather.json",
+    "bytes": 2205,
+    "sha256": "70b955c398ff396bc91bbe4f1ffa020f8e0e20f5200cf2a233f95f98c467ed16",
+    "filesystem_mtime_utc": "2026-11-30T08:32:39.804094+00:00",
+    "source": "https://api.open-meteo.com/v1/forecast?latitude=25.19&longitude=55.267&timezone=Asia%2FDubai&forecast_days=2&hourly=temperature_2m%2Crelative_humidity_2m%2Cwind_speed_10m%2Cwind_direction_10m&daily=uv_index_max"
+  }
+]

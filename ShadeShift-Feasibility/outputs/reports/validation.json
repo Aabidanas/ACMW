@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "route_scenario_cases": 45,
+  "assertions": 540,
+  "sensitivity": [
+    {
+      "hour": 9,
+      "destination": "Spinneys",
+      "path_changed_low": false,
+      "path_changed_high": false,
+      "parent_policy_changes_path": false,
+      "low_sun_s": 121.6814327768248,
+      "base_sun_s": 121.68143277679359,
+      "high_sun_s": 111.82035160838419,
+      "osm_only_sun_s": 121.68143277679359
+    },
+    {
+      "hour": 9,
+      "destination": "Starbucks",
+      "path_changed_low": false,
+      "path_changed_high": false,
+      "parent_policy_changes_path": false,
+      "low_sun_s": 148.35520233096017,
+      "base_sun_s": 148.35520233095826,
+      "high_sun_s": 138.49412116251955,
+      "osm_only_sun_s": 148.3552023306288
+    },
+    {
+      "hour": 9,
+      "destination": "Choithrams",
+      "path_changed_low": false,
+      "path_changed_high": false,
+      "parent_policy_changes_path": false,
+      "low_sun_s": 173.87209836159866,
+      "base_sun_s": 173.8720983618256,
+      "high_sun_s": 164.0110171932451,
+      "osm_only_sun_s": 191.8570235380517
+    },
+    {
+      "hour": 12,
+      "destination": "Spinneys",
+      "path_changed_low": false,
+      "path_changed_high": false,
+      "parent_policy_changes_path": false,
+      "low_sun_s": 307.11866561576693,
+      "base_sun_s": 296.2870338788656,
+      "high_sun_s": 284.5082263570731,
+      "osm_only_sun_s": 296.2870338788656
+    },
+    {
+      "hour": 12,
+      "destination": "Starbucks",
+      "path_changed_low": false,
+      "path_changed_high": false,
+      "parent_policy_changes_path": false,
+      "low_sun_s": 422.82767494260526,
+      "base_sun_s": 411.9960432057039,
+      "high_sun_s": 400.21723568391144,
+      "osm_only_sun_s": 411.9960432057039
+    },
+    {
+      "hour": 12,
+      "destination": "Choithrams",
+      "path_changed_low": false,
+      "path_changed_high": false,
+      "parent_policy_changes_path": false,
+      "low_sun_s": 340.9162074941569,
+      "base_sun_s": 340.9162074941569,
+      "high_sun_s": 340.9162074941167,
+      "osm_only_sun_s": 340.9162074941569
+    },
+    {
+      "hour": 15,
+      "destination": "Spinneys",
+      "path_changed_low": false,
+      "path_changed_high": false,
+      "parent_policy_changes_path": false,
+      "low_sun_s": 235.2319608611468,
+      "base_sun_s": 235.23196086092352,
+      "high_sun_s": 235.23196086046298,
+      "osm_only_sun_s": 235.2319608608537
+    },
+    {
+      "hour": 15,
+      "destination": "Starbucks",
+      "path_changed_low": false,
+      "path_changed_high": false,
+      "parent_policy_changes_path": false,
+      "low_sun_s": 321.9081052482234,
+      "base_sun_s": 321.90810524800014,
+      "high_sun_s": 321.9081052475396,
+      "osm_only_sun_s": 321.9081052479303
+    },
+    {
+      "hour": 15,
+      "destination": "Choithrams",
+      "path_changed_low": false,
+      "path_changed_high": false,
+      "parent_policy_changes_path": false,
+      "low_sun_s": 399.25720267438294,
+      "base_sun_s": 382.51188449464337,
+      "high_sun_s": 358.28400464539016,
+      "osm_only_sun_s": 386.22015575417686
+    }
+  ]
+}

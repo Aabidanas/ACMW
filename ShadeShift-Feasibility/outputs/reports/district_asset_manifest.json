@@ -1,0 +1,97 @@
+[
+  {
+    "path": "data\\processed\\district\\audit_route_shadows_noon.geojson",
+    "bytes": 44731,
+    "sha256": "30eb77fe4535af3461413a0b9e519167250543ca59e7e8af60a0c01a46eef39e"
+  },
+  {
+    "path": "data\\processed\\district\\audit_routes.geojson",
+    "bytes": 138546,
+    "sha256": "28eedbc5ebaedff426c9074ef9b2c74144f95a642123b49733d64f3940fbd881"
+  },
+  {
+    "path": "data\\processed\\district\\boundary.geojson",
+    "bytes": 4271,
+    "sha256": "41591b40bf3a94442c77ffc389fb62e54fd433726efffb34afa9500bd425e969"
+  },
+  {
+    "path": "data\\processed\\district\\building_acquisition_region.geojson",
+    "bytes": 7356,
+    "sha256": "4aa88653ca80a82bc9fea1ee114c26eb75f0c271709967da1be044c4e07a7155"
+  },
+  {
+    "path": "data\\processed\\district\\buildings.geojson",
+    "bytes": 24251919,
+    "sha256": "79d32df16d32bc061185caf5954b2b782ba0fd7f532eed1c51ca5a064132b66f"
+  },
+  {
+    "path": "data\\processed\\district\\buildings.gpkg",
+    "bytes": 8978432,
+    "sha256": "2938c316ba7e7df9c4c5de2c7b4ee905014a6bda4e0625ea032b60a72f3d35e3"
+  },
+  {
+    "path": "data\\processed\\district\\coverage_grid.geojson",
+    "bytes": 33193,
+    "sha256": "ec57b5b47340bb8089850fd03ec8b0f0b8a9417716c52d2362edb040df4369b7"
+  },
+  {
+    "path": "data\\processed\\district\\dataset.json",
+    "bytes": 3327,
+    "sha256": "eb160e13781a045cec170195a98f34476a534fdf6117e5221e164df02001bb11"
+  },
+  {
+    "path": "data\\processed\\district\\gba_crop.gpkg",
+    "bytes": 6008832,
+    "sha256": "279ae02b688b218bc4f789f204dd1204e8221582965d9ba0b6b7ac257fccf0dc"
+  },
+  {
+    "path": "data\\processed\\district\\gba_unmatched_diagnostic.geojson",
+    "bytes": 75681,
+    "sha256": "8f8a7f84eddb390d6cfbadbc8880c321b8b1945a17311dfff672b29bbe4d33b4"
+  },
+  {
+    "path": "data\\processed\\district\\osm_buildings_base.gpkg",
+    "bytes": 6934528,
+    "sha256": "f14ae4e0ce8e8c70791bbbc79a1ab7316eecc6e9aeb9300831f59e13cbf43b27"
+  },
+  {
+    "path": "data\\processed\\district\\pois.geojson",
+    "bytes": 33504,
+    "sha256": "1e48febab3add012bdcb5634ce036d58c72d5b4927dabeaa12e153c28494e430"
+  },
+  {
+    "path": "data\\processed\\district\\walking_edges.geojson",
+    "bytes": 3636756,
+    "sha256": "8326e644115ee278a9b19a1d6ca55ef6afe5806d2b256eac7b90043689759a40"
+  },
+  {
+    "path": "data\\processed\\district\\walking_halo.graphml",
+    "bytes": 5359251,
+    "sha256": "2b8171c927c9eac44377b114886b07fd459287148ca135b5988174cd99110cba"
+  },
+  {
+    "path": "data\\processed\\district\\walking_inside.graphml",
+    "bytes": 3486787,
+    "sha256": "3dfd1ab17c9d8206d18882b04555f71ba86e5d72f2b1c312f501b69408a08ac8"
+  },
+  {
+    "path": "data\\processed\\district\\walking_mapped_paths.graphml",
+    "bytes": 635899,
+    "sha256": "de5d23e864566feb7cf82b3eacd3f058fa11dd2ddf00cb78162e5aea687edbee"
+  },
+  {
+    "path": "data\\processed\\district\\walking_nodes.geojson",
+    "bytes": 505686,
+    "sha256": "7e9469b938fa16f701b74edffe94f8121552de8665ed0647da1e73a0e47928ef"
+  },
+  {
+    "path": "data\\processed\\district\\walking_source.osm",
+    "bytes": 3330642,
+    "sha256": "dfcbe60eeef83dc72ce7a45a207b596e5ebc2c88be7349b42882ebbd8f9c2fd1"
+  },
+  {
+    "path": "data\\processed\\district\\water.geojson",
+    "bytes": 89249,
+    "sha256": "a15dbf5ae99b7fa5924026b3eccd0ac8edb8a17331bb0d827167c18626d0c9b8"
+  }
+]

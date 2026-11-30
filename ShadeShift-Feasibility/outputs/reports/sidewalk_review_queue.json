@@ -1,0 +1,209 @@
+[
+  {
+    "osm_way_id": 501767470,
+    "osm_url": "https://www.openstreetmap.org/way/501767470",
+    "name": "Canal Walk",
+    "sampled_pairs": 2,
+    "source_geometry_length_m": 4843.788489710115,
+    "sidewalk_tag": null,
+    "nearby_mapped_path_way_ids": [
+      470187163,
+      688514648,
+      754123995,
+      934145030,
+      958576450,
+      966087503,
+      966087505,
+      966087877,
+      966088751,
+      1090139153,
+      1090139154,
+      1090139155,
+      1528561815
+    ],
+    "verification_status": "unverified",
+    "priority": 1
+  },
+  {
+    "osm_way_id": 687249649,
+    "osm_url": "https://www.openstreetmap.org/way/687249649",
+    "name": "Unnamed",
+    "sampled_pairs": 2,
+    "source_geometry_length_m": 3021.607117965188,
+    "sidewalk_tag": null,
+    "nearby_mapped_path_way_ids": [
+      687249648,
+      754116483,
+      754116484,
+      754116487,
+      754116492,
+      754116493,
+      1167491156,
+      1414376399,
+      1414376402,
+      1528337948,
+      1535823261,
+      1540756806
+    ],
+    "verification_status": "unverified",
+    "priority": 2
+  },
+  {
+    "osm_way_id": 1066369693,
+    "osm_url": "https://www.openstreetmap.org/way/1066369693",
+    "name": "Canal Walk",
+    "sampled_pairs": 2,
+    "source_geometry_length_m": 1508.246927389819,
+    "sidewalk_tag": null,
+    "nearby_mapped_path_way_ids": [
+      1527833138,
+      1527833139,
+      1527833140,
+      1527833141,
+      1527833143,
+      1527833144,
+      1528954673,
+      1528954674,
+      1535823261,
+      1540756806,
+      1540756807,
+      1541271823,
+      1541271824,
+      1541271825,
+      1546674138,
+      1546674139,
+      1546674140,
+      1546674141,
+      1546674142
+    ],
+    "verification_status": "unverified",
+    "priority": 3
+  },
+  {
+    "osm_way_id": 966086792,
+    "osm_url": "https://www.openstreetmap.org/way/966086792",
+    "name": "Unnamed",
+    "sampled_pairs": 4,
+    "source_geometry_length_m": 575.9098466178352,
+    "sidewalk_tag": null,
+    "nearby_mapped_path_way_ids": [
+      688514648,
+      1412944703
+    ],
+    "verification_status": "unverified",
+    "priority": 4
+  },
+  {
+    "osm_way_id": 254362268,
+    "osm_url": "https://www.openstreetmap.org/way/254362268",
+    "name": "Al A'amal Street",
+    "sampled_pairs": 2,
+    "source_geometry_length_m": 796.9770949358124,
+    "sidewalk_tag": null,
+    "nearby_mapped_path_way_ids": [
+      829790134,
+      1090139145,
+      1529316694,
+      1529316696,
+      1529316698
+    ],
+    "verification_status": "unverified",
+    "priority": 5
+  },
+  {
+    "osm_way_id": 542011220,
+    "osm_url": "https://www.openstreetmap.org/way/542011220",
+    "name": "Al Mustaqbal Street",
+    "sampled_pairs": 2,
+    "source_geometry_length_m": 788.7469192073457,
+    "sidewalk_tag": null,
+    "nearby_mapped_path_way_ids": [
+      1090139144
+    ],
+    "verification_status": "unverified",
+    "priority": 6
+  },
+  {
+    "osm_way_id": 483740525,
+    "osm_url": "https://www.openstreetmap.org/way/483740525",
+    "name": "Marasi Drive",
+    "sampled_pairs": 2,
+    "source_geometry_length_m": 786.4952484496273,
+    "sidewalk_tag": "right",
+    "nearby_mapped_path_way_ids": [
+      1090139148
+    ],
+    "verification_status": "unverified",
+    "priority": 7
+  },
+  {
+    "osm_way_id": 1089875142,
+    "osm_url": "https://www.openstreetmap.org/way/1089875142",
+    "name": "Unnamed",
+    "sampled_pairs": 2,
+    "source_geometry_length_m": 635.1078405321986,
+    "sidewalk_tag": null,
+    "nearby_mapped_path_way_ids": [
+      1090139148
+    ],
+    "verification_status": "unverified",
+    "priority": 8
+  },
+  {
+    "osm_way_id": 173629172,
+    "osm_url": "https://www.openstreetmap.org/way/173629172",
+    "name": "Marasi Drive",
+    "sampled_pairs": 2,
+    "source_geometry_length_m": 582.8204659774866,
+    "sidewalk_tag": "right",
+    "nearby_mapped_path_way_ids": [
+      483740540,
+      829790132,
+      934145030
+    ],
+    "verification_status": "unverified",
+    "priority": 9
+  },
+  {
+    "osm_way_id": 829790133,
+    "osm_url": "https://www.openstreetmap.org/way/829790133",
+    "name": "Unnamed",
+    "sampled_pairs": 1,
+    "source_geometry_length_m": 1020.5533904279768,
+    "sidewalk_tag": null,
+    "nearby_mapped_path_way_ids": [
+      483740540,
+      829790134,
+      1089854945,
+      1529316698,
+      1529316700,
+      1530057096
+    ],
+    "verification_status": "unverified",
+    "priority": 10
+  },
+  {
+    "osm_way_id": 637291392,
+    "osm_url": "https://www.openstreetmap.org/way/637291392",
+    "name": "Unnamed",
+    "sampled_pairs": 3,
+    "source_geometry_length_m": 314.62643201007126,
+    "sidewalk_tag": null,
+    "nearby_mapped_path_way_ids": [],
+    "verification_status": "unverified",
+    "priority": 11
+  },
+  {
+    "osm_way_id": 966086793,
+    "osm_url": "https://www.openstreetmap.org/way/966086793",
+    "name": "Unnamed",
+    "sampled_pairs": 4,
+    "source_geometry_length_m": 179.11516942513924,
+    "sidewalk_tag": null,
+    "nearby_mapped_path_way_ids": [
+      1412944703
+    ],
+    "verification_status": "unverified",
+    "priority": 12
+  }
+]

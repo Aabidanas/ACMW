@@ -1,0 +1,1616 @@
+[
+  {
+    "origin": {
+      "name": "Metro landside bus-stop access point",
+      "coordinate": [
+        55.2614374,
+        25.1910917
+      ]
+    },
+    "destination": {
+      "name": "Choithrams access point",
+      "coordinate": [
+        55.2668184,
+        25.1927499
+      ]
+    },
+    "departure": "2026-11-30T10:00:00+04:00",
+    "old_status": "improvement_found",
+    "index": 0,
+    "status": "trade_off_uncertain",
+    "comparison_certainty": "overlapping_model_conditioned_bounds",
+    "candidate_count": 6,
+    "additional_walking_time_s": 46.90340164794088,
+    "sun_reduction_bounds_s": {
+      "lower": -191.2178896658419,
+      "upper": 309.8851178481133
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": 118.6672281822714,
+    "runtime_s": 5.405619999975897,
+    "baseline": {
+      "walking_time_s": 807.5008458190314,
+      "modelled_shade_time_s": 497.6157279709181,
+      "partial_modelled_unshaded_time_s": 309.8851178481133,
+      "unknown_time_s": 309.8851178481133,
+      "height_unknown_time_s": 309.8851178481133,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 0,
+        "upper": 309.8851178481133
+      },
+      "sidewalk_alignment_unverified_time_s": 761.3026567697593
+    },
+    "best_evaluated": {
+      "walking_time_s": 854.4042474669723,
+      "modelled_shade_time_s": 663.1863578011303,
+      "partial_modelled_unshaded_time_s": 191.21788966584188,
+      "unknown_time_s": 191.2178896658419,
+      "height_unknown_time_s": 191.21788966584188,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 0,
+        "upper": 191.2178896658419
+      },
+      "sidewalk_alignment_unverified_time_s": 732.7364814519647
+    }
+  },
+  {
+    "origin": {
+      "name": "Metro landside bus-stop access point",
+      "coordinate": [
+        55.2614374,
+        25.1910917
+      ]
+    },
+    "destination": {
+      "name": "Choithrams access point",
+      "coordinate": [
+        55.2668184,
+        25.1927499
+      ]
+    },
+    "departure": "2026-11-30T12:00:00+04:00",
+    "old_status": "improvement_found",
+    "index": 1,
+    "status": "trade_off_uncertain",
+    "comparison_certainty": "overlapping_model_conditioned_bounds",
+    "candidate_count": 9,
+    "additional_walking_time_s": 27.40700363953397,
+    "sun_reduction_bounds_s": {
+      "lower": -207.56440201881372,
+      "upper": 460.72423225087067
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": 255.15915226683495,
+    "runtime_s": 5.562369699939154,
+    "baseline": {
+      "walking_time_s": 807.5008458190314,
+      "modelled_shade_time_s": 306.4837406173779,
+      "partial_modelled_unshaded_time_s": 501.0171052016535,
+      "unknown_time_s": 462.7235542856486,
+      "height_unknown_time_s": 462.7235542856487,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 38.293550916004875,
+        "upper": 501.0171052016535
+      },
+      "sidewalk_alignment_unverified_time_s": 761.3026567697593
+    },
+    "best_evaluated": {
+      "walking_time_s": 834.9078494585654,
+      "modelled_shade_time_s": 589.0498965237466,
+      "partial_modelled_unshaded_time_s": 245.85795293481857,
+      "unknown_time_s": 205.56507998403575,
+      "height_unknown_time_s": 205.56507998403572,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 40.29287295078286,
+        "upper": 245.8579529348186
+      },
+      "sidewalk_alignment_unverified_time_s": 774.3767034461375
+    }
+  },
+  {
+    "origin": {
+      "name": "Metro landside bus-stop access point",
+      "coordinate": [
+        55.2614374,
+        25.1910917
+      ]
+    },
+    "destination": {
+      "name": "Choithrams access point",
+      "coordinate": [
+        55.2668184,
+        25.1927499
+      ]
+    },
+    "departure": "2026-11-30T14:00:00+04:00",
+    "old_status": "improvement_found",
+    "index": 2,
+    "status": "trade_off_uncertain",
+    "comparison_certainty": "overlapping_model_conditioned_bounds",
+    "candidate_count": 11,
+    "additional_walking_time_s": 93.27279672004966,
+    "sun_reduction_bounds_s": {
+      "lower": -40.43218039397533,
+      "upper": 394.3164124470279
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": 200.26650059676177,
+    "runtime_s": 6.988270499976352,
+    "baseline": {
+      "walking_time_s": 807.5008458190314,
+      "modelled_shade_time_s": 305.97265071133694,
+      "partial_modelled_unshaded_time_s": 501.52819510769444,
+      "unknown_time_s": 240.69868099073707,
+      "height_unknown_time_s": 240.6986809907371,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 260.82951411695734,
+        "upper": 501.5281951076944
+      },
+      "sidewalk_alignment_unverified_time_s": 761.3026567697593
+    },
+    "best_evaluated": {
+      "walking_time_s": 900.773642539081,
+      "modelled_shade_time_s": 599.5119480281484,
+      "partial_modelled_unshaded_time_s": 301.26169451093267,
+      "unknown_time_s": 194.04991185026626,
+      "height_unknown_time_s": 194.04991185026623,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 107.21178266066644,
+        "upper": 301.26169451093267
+      },
+      "sidewalk_alignment_unverified_time_s": 854.5754534898092
+    }
+  },
+  {
+    "origin": {
+      "name": "Al Quoz, Dubai Municipality Center 2",
+      "osm_id": 13950624362,
+      "coordinate": [
+        55.255847,
+        25.1762762
+      ]
+    },
+    "destination": {
+      "name": "Dubai Fountain Street 2",
+      "osm_id": 10586177999,
+      "coordinate": [
+        55.2873603,
+        25.1932614
+      ]
+    },
+    "departure": "2026-11-30T10:00:00+04:00",
+    "old_status": "exposure_unavailable",
+    "index": 3,
+    "status": "partial_exposure",
+    "comparison_certainty": "same_route",
+    "candidate_count": 3,
+    "additional_walking_time_s": 0.0,
+    "sun_reduction_bounds_s": {
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": null,
+    "runtime_s": 7.246521599940024,
+    "baseline": {
+      "walking_time_s": 4145.424274533238,
+      "modelled_shade_time_s": 1167.8839825008042,
+      "partial_modelled_unshaded_time_s": 2804.8534682800346,
+      "unknown_time_s": 1919.022108430326,
+      "height_unknown_time_s": 1746.335284677927,
+      "unmodelled_path_time_s": 172.68682375239825,
+      "modelled_path_fraction": 0.9583427865723485,
+      "sun_time_bounds_s": {
+        "lower": 1058.5181836021077,
+        "upper": 2977.5402920324336
+      },
+      "sidewalk_alignment_unverified_time_s": 3387.9814851692404
+    },
+    "best_evaluated": {
+      "walking_time_s": 4145.424274533238,
+      "modelled_shade_time_s": 1167.8839825008042,
+      "partial_modelled_unshaded_time_s": 2804.8534682800346,
+      "unknown_time_s": 1919.022108430326,
+      "height_unknown_time_s": 1746.335284677927,
+      "unmodelled_path_time_s": 172.68682375239825,
+      "modelled_path_fraction": 0.9583427865723485,
+      "sun_time_bounds_s": {
+        "lower": 1058.5181836021077,
+        "upper": 2977.5402920324336
+      },
+      "sidewalk_alignment_unverified_time_s": 3387.9814851692404
+    }
+  },
+  {
+    "origin": {
+      "name": "Al Quoz, Dubai Municipality Center 2",
+      "osm_id": 13950624362,
+      "coordinate": [
+        55.255847,
+        25.1762762
+      ]
+    },
+    "destination": {
+      "name": "Dubai Fountain Street 2",
+      "osm_id": 10586177999,
+      "coordinate": [
+        55.2873603,
+        25.1932614
+      ]
+    },
+    "departure": "2026-11-30T12:00:00+04:00",
+    "old_status": "exposure_unavailable",
+    "index": 4,
+    "status": "trade_off_uncertain",
+    "comparison_certainty": "overlapping_model_conditioned_bounds",
+    "candidate_count": 3,
+    "additional_walking_time_s": 2.252073926157209,
+    "sun_reduction_bounds_s": {
+      "lower": -2157.389017341937,
+      "upper": 2158.633892509658
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": null,
+    "runtime_s": 6.620524500031024,
+    "baseline": {
+      "walking_time_s": 4145.424274533238,
+      "modelled_shade_time_s": 1147.7605847765412,
+      "partial_modelled_unshaded_time_s": 2824.976866004298,
+      "unknown_time_s": 2158.633892509658,
+      "height_unknown_time_s": 1985.947068757259,
+      "unmodelled_path_time_s": 172.68682375239825,
+      "modelled_path_fraction": 0.9583427865723485,
+      "sun_time_bounds_s": {
+        "lower": 839.0297972470387,
+        "upper": 2997.663689756697
+      },
+      "sidewalk_alignment_unverified_time_s": 3387.9814851692404
+    },
+    "best_evaluated": {
+      "walking_time_s": 4147.676348459395,
+      "modelled_shade_time_s": 1151.2575338704187,
+      "partial_modelled_unshaded_time_s": 2823.731990836577,
+      "unknown_time_s": 2157.3890173419372,
+      "height_unknown_time_s": 1984.7021935895384,
+      "unmodelled_path_time_s": 172.68682375239825,
+      "modelled_path_fraction": 0.958365405290955,
+      "sun_time_bounds_s": {
+        "lower": 839.0297972470387,
+        "upper": 2996.4188145889757
+      },
+      "sidewalk_alignment_unverified_time_s": 3390.2335590953967
+    }
+  },
+  {
+    "origin": {
+      "name": "Al Quoz, Dubai Municipality Center 2",
+      "osm_id": 13950624362,
+      "coordinate": [
+        55.255847,
+        25.1762762
+      ]
+    },
+    "destination": {
+      "name": "Dubai Fountain Street 2",
+      "osm_id": 10586177999,
+      "coordinate": [
+        55.2873603,
+        25.1932614
+      ]
+    },
+    "departure": "2026-11-30T14:00:00+04:00",
+    "old_status": "exposure_unavailable",
+    "index": 5,
+    "status": "partial_exposure",
+    "comparison_certainty": "same_route",
+    "candidate_count": 3,
+    "additional_walking_time_s": 0.0,
+    "sun_reduction_bounds_s": {
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": null,
+    "runtime_s": 7.618356500053778,
+    "baseline": {
+      "walking_time_s": 4145.424274533238,
+      "modelled_shade_time_s": 1300.4618763712474,
+      "partial_modelled_unshaded_time_s": 2672.2755744095916,
+      "unknown_time_s": 2322.100170498777,
+      "height_unknown_time_s": 2149.413346746378,
+      "unmodelled_path_time_s": 172.68682375239825,
+      "modelled_path_fraction": 0.9583427865723485,
+      "sun_time_bounds_s": {
+        "lower": 522.8622276632135,
+        "upper": 2844.9623981619907
+      },
+      "sidewalk_alignment_unverified_time_s": 3387.9814851692404
+    },
+    "best_evaluated": {
+      "walking_time_s": 4145.424274533238,
+      "modelled_shade_time_s": 1300.4618763712474,
+      "partial_modelled_unshaded_time_s": 2672.2755744095916,
+      "unknown_time_s": 2322.100170498777,
+      "height_unknown_time_s": 2149.413346746378,
+      "unmodelled_path_time_s": 172.68682375239825,
+      "modelled_path_fraction": 0.9583427865723485,
+      "sun_time_bounds_s": {
+        "lower": 522.8622276632135,
+        "upper": 2844.9623981619907
+      },
+      "sidewalk_alignment_unverified_time_s": 3387.9814851692404
+    }
+  },
+  {
+    "origin": {
+      "name": "Al Quoz, Dubai Municipality Center 2",
+      "osm_id": 13950624362,
+      "coordinate": [
+        55.255847,
+        25.1762762
+      ]
+    },
+    "destination": {
+      "name": "Business Bay 2 Bus Station 4",
+      "osm_id": 13947882091,
+      "coordinate": [
+        55.2868178,
+        25.1849941
+      ]
+    },
+    "departure": "2026-11-30T10:00:00+04:00",
+    "old_status": "no_improvement",
+    "index": 6,
+    "status": "no_improvement",
+    "comparison_certainty": "same_route",
+    "candidate_count": 3,
+    "additional_walking_time_s": 0.0,
+    "sun_reduction_bounds_s": {
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": 0,
+    "runtime_s": 5.639398999977857,
+    "baseline": {
+      "walking_time_s": 3979.1668446103363,
+      "modelled_shade_time_s": 1078.277780223022,
+      "partial_modelled_unshaded_time_s": 2900.8890643873146,
+      "unknown_time_s": 1515.4675878342375,
+      "height_unknown_time_s": 1515.4675878342375,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 1385.421476553077,
+        "upper": 2900.8890643873146
+      },
+      "sidewalk_alignment_unverified_time_s": 3205.547857808912
+    },
+    "best_evaluated": {
+      "walking_time_s": 3979.1668446103363,
+      "modelled_shade_time_s": 1078.277780223022,
+      "partial_modelled_unshaded_time_s": 2900.8890643873146,
+      "unknown_time_s": 1515.4675878342375,
+      "height_unknown_time_s": 1515.4675878342375,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 1385.421476553077,
+        "upper": 2900.8890643873146
+      },
+      "sidewalk_alignment_unverified_time_s": 3205.547857808912
+    }
+  },
+  {
+    "origin": {
+      "name": "Al Quoz, Dubai Municipality Center 2",
+      "osm_id": 13950624362,
+      "coordinate": [
+        55.255847,
+        25.1762762
+      ]
+    },
+    "destination": {
+      "name": "Business Bay 2 Bus Station 4",
+      "osm_id": 13947882091,
+      "coordinate": [
+        55.2868178,
+        25.1849941
+      ]
+    },
+    "departure": "2026-11-30T12:00:00+04:00",
+    "old_status": "no_improvement",
+    "index": 7,
+    "status": "no_improvement",
+    "comparison_certainty": "same_route",
+    "candidate_count": 3,
+    "additional_walking_time_s": 0.0,
+    "sun_reduction_bounds_s": {
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": 0,
+    "runtime_s": 7.510204799938947,
+    "baseline": {
+      "walking_time_s": 3979.1668446103363,
+      "modelled_shade_time_s": 1060.4342458503013,
+      "partial_modelled_unshaded_time_s": 2918.732598760035,
+      "unknown_time_s": 1869.6543901102593,
+      "height_unknown_time_s": 1869.654390110259,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 1049.078208649776,
+        "upper": 2918.732598760035
+      },
+      "sidewalk_alignment_unverified_time_s": 3205.547857808912
+    },
+    "best_evaluated": {
+      "walking_time_s": 3979.1668446103363,
+      "modelled_shade_time_s": 1060.4342458503013,
+      "partial_modelled_unshaded_time_s": 2918.732598760035,
+      "unknown_time_s": 1869.6543901102593,
+      "height_unknown_time_s": 1869.654390110259,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 1049.078208649776,
+        "upper": 2918.732598760035
+      },
+      "sidewalk_alignment_unverified_time_s": 3205.547857808912
+    }
+  },
+  {
+    "origin": {
+      "name": "Al Quoz, Dubai Municipality Center 2",
+      "osm_id": 13950624362,
+      "coordinate": [
+        55.255847,
+        25.1762762
+      ]
+    },
+    "destination": {
+      "name": "Business Bay 2 Bus Station 4",
+      "osm_id": 13947882091,
+      "coordinate": [
+        55.2868178,
+        25.1849941
+      ]
+    },
+    "departure": "2026-11-30T14:00:00+04:00",
+    "old_status": "no_improvement",
+    "index": 8,
+    "status": "no_improvement",
+    "comparison_certainty": "same_route",
+    "candidate_count": 3,
+    "additional_walking_time_s": 0.0,
+    "sun_reduction_bounds_s": {
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": 0,
+    "runtime_s": 9.20720040006563,
+    "baseline": {
+      "walking_time_s": 3979.1668446103363,
+      "modelled_shade_time_s": 1230.4136908302387,
+      "partial_modelled_unshaded_time_s": 2748.7531537800974,
+      "unknown_time_s": 1770.5161037522437,
+      "height_unknown_time_s": 1770.5161037522432,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 978.2370500278543,
+        "upper": 2748.753153780098
+      },
+      "sidewalk_alignment_unverified_time_s": 3205.547857808912
+    },
+    "best_evaluated": {
+      "walking_time_s": 3979.1668446103363,
+      "modelled_shade_time_s": 1230.4136908302387,
+      "partial_modelled_unshaded_time_s": 2748.7531537800974,
+      "unknown_time_s": 1770.5161037522437,
+      "height_unknown_time_s": 1770.5161037522432,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 978.2370500278543,
+        "upper": 2748.753153780098
+      },
+      "sidewalk_alignment_unverified_time_s": 3205.547857808912
+    }
+  },
+  {
+    "origin": {
+      "name": "Business Bay",
+      "osm_id": 2418678459,
+      "coordinate": [
+        55.2603981,
+        25.1913122
+      ]
+    },
+    "destination": {
+      "name": "Business Bay 2 Bus Station 4",
+      "osm_id": 13947882091,
+      "coordinate": [
+        55.2868178,
+        25.1849941
+      ]
+    },
+    "departure": "2026-11-30T10:00:00+04:00",
+    "old_status": "exposure_unavailable",
+    "index": 9,
+    "status": "trade_off_uncertain",
+    "comparison_certainty": "overlapping_model_conditioned_bounds",
+    "candidate_count": 11,
+    "additional_walking_time_s": 67.67092836605661,
+    "sun_reduction_bounds_s": {
+      "lower": -2039.2116930534069,
+      "upper": 2734.190181055301
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": null,
+    "runtime_s": 13.877915499964729,
+    "baseline": {
+      "walking_time_s": 3889.328442522032,
+      "modelled_shade_time_s": 245.95762016965426,
+      "partial_modelled_unshaded_time_s": 3442.1647421164535,
+      "unknown_time_s": 2721.3248534420995,
+      "height_unknown_time_s": 2520.1187732061744,
+      "unmodelled_path_time_s": 201.2060802359247,
+      "modelled_path_fraction": 0.9482671409192038,
+      "sun_time_bounds_s": {
+        "lower": 922.0459689102788,
+        "upper": 3643.370822352378
+      },
+      "sidewalk_alignment_unverified_time_s": 2991.226378078273
+    },
+    "best_evaluated": {
+      "walking_time_s": 3956.999370888089,
+      "modelled_shade_time_s": 995.7417089244034,
+      "partial_modelled_unshaded_time_s": 2760.051581727761,
+      "unknown_time_s": 2052.077020666608,
+      "height_unknown_time_s": 1850.8709404306835,
+      "unmodelled_path_time_s": 201.2060802359247,
+      "modelled_path_fraction": 0.949151854378292,
+      "sun_time_bounds_s": {
+        "lower": 909.1806412970775,
+        "upper": 2961.2576619636857
+      },
+      "sidewalk_alignment_unverified_time_s": 3140.486768745465
+    }
+  },
+  {
+    "origin": {
+      "name": "Business Bay",
+      "osm_id": 2418678459,
+      "coordinate": [
+        55.2603981,
+        25.1913122
+      ]
+    },
+    "destination": {
+      "name": "Business Bay 2 Bus Station 4",
+      "osm_id": 13947882091,
+      "coordinate": [
+        55.2868178,
+        25.1849941
+      ]
+    },
+    "departure": "2026-11-30T12:00:00+04:00",
+    "old_status": "exposure_unavailable",
+    "index": 10,
+    "status": "trade_off_uncertain",
+    "comparison_certainty": "overlapping_model_conditioned_bounds",
+    "candidate_count": 14,
+    "additional_walking_time_s": 96.64442508443244,
+    "sun_reduction_bounds_s": {
+      "lower": -1672.1577639598486,
+      "upper": 2286.1599577707366
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": null,
+    "runtime_s": 18.009101299918257,
+    "baseline": {
+      "walking_time_s": 3889.328442522032,
+      "modelled_shade_time_s": 434.4375359679622,
+      "partial_modelled_unshaded_time_s": 3253.6848263181455,
+      "unknown_time_s": 2296.2226822479765,
+      "height_unknown_time_s": 2095.0166020120514,
+      "unmodelled_path_time_s": 201.2060802359247,
+      "modelled_path_fraction": 0.9482671409192038,
+      "sun_time_bounds_s": {
+        "lower": 1158.668224306094,
+        "upper": 3454.8909065540706
+      },
+      "sidewalk_alignment_unverified_time_s": 2991.226378078273
+    },
+    "best_evaluated": {
+      "walking_time_s": 3985.9728676064647,
+      "modelled_shade_time_s": 1155.1468793405215,
+      "partial_modelled_unshaded_time_s": 2629.6199080300175,
+      "unknown_time_s": 1662.0950394826084,
+      "height_unknown_time_s": 1460.8889592466835,
+      "unmodelled_path_time_s": 201.2060802359247,
+      "modelled_path_fraction": 0.9495214626594418,
+      "sun_time_bounds_s": {
+        "lower": 1168.7309487833343,
+        "upper": 2830.8259882659427
+      },
+      "sidewalk_alignment_unverified_time_s": 3015.1277392849493
+    }
+  },
+  {
+    "origin": {
+      "name": "Business Bay",
+      "osm_id": 2418678459,
+      "coordinate": [
+        55.2603981,
+        25.1913122
+      ]
+    },
+    "destination": {
+      "name": "Business Bay 2 Bus Station 4",
+      "osm_id": 13947882091,
+      "coordinate": [
+        55.2868178,
+        25.1849941
+      ]
+    },
+    "departure": "2026-11-30T14:00:00+04:00",
+    "old_status": "exposure_unavailable",
+    "index": 11,
+    "status": "trade_off_uncertain",
+    "comparison_certainty": "overlapping_model_conditioned_bounds",
+    "candidate_count": 19,
+    "additional_walking_time_s": 24.9658311886883,
+    "sun_reduction_bounds_s": {
+      "lower": -1855.4944812128217,
+      "upper": 2334.982981804749
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": null,
+    "runtime_s": 109.39893390005454,
+    "baseline": {
+      "walking_time_s": 3889.328442522032,
+      "modelled_shade_time_s": 1050.550033075367,
+      "partial_modelled_unshaded_time_s": 2637.5723292107405,
+      "unknown_time_s": 2321.8470274406936,
+      "height_unknown_time_s": 2120.6409472047685,
+      "unmodelled_path_time_s": 201.2060802359247,
+      "modelled_path_fraction": 0.9482671409192038,
+      "sun_time_bounds_s": {
+        "lower": 516.9313820059722,
+        "upper": 2838.778409446666
+      },
+      "sidewalk_alignment_unverified_time_s": 2991.226378078273
+    },
+    "best_evaluated": {
+      "walking_time_s": 3914.2942737107205,
+      "modelled_shade_time_s": 1541.8684104919273,
+      "partial_modelled_unshaded_time_s": 2171.2197829828683,
+      "unknown_time_s": 1868.6304355768768,
+      "height_unknown_time_s": 1667.4243553409515,
+      "unmodelled_path_time_s": 201.2060802359247,
+      "modelled_path_fraction": 0.9485970992045054,
+      "sun_time_bounds_s": {
+        "lower": 503.7954276419169,
+        "upper": 2372.425863218794
+      },
+      "sidewalk_alignment_unverified_time_s": 2943.5403083077995
+    }
+  },
+  {
+    "origin": {
+      "name": "Barsha Hills Mini Mart",
+      "osm_id": 4417188615,
+      "coordinate": [
+        55.2666978,
+        25.1780309
+      ]
+    },
+    "destination": {
+      "name": "Dubai Fountain Street 2",
+      "osm_id": 10586177999,
+      "coordinate": [
+        55.2873603,
+        25.1932614
+      ]
+    },
+    "departure": "2026-11-30T10:00:00+04:00",
+    "old_status": "exposure_unavailable",
+    "index": 12,
+    "status": "trade_off_uncertain",
+    "comparison_certainty": "overlapping_model_conditioned_bounds",
+    "candidate_count": 12,
+    "additional_walking_time_s": 107.00135305553977,
+    "sun_reduction_bounds_s": {
+      "lower": -1422.8075524130575,
+      "upper": 2474.6470404574334
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": null,
+    "runtime_s": 9.552876699948683,
+    "baseline": {
+      "walking_time_s": 3059.7477794188303,
+      "modelled_shade_time_s": 529.0515762684711,
+      "partial_modelled_unshaded_time_s": 2358.0093793979604,
+      "unknown_time_s": 2131.339526869338,
+      "height_unknown_time_s": 1958.6527031169392,
+      "unmodelled_path_time_s": 172.68682375239825,
+      "modelled_path_fraction": 0.9435617455419157,
+      "sun_time_bounds_s": {
+        "lower": 399.3566762810213,
+        "upper": 2530.6962031503595
+      },
+      "sidewalk_alignment_unverified_time_s": 1780.0211525886734
+    },
+    "best_evaluated": {
+      "walking_time_s": 3166.74913247437,
+      "modelled_shade_time_s": 1344.5849037802914,
+      "partial_modelled_unshaded_time_s": 1649.47740494168,
+      "unknown_time_s": 1766.1150660011529,
+      "height_unknown_time_s": 1593.4282422487543,
+      "unmodelled_path_time_s": 172.68682375239825,
+      "modelled_path_fraction": 0.9454687389090819,
+      "sun_time_bounds_s": {
+        "lower": 56.049162692925954,
+        "upper": 1822.1642286940787
+      },
+      "sidewalk_alignment_unverified_time_s": 2187.3602060026546
+    }
+  },
+  {
+    "origin": {
+      "name": "Barsha Hills Mini Mart",
+      "osm_id": 4417188615,
+      "coordinate": [
+        55.2666978,
+        25.1780309
+      ]
+    },
+    "destination": {
+      "name": "Dubai Fountain Street 2",
+      "osm_id": 10586177999,
+      "coordinate": [
+        55.2873603,
+        25.1932614
+      ]
+    },
+    "departure": "2026-11-30T12:00:00+04:00",
+    "old_status": "exposure_unavailable",
+    "index": 13,
+    "status": "trade_off_uncertain",
+    "comparison_certainty": "overlapping_model_conditioned_bounds",
+    "candidate_count": 6,
+    "additional_walking_time_s": 87.24940304248867,
+    "sun_reduction_bounds_s": {
+      "lower": -1427.9250129575607,
+      "upper": 1861.0493879610544
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": null,
+    "runtime_s": 8.578959100064822,
+    "baseline": {
+      "walking_time_s": 3059.7477794188303,
+      "modelled_shade_time_s": 282.64310571649196,
+      "partial_modelled_unshaded_time_s": 2604.4178499499403,
+      "unknown_time_s": 1815.4840386643416,
+      "height_unknown_time_s": 1642.7972149119437,
+      "unmodelled_path_time_s": 172.68682375239825,
+      "modelled_path_fraction": 0.9435617455419157,
+      "sun_time_bounds_s": {
+        "lower": 961.6206350379966,
+        "upper": 2777.104673702338
+      },
+      "sidewalk_alignment_unverified_time_s": 1780.0211525886734
+    },
+    "best_evaluated": {
+      "walking_time_s": 3146.997182461319,
+      "modelled_shade_time_s": 757.451534465761,
+      "partial_modelled_unshaded_time_s": 2216.858824243159,
+      "unknown_time_s": 1473.4903622542738,
+      "height_unknown_time_s": 1300.8035385018752,
+      "unmodelled_path_time_s": 172.68682375239825,
+      "modelled_path_fraction": 0.9451264765298146,
+      "sun_time_bounds_s": {
+        "lower": 916.0552857412837,
+        "upper": 2389.5456479955574
+      },
+      "sidewalk_alignment_unverified_time_s": 1546.3091077159615
+    }
+  },
+  {
+    "origin": {
+      "name": "Barsha Hills Mini Mart",
+      "osm_id": 4417188615,
+      "coordinate": [
+        55.2666978,
+        25.1780309
+      ]
+    },
+    "destination": {
+      "name": "Dubai Fountain Street 2",
+      "osm_id": 10586177999,
+      "coordinate": [
+        55.2873603,
+        25.1932614
+      ]
+    },
+    "departure": "2026-11-30T14:00:00+04:00",
+    "old_status": "exposure_unavailable",
+    "index": 14,
+    "status": "trade_off_uncertain",
+    "comparison_certainty": "overlapping_model_conditioned_bounds",
+    "candidate_count": 7,
+    "additional_walking_time_s": 92.3587427174084,
+    "sun_reduction_bounds_s": {
+      "lower": -1691.6500128104717,
+      "upper": 1958.098043041065
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": null,
+    "runtime_s": 10.684369600028731,
+    "baseline": {
+      "walking_time_s": 3059.7477794188303,
+      "modelled_shade_time_s": 588.6549610806952,
+      "partial_modelled_unshaded_time_s": 2298.405994585736,
+      "unknown_time_s": 2073.1447579761575,
+      "height_unknown_time_s": 1900.4579342237582,
+      "unmodelled_path_time_s": 172.68682375239825,
+      "modelled_path_fraction": 0.9435617455419157,
+      "sun_time_bounds_s": {
+        "lower": 397.9480603619777,
+        "upper": 2471.092818338135
+      },
+      "sidewalk_alignment_unverified_time_s": 1780.0211525886734
+    },
+    "best_evaluated": {
+      "walking_time_s": 3152.1065221362387,
+      "modelled_shade_time_s": 1062.5084489637893,
+      "partial_modelled_unshaded_time_s": 1916.9112494200508,
+      "unknown_time_s": 1576.6032978753792,
+      "height_unknown_time_s": 1403.9164741229804,
+      "unmodelled_path_time_s": 172.68682375239825,
+      "modelled_path_fraction": 0.945215422594486,
+      "sun_time_bounds_s": {
+        "lower": 512.9947752970703,
+        "upper": 2089.5980731724494
+      },
+      "sidewalk_alignment_unverified_time_s": 1551.4184473908822
+    }
+  },
+  {
+    "origin": {
+      "name": "Empire Heights Towers 2",
+      "osm_id": 13950306633,
+      "coordinate": [
+        55.285696,
+        25.1918484
+      ]
+    },
+    "destination": {
+      "name": "Business Bay Metro Bus Stop Landside 1",
+      "osm_id": 3875117260,
+      "coordinate": [
+        55.2609378,
+        25.1914433
+      ]
+    },
+    "departure": "2026-11-30T10:00:00+04:00",
+    "old_status": "improvement_found",
+    "index": 15,
+    "status": "trade_off_uncertain",
+    "comparison_certainty": "overlapping_model_conditioned_bounds",
+    "candidate_count": 8,
+    "additional_walking_time_s": 114.45849912929134,
+    "sun_reduction_bounds_s": {
+      "lower": -1539.1246202598272,
+      "upper": 2337.5738309820786
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": 736.2449826376312,
+    "runtime_s": 8.231977400020696,
+    "baseline": {
+      "walking_time_s": 3004.7833578615646,
+      "modelled_shade_time_s": 341.35639900426014,
+      "partial_modelled_unshaded_time_s": 2663.4269588573047,
+      "unknown_time_s": 2275.369602897458,
+      "height_unknown_time_s": 2275.369602897458,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 388.0573559598465,
+        "upper": 2663.4269588573047
+      },
+      "sidewalk_alignment_unverified_time_s": 2815.3433762937707
+    },
+    "best_evaluated": {
+      "walking_time_s": 3119.241856990856,
+      "modelled_shade_time_s": 1192.0598807711822,
+      "partial_modelled_unshaded_time_s": 1927.1819762196735,
+      "unknown_time_s": 1601.3288483444476,
+      "height_unknown_time_s": 1601.3288483444474,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 325.85312787522616,
+        "upper": 1927.1819762196737
+      },
+      "sidewalk_alignment_unverified_time_s": 2920.413623495959
+    }
+  },
+  {
+    "origin": {
+      "name": "Empire Heights Towers 2",
+      "osm_id": 13950306633,
+      "coordinate": [
+        55.285696,
+        25.1918484
+      ]
+    },
+    "destination": {
+      "name": "Business Bay Metro Bus Stop Landside 1",
+      "osm_id": 3875117260,
+      "coordinate": [
+        55.2609378,
+        25.1914433
+      ]
+    },
+    "departure": "2026-11-30T12:00:00+04:00",
+    "old_status": "improvement_found",
+    "index": 16,
+    "status": "trade_off_uncertain",
+    "comparison_certainty": "overlapping_model_conditioned_bounds",
+    "candidate_count": 12,
+    "additional_walking_time_s": 106.24794121878449,
+    "sun_reduction_bounds_s": {
+      "lower": -1033.9001645048716,
+      "upper": 1758.7621263928231
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": 660.7979323628756,
+    "runtime_s": 10.855146799935028,
+    "baseline": {
+      "walking_time_s": 3004.7833578615646,
+      "modelled_shade_time_s": 493.8897241498728,
+      "partial_modelled_unshaded_time_s": 2510.8936337116925,
+      "unknown_time_s": 1694.6980968677467,
+      "height_unknown_time_s": 1694.698096867747,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 816.1955368439454,
+        "upper": 2510.893633711692
+      },
+      "sidewalk_alignment_unverified_time_s": 2815.3433762937707
+    },
+    "best_evaluated": {
+      "walking_time_s": 3111.031299080349,
+      "modelled_shade_time_s": 1260.935597731532,
+      "partial_modelled_unshaded_time_s": 1850.0957013488169,
+      "unknown_time_s": 1097.964194029948,
+      "height_unknown_time_s": 1097.964194029948,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 752.1315073188689,
+        "upper": 1850.0957013488169
+      },
+      "sidewalk_alignment_unverified_time_s": 2833.340116372295
+    }
+  },
+  {
+    "origin": {
+      "name": "Empire Heights Towers 2",
+      "osm_id": 13950306633,
+      "coordinate": [
+        55.285696,
+        25.1918484
+      ]
+    },
+    "destination": {
+      "name": "Business Bay Metro Bus Stop Landside 1",
+      "osm_id": 3875117260,
+      "coordinate": [
+        55.2609378,
+        25.1914433
+      ]
+    },
+    "departure": "2026-11-30T14:00:00+04:00",
+    "old_status": "improvement_found",
+    "index": 17,
+    "status": "trade_off_uncertain",
+    "comparison_certainty": "overlapping_model_conditioned_bounds",
+    "candidate_count": 9,
+    "additional_walking_time_s": 53.888340201782285,
+    "sun_reduction_bounds_s": {
+      "lower": -1385.5170111644948,
+      "upper": 1834.7571631819474
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": 449.2401520174533,
+    "runtime_s": 11.491407900000922,
+    "baseline": {
+      "walking_time_s": 3004.7833578615646,
+      "modelled_shade_time_s": 881.5484584766434,
+      "partial_modelled_unshaded_time_s": 2123.2348993849228,
+      "unknown_time_s": 1834.7571631819471,
+      "height_unknown_time_s": 1834.7571631819483,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 288.4777362029745,
+        "upper": 2123.234899384922
+      },
+      "sidewalk_alignment_unverified_time_s": 2815.3433762937707
+    },
+    "best_evaluated": {
+      "walking_time_s": 3058.671698063347,
+      "modelled_shade_time_s": 1384.6769506958778,
+      "partial_modelled_unshaded_time_s": 1673.9947473674695,
+      "unknown_time_s": 1385.5170111644948,
+      "height_unknown_time_s": 1385.517011164495,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 288.4777362029745,
+        "upper": 1673.9947473674692
+      },
+      "sidewalk_alignment_unverified_time_s": 2748.9472655208847
+    }
+  },
+  {
+    "origin": {
+      "name": "Al Quoz, Dubai Municipality Center 2",
+      "osm_id": 13950624362,
+      "coordinate": [
+        55.255847,
+        25.1762762
+      ]
+    },
+    "destination": {
+      "name": "8 Boulevard Walk Tower 2",
+      "osm_id": 13947882094,
+      "coordinate": [
+        55.2714208,
+        25.1890867
+      ]
+    },
+    "departure": "2026-11-30T10:00:00+04:00",
+    "old_status": "exposure_unavailable",
+    "index": 18,
+    "status": "trade_off_uncertain",
+    "comparison_certainty": "overlapping_model_conditioned_bounds",
+    "candidate_count": 6,
+    "additional_walking_time_s": 62.33744357800015,
+    "sun_reduction_bounds_s": {
+      "lower": -1264.5127610344302,
+      "upper": 1815.6075578428938
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": null,
+    "runtime_s": 13.822641200036742,
+    "baseline": {
+      "walking_time_s": 2751.809859029724,
+      "modelled_shade_time_s": 912.9890968649465,
+      "partial_modelled_unshaded_time_s": 1633.7887457554,
+      "unknown_time_s": 1698.3026088365727,
+      "height_unknown_time_s": 1493.270592427195,
+      "unmodelled_path_time_s": 205.0320164093779,
+      "modelled_path_fraction": 0.9254919391553924,
+      "sun_time_bounds_s": {
+        "lower": 140.51815332820502,
+        "upper": 1838.8207621647778
+      },
+      "sidewalk_alignment_unverified_time_s": 2348.2642255593696
+    },
+    "best_evaluated": {
+      "walking_time_s": 2814.147302607724,
+      "modelled_shade_time_s": 1409.1163882450894,
+      "partial_modelled_unshaded_time_s": 1199.9988979532568,
+      "unknown_time_s": 1381.8177100407513,
+      "height_unknown_time_s": 1176.7856936313729,
+      "unmodelled_path_time_s": 205.0320164093779,
+      "modelled_path_fraction": 0.92714240074804,
+      "sun_time_bounds_s": {
+        "lower": 23.213204321883897,
+        "upper": 1405.0309143626353
+      },
+      "sidewalk_alignment_unverified_time_s": 2410.7827600459555
+    }
+  },
+  {
+    "origin": {
+      "name": "Al Quoz, Dubai Municipality Center 2",
+      "osm_id": 13950624362,
+      "coordinate": [
+        55.255847,
+        25.1762762
+      ]
+    },
+    "destination": {
+      "name": "8 Boulevard Walk Tower 2",
+      "osm_id": 13947882094,
+      "coordinate": [
+        55.2714208,
+        25.1890867
+      ]
+    },
+    "departure": "2026-11-30T12:00:00+04:00",
+    "old_status": "exposure_unavailable",
+    "index": 19,
+    "status": "trade_off_uncertain",
+    "comparison_certainty": "overlapping_model_conditioned_bounds",
+    "candidate_count": 8,
+    "additional_walking_time_s": 92.33626311165017,
+    "sun_reduction_bounds_s": {
+      "lower": -1371.8091700342518,
+      "upper": 1752.7107530036285
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": null,
+    "runtime_s": 12.044460900011472,
+    "baseline": {
+      "walking_time_s": 2751.809859029724,
+      "modelled_shade_time_s": 832.8941002568496,
+      "partial_modelled_unshaded_time_s": 1713.8837423634966,
+      "unknown_time_s": 1691.9150543459525,
+      "height_unknown_time_s": 1486.8830379365743,
+      "unmodelled_path_time_s": 205.0320164093779,
+      "modelled_path_fraction": 0.9254919391553924,
+      "sun_time_bounds_s": {
+        "lower": 227.00070442692225,
+        "upper": 1918.9157587728748
+      },
+      "sidewalk_alignment_unverified_time_s": 2348.2642255593696
+    },
+    "best_evaluated": {
+      "walking_time_s": 2844.1461221413742,
+      "modelled_shade_time_s": 1245.3362476802004,
+      "partial_modelled_unshaded_time_s": 1393.7778580517956,
+      "unknown_time_s": 1432.6048686919278,
+      "height_unknown_time_s": 1227.5728522825493,
+      "unmodelled_path_time_s": 205.0320164093779,
+      "modelled_path_fraction": 0.9279108711000376,
+      "sun_time_bounds_s": {
+        "lower": 166.20500576924633,
+        "upper": 1598.809874461174
+      },
+      "sidewalk_alignment_unverified_time_s": 2440.7815795796055
+    }
+  },
+  {
+    "origin": {
+      "name": "Al Quoz, Dubai Municipality Center 2",
+      "osm_id": 13950624362,
+      "coordinate": [
+        55.255847,
+        25.1762762
+      ]
+    },
+    "destination": {
+      "name": "8 Boulevard Walk Tower 2",
+      "osm_id": 13947882094,
+      "coordinate": [
+        55.2714208,
+        25.1890867
+      ]
+    },
+    "departure": "2026-11-30T14:00:00+04:00",
+    "old_status": "exposure_unavailable",
+    "index": 20,
+    "status": "trade_off_uncertain",
+    "comparison_certainty": "overlapping_model_conditioned_bounds",
+    "candidate_count": 11,
+    "additional_walking_time_s": 14.996288955660475,
+    "sun_reduction_bounds_s": {
+      "lower": -1674.918767618691,
+      "upper": 1738.0228193692765
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": null,
+    "runtime_s": 16.648862599977292,
+    "baseline": {
+      "walking_time_s": 2751.809859029724,
+      "modelled_shade_time_s": 1000.0295190824035,
+      "partial_modelled_unshaded_time_s": 1546.748323537943,
+      "unknown_time_s": 1738.0228193692765,
+      "height_unknown_time_s": 1532.9908029598985,
+      "unmodelled_path_time_s": 205.0320164093779,
+      "modelled_path_fraction": 0.9254919391553924,
+      "sun_time_bounds_s": {
+        "lower": 13.757520578044385,
+        "upper": 1751.780339947321
+      },
+      "sidewalk_alignment_unverified_time_s": 2348.2642255593696
+    },
+    "best_evaluated": {
+      "walking_time_s": 2766.8061479853845,
+      "modelled_shade_time_s": 1078.1298597886491,
+      "partial_modelled_unshaded_time_s": 1483.6442717873576,
+      "unknown_time_s": 1674.918767618691,
+      "height_unknown_time_s": 1469.8867512093132,
+      "unmodelled_path_time_s": 205.0320164093779,
+      "modelled_path_fraction": 0.9258957782211561,
+      "sun_time_bounds_s": {
+        "lower": 13.757520578044385,
+        "upper": 1688.6762881967354
+      },
+      "sidewalk_alignment_unverified_time_s": 2236.8516727624437
+    }
+  },
+  {
+    "origin": {
+      "name": "Volante Dubai Tower 1",
+      "osm_id": 13947882096,
+      "coordinate": [
+        55.2725768,
+        25.1823609
+      ]
+    },
+    "destination": {
+      "name": "Dubai Fountain Street 2",
+      "osm_id": 10586177999,
+      "coordinate": [
+        55.2873603,
+        25.1932614
+      ]
+    },
+    "departure": "2026-11-30T10:00:00+04:00",
+    "old_status": "exposure_unavailable",
+    "index": 21,
+    "status": "trade_off_uncertain",
+    "comparison_certainty": "overlapping_model_conditioned_bounds",
+    "candidate_count": 11,
+    "additional_walking_time_s": 100.92421140231545,
+    "sun_reduction_bounds_s": {
+      "lower": -817.5793543877801,
+      "upper": 1933.9609315163032
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": null,
+    "runtime_s": 6.427444400032982,
+    "baseline": {
+      "walking_time_s": 2423.4877350145553,
+      "modelled_shade_time_s": 455.2961692221123,
+      "partial_modelled_unshaded_time_s": 1795.5047420400442,
+      "unknown_time_s": 1536.0514694048788,
+      "height_unknown_time_s": 1363.3646456524802,
+      "unmodelled_path_time_s": 172.68682375239825,
+      "modelled_path_fraction": 0.928744502702688,
+      "sun_time_bounds_s": {
+        "lower": 432.14009638756403,
+        "upper": 1968.1915657924428
+      },
+      "sidewalk_alignment_unverified_time_s": 1762.4339870526874
+    },
+    "best_evaluated": {
+      "walking_time_s": 2524.4119464168707,
+      "modelled_shade_time_s": 1274.6924956415266,
+      "partial_modelled_unshaded_time_s": 1077.032627022946,
+      "unknown_time_s": 1215.4888164992044,
+      "height_unknown_time_s": 1042.8019927468063,
+      "unmodelled_path_time_s": 172.68682375239825,
+      "modelled_path_fraction": 0.9315932472917074,
+      "sun_time_bounds_s": {
+        "lower": 34.23063427613965,
+        "upper": 1249.719450775344
+      },
+      "sidewalk_alignment_unverified_time_s": 1962.0357621832554
+    }
+  },
+  {
+    "origin": {
+      "name": "Volante Dubai Tower 1",
+      "osm_id": 13947882096,
+      "coordinate": [
+        55.2725768,
+        25.1823609
+      ]
+    },
+    "destination": {
+      "name": "Dubai Fountain Street 2",
+      "osm_id": 10586177999,
+      "coordinate": [
+        55.2873603,
+        25.1932614
+      ]
+    },
+    "departure": "2026-11-30T12:00:00+04:00",
+    "old_status": "exposure_unavailable",
+    "index": 22,
+    "status": "trade_off_uncertain",
+    "comparison_certainty": "overlapping_model_conditioned_bounds",
+    "candidate_count": 9,
+    "additional_walking_time_s": 100.92421140231545,
+    "sun_reduction_bounds_s": {
+      "lower": -814.4302291009783,
+      "upper": 1514.7552125186355
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": null,
+    "runtime_s": 6.47212849999778,
+    "baseline": {
+      "walking_time_s": 2423.4877350145553,
+      "modelled_shade_time_s": 376.5254698539071,
+      "partial_modelled_unshaded_time_s": 1874.2754414082497,
+      "unknown_time_s": 1333.944854108333,
+      "height_unknown_time_s": 1161.2580303559346,
+      "unmodelled_path_time_s": 172.68682375239825,
+      "modelled_path_fraction": 0.928744502702688,
+      "sun_time_bounds_s": {
+        "lower": 713.0174110523151,
+        "upper": 2046.962265160648
+      },
+      "sidewalk_alignment_unverified_time_s": 1762.4339870526874
+    },
+    "best_evaluated": {
+      "walking_time_s": 2524.4119464168707,
+      "modelled_shade_time_s": 996.9643062635774,
+      "partial_modelled_unshaded_time_s": 1354.7608164008952,
+      "unknown_time_s": 995.2405875112808,
+      "height_unknown_time_s": 822.5537637588826,
+      "unmodelled_path_time_s": 172.68682375239825,
+      "modelled_path_fraction": 0.9315932472917074,
+      "sun_time_bounds_s": {
+        "lower": 532.2070526420125,
+        "upper": 1527.4476401532934
+      },
+      "sidewalk_alignment_unverified_time_s": 1962.0357621832554
+    }
+  },
+  {
+    "origin": {
+      "name": "Volante Dubai Tower 1",
+      "osm_id": 13947882096,
+      "coordinate": [
+        55.2725768,
+        25.1823609
+      ]
+    },
+    "destination": {
+      "name": "Dubai Fountain Street 2",
+      "osm_id": 10586177999,
+      "coordinate": [
+        55.2873603,
+        25.1932614
+      ]
+    },
+    "departure": "2026-11-30T14:00:00+04:00",
+    "old_status": "exposure_unavailable",
+    "index": 23,
+    "status": "trade_off_uncertain",
+    "comparison_certainty": "overlapping_model_conditioned_bounds",
+    "candidate_count": 7,
+    "additional_walking_time_s": 70.91596902696438,
+    "sun_reduction_bounds_s": {
+      "lower": -1395.6784311151869,
+      "upper": 1674.9054761520347
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": null,
+    "runtime_s": 7.677533600013703,
+    "baseline": {
+      "walking_time_s": 2423.4877350145553,
+      "modelled_shade_time_s": 677.408326288592,
+      "partial_modelled_unshaded_time_s": 1573.3925849735645,
+      "unknown_time_s": 1662.7183494568906,
+      "height_unknown_time_s": 1490.031525704492,
+      "unmodelled_path_time_s": 172.68682375239825,
+      "modelled_path_fraction": 0.928744502702688,
+      "sun_time_bounds_s": {
+        "lower": 83.36105926907258,
+        "upper": 1746.079408725963
+      },
+      "sidewalk_alignment_unverified_time_s": 1762.4339870526874
+    },
+    "best_evaluated": {
+      "walking_time_s": 2494.4037040415196,
+      "modelled_shade_time_s": 1015.3642136572603,
+      "partial_modelled_unshaded_time_s": 1306.3526666318603,
+      "unknown_time_s": 1407.8655578103308,
+      "height_unknown_time_s": 1235.178734057932,
+      "unmodelled_path_time_s": 172.68682375239825,
+      "modelled_path_fraction": 0.930770298539645,
+      "sun_time_bounds_s": {
+        "lower": 71.17393257392848,
+        "upper": 1479.0394903842594
+      },
+      "sidewalk_alignment_unverified_time_s": 1703.2311879977433
+    }
+  },
+  {
+    "origin": {
+      "name": "Al Quoz, Dubai Municipality Center 2",
+      "osm_id": 13950624362,
+      "coordinate": [
+        55.255847,
+        25.1762762
+      ]
+    },
+    "destination": {
+      "name": "World Cut Steakhouse",
+      "osm_id": 6012093462,
+      "coordinate": [
+        55.254499,
+        25.1832485
+      ]
+    },
+    "departure": "2026-11-30T12:00:00+04:00",
+    "old_status": "no_improvement",
+    "index": 24,
+    "status": "no_improvement",
+    "comparison_certainty": "same_route",
+    "candidate_count": 4,
+    "additional_walking_time_s": 0.0,
+    "sun_reduction_bounds_s": {
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": 0,
+    "runtime_s": 3.5466193000320345,
+    "baseline": {
+      "walking_time_s": 803.5318509883227,
+      "modelled_shade_time_s": 57.530055916002674,
+      "partial_modelled_unshaded_time_s": 746.0017950723202,
+      "unknown_time_s": 746.0017950723201,
+      "height_unknown_time_s": 746.0017950723202,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 0,
+        "upper": 746.0017950723201
+      },
+      "sidewalk_alignment_unverified_time_s": 803.531850988323
+    },
+    "best_evaluated": {
+      "walking_time_s": 803.5318509883227,
+      "modelled_shade_time_s": 57.530055916002674,
+      "partial_modelled_unshaded_time_s": 746.0017950723202,
+      "unknown_time_s": 746.0017950723201,
+      "height_unknown_time_s": 746.0017950723202,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 0,
+        "upper": 746.0017950723201
+      },
+      "sidewalk_alignment_unverified_time_s": 803.531850988323
+    }
+  },
+  {
+    "origin": {
+      "name": "Business Bay Metro Bus Stop Landside 1",
+      "osm_id": 3875117260,
+      "coordinate": [
+        55.2609378,
+        25.1914433
+      ]
+    },
+    "destination": {
+      "name": "Cafe Premiere",
+      "osm_id": 4813649464,
+      "coordinate": [
+        55.2626453,
+        25.1931378
+      ]
+    },
+    "departure": "2026-11-30T12:00:00+04:00",
+    "old_status": "improvement_found",
+    "index": 25,
+    "status": "trade_off_uncertain",
+    "comparison_certainty": "overlapping_model_conditioned_bounds",
+    "candidate_count": 5,
+    "additional_walking_time_s": 16.095664800830377,
+    "sun_reduction_bounds_s": {
+      "lower": -82.94527544752306,
+      "upper": 85.66054981347925
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": 2.7152743659561906,
+    "runtime_s": 3.018393100006506,
+    "baseline": {
+      "walking_time_s": 216.3360049272517,
+      "modelled_shade_time_s": 130.67545511377244,
+      "partial_modelled_unshaded_time_s": 85.66054981347925,
+      "unknown_time_s": 85.66054981347925,
+      "height_unknown_time_s": 85.66054981347925,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 0,
+        "upper": 85.66054981347925
+      },
+      "sidewalk_alignment_unverified_time_s": 212.0914059071805
+    },
+    "best_evaluated": {
+      "walking_time_s": 232.43166972808208,
+      "modelled_shade_time_s": 149.48639428055904,
+      "partial_modelled_unshaded_time_s": 82.94527544752306,
+      "unknown_time_s": 82.94527544752306,
+      "height_unknown_time_s": 82.94527544752306,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 0,
+        "upper": 82.94527544752306
+      },
+      "sidewalk_alignment_unverified_time_s": 232.43166972808206
+    }
+  },
+  {
+    "origin": {
+      "name": "Lillian Tower 2",
+      "osm_id": 13947882084,
+      "coordinate": [
+        55.2627059,
+        25.1852937
+      ]
+    },
+    "destination": {
+      "name": "The Health Spot Cafe",
+      "osm_id": 3825891566,
+      "coordinate": [
+        55.2652917,
+        25.1850197
+      ]
+    },
+    "departure": "2026-11-30T12:00:00+04:00",
+    "old_status": "no_improvement",
+    "index": 26,
+    "status": "no_improvement",
+    "comparison_certainty": "same_route",
+    "candidate_count": 8,
+    "additional_walking_time_s": 0.0,
+    "sun_reduction_bounds_s": {
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "minimum_conditional_sun_reduction_s": 0,
+    "modelled_sun_reduction_s": 0,
+    "runtime_s": 3.528315900010057,
+    "baseline": {
+      "walking_time_s": 541.6388432282831,
+      "modelled_shade_time_s": 245.70006395734012,
+      "partial_modelled_unshaded_time_s": 295.938779270943,
+      "unknown_time_s": 232.5268074303881,
+      "height_unknown_time_s": 232.52680743038806,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 63.41197184055489,
+        "upper": 295.938779270943
+      },
+      "sidewalk_alignment_unverified_time_s": 424.01900186380976
+    },
+    "best_evaluated": {
+      "walking_time_s": 541.6388432282831,
+      "modelled_shade_time_s": 245.70006395734012,
+      "partial_modelled_unshaded_time_s": 295.938779270943,
+      "unknown_time_s": 232.5268074303881,
+      "height_unknown_time_s": 232.52680743038806,
+      "unmodelled_path_time_s": 0.0,
+      "modelled_path_fraction": 1.0,
+      "sun_time_bounds_s": {
+        "lower": 63.41197184055489,
+        "upper": 295.938779270943
+      },
+      "sidewalk_alignment_unverified_time_s": 424.01900186380976
+    }
+  }
+]

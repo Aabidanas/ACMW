@@ -1,0 +1,1065 @@
+{
+  "acquisition_uncovered_m2": 1.6060258639069612e-09,
+  "grid_cells": 44,
+  "cells_with_data_gaps": 44,
+  "named_pairs_tested": 18,
+  "routing_results": [
+    {
+      "origin": {
+        "name": "Al Quoz, Dubai Municipality Center 2",
+        "osm_id": 13950624362,
+        "coordinate": [
+          55.255847,
+          25.1762762
+        ]
+      },
+      "destination": {
+        "name": "Dubai Fountain Street 2",
+        "osm_id": 10586177999,
+        "coordinate": [
+          55.2873603,
+          25.1932614
+        ]
+      },
+      "mode": "screening",
+      "status": "route_found",
+      "distance_m": 5389.05155689321,
+      "walking_time_s": 4145.424274533238,
+      "origin_snap_m": 15.43088478252266,
+      "destination_snap_m": 5.578521310062677,
+      "quality_flags": [
+        "elevation_or_indoor_exposure_unmodelled",
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing"
+      ],
+      "exposure_supported": false,
+      "near_100m_features": 220,
+      "near_100m_usable_pct": 94.54545454545455,
+      "near_100m_area_weighted_pct": 89.96578354384128,
+      "outside_district_m": 0.0,
+      "known_noon_shadow_contributors": 37,
+      "static_noon_model_sun_s": null
+    },
+    {
+      "origin": {
+        "name": "Al Quoz, Dubai Municipality Center 2",
+        "osm_id": 13950624362,
+        "coordinate": [
+          55.255847,
+          25.1762762
+        ]
+      },
+      "destination": {
+        "name": "Dubai Fountain Street 2",
+        "osm_id": 10586177999,
+        "coordinate": [
+          55.2873603,
+          25.1932614
+        ]
+      },
+      "mode": "mapped_paths",
+      "status": "unsupported",
+      "reason": "No eligible mapped path within 35 m; nearest is 143.0 m away"
+    },
+    {
+      "origin": {
+        "name": "Al Quoz, Dubai Municipality Center 2",
+        "osm_id": 13950624362,
+        "coordinate": [
+          55.255847,
+          25.1762762
+        ]
+      },
+      "destination": {
+        "name": "Empire Heights Towers 2",
+        "osm_id": 13950306633,
+        "coordinate": [
+          55.285696,
+          25.1918484
+        ]
+      },
+      "mode": "screening",
+      "status": "route_found",
+      "distance_m": 5427.608399890445,
+      "walking_time_s": 4175.083384531112,
+      "origin_snap_m": 15.43088478252266,
+      "destination_snap_m": 11.259234751271979,
+      "quality_flags": [
+        "elevation_or_indoor_exposure_unmodelled",
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing"
+      ],
+      "exposure_supported": false,
+      "near_100m_features": 215,
+      "near_100m_usable_pct": 94.41860465116278,
+      "near_100m_area_weighted_pct": 89.93577661296582,
+      "outside_district_m": 0.0,
+      "known_noon_shadow_contributors": 38,
+      "static_noon_model_sun_s": null
+    },
+    {
+      "origin": {
+        "name": "Al Quoz, Dubai Municipality Center 2",
+        "osm_id": 13950624362,
+        "coordinate": [
+          55.255847,
+          25.1762762
+        ]
+      },
+      "destination": {
+        "name": "Empire Heights Towers 2",
+        "osm_id": 13950306633,
+        "coordinate": [
+          55.285696,
+          25.1918484
+        ]
+      },
+      "mode": "mapped_paths",
+      "status": "unsupported",
+      "reason": "No eligible mapped path within 35 m; nearest is 143.0 m away"
+    },
+    {
+      "origin": {
+        "name": "Fuze Caffe",
+        "osm_id": 10120829758,
+        "coordinate": [
+          55.2553674,
+          25.1834721
+        ]
+      },
+      "destination": {
+        "name": "Dubai Fountain Street 2",
+        "osm_id": 10586177999,
+        "coordinate": [
+          55.2873603,
+          25.1932614
+        ]
+      },
+      "mode": "screening",
+      "status": "route_found",
+      "distance_m": 5290.086659941909,
+      "walking_time_s": 4069.297430724545,
+      "origin_snap_m": 11.672301069965792,
+      "destination_snap_m": 5.578521310062677,
+      "quality_flags": [
+        "elevation_or_indoor_exposure_unmodelled",
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing"
+      ],
+      "exposure_supported": false,
+      "near_100m_features": 234,
+      "near_100m_usable_pct": 94.44444444444444,
+      "near_100m_area_weighted_pct": 88.66050598924097,
+      "outside_district_m": 0.0,
+      "known_noon_shadow_contributors": 41,
+      "static_noon_model_sun_s": null
+    },
+    {
+      "origin": {
+        "name": "Fuze Caffe",
+        "osm_id": 10120829758,
+        "coordinate": [
+          55.2553674,
+          25.1834721
+        ]
+      },
+      "destination": {
+        "name": "Dubai Fountain Street 2",
+        "osm_id": 10586177999,
+        "coordinate": [
+          55.2873603,
+          25.1932614
+        ]
+      },
+      "mode": "mapped_paths",
+      "status": "unsupported",
+      "reason": "No eligible mapped path within 35 m; nearest is 117.4 m away"
+    },
+    {
+      "origin": {
+        "name": "Al Quoz, Dubai Municipality Center 2",
+        "osm_id": 13950624362,
+        "coordinate": [
+          55.255847,
+          25.1762762
+        ]
+      },
+      "destination": {
+        "name": "Business Bay 2 Bus Station 4",
+        "osm_id": 13947882091,
+        "coordinate": [
+          55.2868178,
+          25.1849941
+        ]
+      },
+      "mode": "screening",
+      "status": "route_found",
+      "distance_m": 5172.9168979934375,
+      "walking_time_s": 3979.1668446103363,
+      "origin_snap_m": 15.43088478252266,
+      "destination_snap_m": 2.2837260455749986,
+      "quality_flags": [
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing"
+      ],
+      "exposure_supported": true,
+      "near_100m_features": 201,
+      "near_100m_usable_pct": 93.03482587064677,
+      "near_100m_area_weighted_pct": 89.03306701885151,
+      "outside_district_m": 0.0,
+      "known_noon_shadow_contributors": 33,
+      "static_noon_model_sun_s": 2925.7644419319067
+    },
+    {
+      "origin": {
+        "name": "Al Quoz, Dubai Municipality Center 2",
+        "osm_id": 13950624362,
+        "coordinate": [
+          55.255847,
+          25.1762762
+        ]
+      },
+      "destination": {
+        "name": "Business Bay 2 Bus Station 4",
+        "osm_id": 13947882091,
+        "coordinate": [
+          55.2868178,
+          25.1849941
+        ]
+      },
+      "mode": "mapped_paths",
+      "status": "unsupported",
+      "reason": "No eligible mapped path within 35 m; nearest is 143.0 m away"
+    },
+    {
+      "origin": {
+        "name": "Fuze Caffe",
+        "osm_id": 10120829758,
+        "coordinate": [
+          55.2553674,
+          25.1834721
+        ]
+      },
+      "destination": {
+        "name": "Empire Heights Towers 2",
+        "osm_id": 13950306633,
+        "coordinate": [
+          55.285696,
+          25.1918484
+        ]
+      },
+      "mode": "screening",
+      "status": "route_found",
+      "distance_m": 4893.96282418356,
+      "walking_time_s": 3764.5867878335075,
+      "origin_snap_m": 11.672301069965792,
+      "destination_snap_m": 11.259234751271979,
+      "quality_flags": [
+        "elevation_or_indoor_exposure_unmodelled",
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing",
+        "stairs"
+      ],
+      "exposure_supported": false,
+      "near_100m_features": 143,
+      "near_100m_usable_pct": 90.9090909090909,
+      "near_100m_area_weighted_pct": 85.09233720234081,
+      "outside_district_m": 0.0,
+      "known_noon_shadow_contributors": 26,
+      "static_noon_model_sun_s": null
+    },
+    {
+      "origin": {
+        "name": "Fuze Caffe",
+        "osm_id": 10120829758,
+        "coordinate": [
+          55.2553674,
+          25.1834721
+        ]
+      },
+      "destination": {
+        "name": "Empire Heights Towers 2",
+        "osm_id": 13950306633,
+        "coordinate": [
+          55.285696,
+          25.1918484
+        ]
+      },
+      "mode": "mapped_paths",
+      "status": "unsupported",
+      "reason": "No eligible mapped path within 35 m; nearest is 117.4 m away"
+    },
+    {
+      "origin": {
+        "name": "Fuze Caffe",
+        "osm_id": 10120829758,
+        "coordinate": [
+          55.2553674,
+          25.1834721
+        ]
+      },
+      "destination": {
+        "name": "Business Bay 2 Bus Station 4",
+        "osm_id": 13947882091,
+        "coordinate": [
+          55.2868178,
+          25.1849941
+        ]
+      },
+      "mode": "screening",
+      "status": "route_found",
+      "distance_m": 5073.952001042137,
+      "walking_time_s": 3903.040000801644,
+      "origin_snap_m": 11.672301069965792,
+      "destination_snap_m": 2.2837260455749986,
+      "quality_flags": [
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing"
+      ],
+      "exposure_supported": true,
+      "near_100m_features": 215,
+      "near_100m_usable_pct": 93.02325581395348,
+      "near_100m_area_weighted_pct": 87.868972383635,
+      "outside_district_m": 0.0,
+      "known_noon_shadow_contributors": 37,
+      "static_noon_model_sun_s": 2678.00378751145
+    },
+    {
+      "origin": {
+        "name": "Fuze Caffe",
+        "osm_id": 10120829758,
+        "coordinate": [
+          55.2553674,
+          25.1834721
+        ]
+      },
+      "destination": {
+        "name": "Business Bay 2 Bus Station 4",
+        "osm_id": 13947882091,
+        "coordinate": [
+          55.2868178,
+          25.1849941
+        ]
+      },
+      "mode": "mapped_paths",
+      "status": "unsupported",
+      "reason": "No eligible mapped path within 35 m; nearest is 117.4 m away"
+    },
+    {
+      "origin": {
+        "name": "Business Bay",
+        "osm_id": 2418678459,
+        "coordinate": [
+          55.2603981,
+          25.1913122
+        ]
+      },
+      "destination": {
+        "name": "Business Bay 2 Bus Station 4",
+        "osm_id": 13947882091,
+        "coordinate": [
+          55.2868178,
+          25.1849941
+        ]
+      },
+      "mode": "screening",
+      "status": "route_found",
+      "distance_m": 5056.126975278642,
+      "walking_time_s": 3889.328442522032,
+      "origin_snap_m": 1.8849581294772872,
+      "destination_snap_m": 2.2837260455749986,
+      "quality_flags": [
+        "covered_path_needs_separate_model",
+        "elevation_or_indoor_exposure_unmodelled",
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing",
+        "stairs"
+      ],
+      "exposure_supported": false,
+      "near_100m_features": 142,
+      "near_100m_usable_pct": 92.25352112676056,
+      "near_100m_area_weighted_pct": 90.03253786182555,
+      "outside_district_m": 0.0,
+      "known_noon_shadow_contributors": 10,
+      "static_noon_model_sun_s": null
+    },
+    {
+      "origin": {
+        "name": "Business Bay",
+        "osm_id": 2418678459,
+        "coordinate": [
+          55.2603981,
+          25.1913122
+        ]
+      },
+      "destination": {
+        "name": "Business Bay 2 Bus Station 4",
+        "osm_id": 13947882091,
+        "coordinate": [
+          55.2868178,
+          25.1849941
+        ]
+      },
+      "mode": "mapped_paths",
+      "status": "unsupported",
+      "reason": "No connected mapped route between these access points"
+    },
+    {
+      "origin": {
+        "name": "Business Bay",
+        "osm_id": 2418678459,
+        "coordinate": [
+          55.2603981,
+          25.1913122
+        ]
+      },
+      "destination": {
+        "name": "Dubai Fountain Street 2",
+        "osm_id": 10586177999,
+        "coordinate": [
+          55.2873603,
+          25.1932614
+        ]
+      },
+      "mode": "screening",
+      "status": "route_found",
+      "distance_m": 4305.6600594059555,
+      "walking_time_s": 3312.046199543043,
+      "origin_snap_m": 1.8849581294772872,
+      "destination_snap_m": 5.578521310062677,
+      "quality_flags": [
+        "covered_path_needs_separate_model",
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing",
+        "stairs"
+      ],
+      "exposure_supported": false,
+      "near_100m_features": 123,
+      "near_100m_usable_pct": 92.6829268292683,
+      "near_100m_area_weighted_pct": 88.97494386052225,
+      "outside_district_m": 0.0,
+      "known_noon_shadow_contributors": 14,
+      "static_noon_model_sun_s": null
+    },
+    {
+      "origin": {
+        "name": "Business Bay",
+        "osm_id": 2418678459,
+        "coordinate": [
+          55.2603981,
+          25.1913122
+        ]
+      },
+      "destination": {
+        "name": "Dubai Fountain Street 2",
+        "osm_id": 10586177999,
+        "coordinate": [
+          55.2873603,
+          25.1932614
+        ]
+      },
+      "mode": "mapped_paths",
+      "status": "unsupported",
+      "reason": "No eligible mapped path within 35 m; nearest is 102.5 m away"
+    },
+    {
+      "origin": {
+        "name": "Business Bay 2 Bus Station 4",
+        "osm_id": 13947882091,
+        "coordinate": [
+          55.2868178,
+          25.1849941
+        ]
+      },
+      "destination": {
+        "name": "Business Bay Metro Bus Stop Landside 1",
+        "osm_id": 3875117260,
+        "coordinate": [
+          55.2609378,
+          25.1914433
+        ]
+      },
+      "mode": "screening",
+      "status": "route_found",
+      "distance_m": 5068.278640904502,
+      "walking_time_s": 3898.6758776188476,
+      "origin_snap_m": 2.2837260455749986,
+      "destination_snap_m": 4.189520569493477,
+      "quality_flags": [
+        "elevation_or_indoor_exposure_unmodelled",
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing",
+        "stairs"
+      ],
+      "exposure_supported": false,
+      "near_100m_features": 144,
+      "near_100m_usable_pct": 92.36111111111111,
+      "near_100m_area_weighted_pct": 90.0858597509457,
+      "outside_district_m": 0.0,
+      "known_noon_shadow_contributors": 9,
+      "static_noon_model_sun_s": null
+    },
+    {
+      "origin": {
+        "name": "Business Bay 2 Bus Station 4",
+        "osm_id": 13947882091,
+        "coordinate": [
+          55.2868178,
+          25.1849941
+        ]
+      },
+      "destination": {
+        "name": "Business Bay Metro Bus Stop Landside 1",
+        "osm_id": 3875117260,
+        "coordinate": [
+          55.2609378,
+          25.1914433
+        ]
+      },
+      "mode": "mapped_paths",
+      "status": "unsupported",
+      "reason": "No connected mapped route between these access points"
+    },
+    {
+      "origin": {
+        "name": "Barsha Hills Mini Mart",
+        "osm_id": 4417188615,
+        "coordinate": [
+          55.2666978,
+          25.1780309
+        ]
+      },
+      "destination": {
+        "name": "Dubai Fountain Street 2",
+        "osm_id": 10586177999,
+        "coordinate": [
+          55.2873603,
+          25.1932614
+        ]
+      },
+      "mode": "screening",
+      "status": "route_found",
+      "distance_m": 3977.6721132444795,
+      "walking_time_s": 3059.7477794188303,
+      "origin_snap_m": 1.7027989340750767,
+      "destination_snap_m": 5.578521310062677,
+      "quality_flags": [
+        "elevation_or_indoor_exposure_unmodelled",
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing"
+      ],
+      "exposure_supported": false,
+      "near_100m_features": 149,
+      "near_100m_usable_pct": 88.59060402684564,
+      "near_100m_area_weighted_pct": 83.2941340852901,
+      "outside_district_m": 0.0,
+      "known_noon_shadow_contributors": 11,
+      "static_noon_model_sun_s": null
+    },
+    {
+      "origin": {
+        "name": "Barsha Hills Mini Mart",
+        "osm_id": 4417188615,
+        "coordinate": [
+          55.2666978,
+          25.1780309
+        ]
+      },
+      "destination": {
+        "name": "Dubai Fountain Street 2",
+        "osm_id": 10586177999,
+        "coordinate": [
+          55.2873603,
+          25.1932614
+        ]
+      },
+      "mode": "mapped_paths",
+      "status": "unsupported",
+      "reason": "No eligible mapped path within 35 m; nearest is 102.5 m away"
+    },
+    {
+      "origin": {
+        "name": "Business Bay Metro Bus Stop Landside 1",
+        "osm_id": 3875117260,
+        "coordinate": [
+          55.2609378,
+          25.1914433
+        ]
+      },
+      "destination": {
+        "name": "Dubai Fountain Street 2",
+        "osm_id": 10586177999,
+        "coordinate": [
+          55.2873603,
+          25.1932614
+        ]
+      },
+      "mode": "screening",
+      "status": "route_found",
+      "distance_m": 4317.8117250318155,
+      "walking_time_s": 3321.393634639858,
+      "origin_snap_m": 4.189520569493477,
+      "destination_snap_m": 5.578521310062677,
+      "quality_flags": [
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing",
+        "stairs"
+      ],
+      "exposure_supported": true,
+      "near_100m_features": 125,
+      "near_100m_usable_pct": 92.80000000000001,
+      "near_100m_area_weighted_pct": 89.04018128758773,
+      "outside_district_m": 0.0,
+      "known_noon_shadow_contributors": 13,
+      "static_noon_model_sun_s": 2815.045613832213
+    },
+    {
+      "origin": {
+        "name": "Business Bay Metro Bus Stop Landside 1",
+        "osm_id": 3875117260,
+        "coordinate": [
+          55.2609378,
+          25.1914433
+        ]
+      },
+      "destination": {
+        "name": "Dubai Fountain Street 2",
+        "osm_id": 10586177999,
+        "coordinate": [
+          55.2873603,
+          25.1932614
+        ]
+      },
+      "mode": "mapped_paths",
+      "status": "unsupported",
+      "reason": "No eligible mapped path within 35 m; nearest is 102.5 m away"
+    },
+    {
+      "origin": {
+        "name": "Business Bay",
+        "osm_id": 2418678459,
+        "coordinate": [
+          55.2603981,
+          25.1913122
+        ]
+      },
+      "destination": {
+        "name": "Empire Heights Towers 2",
+        "osm_id": 13950306633,
+        "coordinate": [
+          55.285696,
+          25.1918484
+        ]
+      },
+      "mode": "screening",
+      "status": "route_found",
+      "distance_m": 3894.0666995941747,
+      "walking_time_s": 2995.4359227647496,
+      "origin_snap_m": 1.8849581294772872,
+      "destination_snap_m": 11.259234751271979,
+      "quality_flags": [
+        "covered_path_needs_separate_model",
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing",
+        "stairs"
+      ],
+      "exposure_supported": false,
+      "near_100m_features": 115,
+      "near_100m_usable_pct": 92.17391304347827,
+      "near_100m_area_weighted_pct": 88.72953878248329,
+      "outside_district_m": 0.0,
+      "known_noon_shadow_contributors": 13,
+      "static_noon_model_sun_s": null
+    },
+    {
+      "origin": {
+        "name": "Business Bay",
+        "osm_id": 2418678459,
+        "coordinate": [
+          55.2603981,
+          25.1913122
+        ]
+      },
+      "destination": {
+        "name": "Empire Heights Towers 2",
+        "osm_id": 13950306633,
+        "coordinate": [
+          55.285696,
+          25.1918484
+        ]
+      },
+      "mode": "mapped_paths",
+      "status": "unsupported",
+      "reason": "No eligible mapped path within 35 m; nearest is 79.5 m away"
+    },
+    {
+      "origin": {
+        "name": "Empire Heights Towers 2",
+        "osm_id": 13950306633,
+        "coordinate": [
+          55.285696,
+          25.1918484
+        ]
+      },
+      "destination": {
+        "name": "Business Bay Metro Bus Stop Landside 1",
+        "osm_id": 3875117260,
+        "coordinate": [
+          55.2609378,
+          25.1914433
+        ]
+      },
+      "mode": "screening",
+      "status": "route_found",
+      "distance_m": 3906.2183652200342,
+      "walking_time_s": 3004.7833578615646,
+      "origin_snap_m": 11.259234751271979,
+      "destination_snap_m": 4.189520569493477,
+      "quality_flags": [
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing",
+        "stairs"
+      ],
+      "exposure_supported": true,
+      "near_100m_features": 117,
+      "near_100m_usable_pct": 92.3076923076923,
+      "near_100m_area_weighted_pct": 88.7977037741325,
+      "outside_district_m": 0.0,
+      "known_noon_shadow_contributors": 12,
+      "static_noon_model_sun_s": 2607.70462952635
+    },
+    {
+      "origin": {
+        "name": "Empire Heights Towers 2",
+        "osm_id": 13950306633,
+        "coordinate": [
+          55.285696,
+          25.1918484
+        ]
+      },
+      "destination": {
+        "name": "Business Bay Metro Bus Stop Landside 1",
+        "osm_id": 3875117260,
+        "coordinate": [
+          55.2609378,
+          25.1914433
+        ]
+      },
+      "mode": "mapped_paths",
+      "status": "unsupported",
+      "reason": "No eligible mapped path within 35 m; nearest is 79.5 m away"
+    },
+    {
+      "origin": {
+        "name": "Barsha Hills Mini Mart",
+        "osm_id": 4417188615,
+        "coordinate": [
+          55.2666978,
+          25.1780309
+        ]
+      },
+      "destination": {
+        "name": "Empire Heights Towers 2",
+        "osm_id": 13950306633,
+        "coordinate": [
+          55.285696,
+          25.1918484
+        ]
+      },
+      "mode": "screening",
+      "status": "route_found",
+      "distance_m": 4016.2289562417154,
+      "walking_time_s": 3089.406889416704,
+      "origin_snap_m": 1.7027989340750767,
+      "destination_snap_m": 11.259234751271979,
+      "quality_flags": [
+        "elevation_or_indoor_exposure_unmodelled",
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing"
+      ],
+      "exposure_supported": false,
+      "near_100m_features": 144,
+      "near_100m_usable_pct": 88.19444444444444,
+      "near_100m_area_weighted_pct": 83.23391801014644,
+      "outside_district_m": 0.0,
+      "known_noon_shadow_contributors": 12,
+      "static_noon_model_sun_s": null
+    },
+    {
+      "origin": {
+        "name": "Barsha Hills Mini Mart",
+        "osm_id": 4417188615,
+        "coordinate": [
+          55.2666978,
+          25.1780309
+        ]
+      },
+      "destination": {
+        "name": "Empire Heights Towers 2",
+        "osm_id": 13950306633,
+        "coordinate": [
+          55.285696,
+          25.1918484
+        ]
+      },
+      "mode": "mapped_paths",
+      "status": "unsupported",
+      "reason": "No eligible mapped path within 35 m; nearest is 79.5 m away"
+    },
+    {
+      "origin": {
+        "name": "Barsha Hills Mini Mart",
+        "osm_id": 4417188615,
+        "coordinate": [
+          55.2666978,
+          25.1780309
+        ]
+      },
+      "destination": {
+        "name": "Business Bay 2 Bus Station 4",
+        "osm_id": 13947882091,
+        "coordinate": [
+          55.2868178,
+          25.1849941
+        ]
+      },
+      "mode": "screening",
+      "status": "route_found",
+      "distance_m": 3761.537454344708,
+      "walking_time_s": 2893.490349495929,
+      "origin_snap_m": 1.7027989340750767,
+      "destination_snap_m": 2.2837260455749986,
+      "quality_flags": [
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing"
+      ],
+      "exposure_supported": true,
+      "near_100m_features": 128,
+      "near_100m_usable_pct": 86.71875,
+      "near_100m_area_weighted_pct": 81.40016362879936,
+      "outside_district_m": 0.0,
+      "known_noon_shadow_contributors": 7,
+      "static_noon_model_sun_s": 2686.1591613879273
+    },
+    {
+      "origin": {
+        "name": "Barsha Hills Mini Mart",
+        "osm_id": 4417188615,
+        "coordinate": [
+          55.2666978,
+          25.1780309
+        ]
+      },
+      "destination": {
+        "name": "Business Bay 2 Bus Station 4",
+        "osm_id": 13947882091,
+        "coordinate": [
+          55.2868178,
+          25.1849941
+        ]
+      },
+      "mode": "mapped_paths",
+      "status": "unsupported",
+      "reason": "No connected mapped route between these access points"
+    },
+    {
+      "origin": {
+        "name": "Al Quoz, Dubai Municipality Center 2",
+        "osm_id": 13950624362,
+        "coordinate": [
+          55.255847,
+          25.1762762
+        ]
+      },
+      "destination": {
+        "name": "8 Boulevard Walk Tower 2",
+        "osm_id": 13947882094,
+        "coordinate": [
+          55.2714208,
+          25.1890867
+        ]
+      },
+      "mode": "screening",
+      "status": "route_found",
+      "distance_m": 3577.3528167386416,
+      "walking_time_s": 2751.809859029724,
+      "origin_snap_m": 15.43088478252266,
+      "destination_snap_m": 6.072130837051914,
+      "quality_flags": [
+        "elevation_or_indoor_exposure_unmodelled",
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing",
+        "stairs"
+      ],
+      "exposure_supported": false,
+      "near_100m_features": 218,
+      "near_100m_usable_pct": 94.03669724770643,
+      "near_100m_area_weighted_pct": 89.47549402512121,
+      "outside_district_m": 0.0,
+      "known_noon_shadow_contributors": 32,
+      "static_noon_model_sun_s": null
+    },
+    {
+      "origin": {
+        "name": "Al Quoz, Dubai Municipality Center 2",
+        "osm_id": 13950624362,
+        "coordinate": [
+          55.255847,
+          25.1762762
+        ]
+      },
+      "destination": {
+        "name": "8 Boulevard Walk Tower 2",
+        "osm_id": 13947882094,
+        "coordinate": [
+          55.2714208,
+          25.1890867
+        ]
+      },
+      "mode": "mapped_paths",
+      "status": "unsupported",
+      "reason": "No eligible mapped path within 35 m; nearest is 143.0 m away"
+    },
+    {
+      "origin": {
+        "name": "Al Quoz, Dubai Municipality Center 2",
+        "osm_id": 13950624362,
+        "coordinate": [
+          55.255847,
+          25.1762762
+        ]
+      },
+      "destination": {
+        "name": "Lake Central Tower 1",
+        "osm_id": 13313172701,
+        "coordinate": [
+          55.2728126,
+          25.186939
+        ]
+      },
+      "mode": "screening",
+      "status": "route_found",
+      "distance_m": 3741.297307130151,
+      "walking_time_s": 2877.9210054847313,
+      "origin_snap_m": 15.43088478252266,
+      "destination_snap_m": 8.784145634640575,
+      "quality_flags": [
+        "elevation_or_indoor_exposure_unmodelled",
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing",
+        "stairs"
+      ],
+      "exposure_supported": false,
+      "near_100m_features": 227,
+      "near_100m_usable_pct": 93.3920704845815,
+      "near_100m_area_weighted_pct": 86.50548942831229,
+      "outside_district_m": 0.0,
+      "known_noon_shadow_contributors": 34,
+      "static_noon_model_sun_s": null
+    },
+    {
+      "origin": {
+        "name": "Al Quoz, Dubai Municipality Center 2",
+        "osm_id": 13950624362,
+        "coordinate": [
+          55.255847,
+          25.1762762
+        ]
+      },
+      "destination": {
+        "name": "Lake Central Tower 1",
+        "osm_id": 13313172701,
+        "coordinate": [
+          55.2728126,
+          25.186939
+        ]
+      },
+      "mode": "mapped_paths",
+      "status": "unsupported",
+      "reason": "No eligible mapped path within 35 m; nearest is 143.0 m away"
+    },
+    {
+      "origin": {
+        "name": "Volante Dubai Tower 1",
+        "osm_id": 13947882096,
+        "coordinate": [
+          55.2725768,
+          25.1823609
+        ]
+      },
+      "destination": {
+        "name": "Dubai Fountain Street 2",
+        "osm_id": 10586177999,
+        "coordinate": [
+          55.2873603,
+          25.1932614
+        ]
+      },
+      "mode": "screening",
+      "status": "route_found",
+      "distance_m": 3150.534055518922,
+      "walking_time_s": 2423.4877350145553,
+      "origin_snap_m": 6.045758095845242,
+      "destination_snap_m": 5.578521310062677,
+      "quality_flags": [
+        "elevation_or_indoor_exposure_unmodelled",
+        "public_access_not_explicit",
+        "road_centreline_sidewalk_alignment_unverified",
+        "sidewalk_tag_missing"
+      ],
+      "exposure_supported": false,
+      "near_100m_features": 118,
+      "near_100m_usable_pct": 94.0677966101695,
+      "near_100m_area_weighted_pct": 94.70756589383531,
+      "outside_district_m": 0.0,
+      "known_noon_shadow_contributors": 13,
+      "static_noon_model_sun_s": null
+    },
+    {
+      "origin": {
+        "name": "Volante Dubai Tower 1",
+        "osm_id": 13947882096,
+        "coordinate": [
+          55.2725768,
+          25.1823609
+        ]
+      },
+      "destination": {
+        "name": "Dubai Fountain Street 2",
+        "osm_id": 10586177999,
+        "coordinate": [
+          55.2873603,
+          25.1932614
+        ]
+      },
+      "mode": "mapped_paths",
+      "status": "unsupported",
+      "reason": "No eligible mapped path within 35 m; nearest is 123.1 m away"
+    }
+  ],
+  "screening_routes_found": 18,
+  "mapped_path_routes_found": 0,
+  "core_highrise_osm_gba_pairs": 36,
+  "core_highrise_median_gba_osm_ratio": 0.2947702135358538,
+  "known_noon_contributors_to_test_routes": 126,
+  "road_centreline_edge_pct": 79.34579439252336,
+  "regression_example_status": "computational_route_not_field_verified",
+  "runtime_s": 12.585733599960804
+}

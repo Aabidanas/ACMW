@@ -1,0 +1,109 @@
+[
+  {
+    "name": "weather.json",
+    "url": "https://api.open-meteo.com/v1/forecast?latitude=25.19&longitude=55.267&timezone=Asia%2FDubai&forecast_days=2&hourly=temperature_2m%2Crelative_humidity_2m%2Cwind_speed_10m%2Cwind_direction_10m&daily=uv_index_max",
+    "final_url": "https://api.open-meteo.com/v1/forecast?latitude=25.19&longitude=55.267&timezone=Asia%2FDubai&forecast_days=2&hourly=temperature_2m%2Crelative_humidity_2m%2Cwind_speed_10m%2Cwind_direction_10m&daily=uv_index_max",
+    "content_type": "application/json; charset=utf-8",
+    "status": 200,
+    "bytes": 2205,
+    "seconds": 0.890563299995847,
+    "acquired_utc": "2026-11-30T08:32:39.804094+00:00",
+    "summary": {
+      "latitude": 25.219162,
+      "longitude": 55.260906,
+      "generationtime_ms": 0.11932849884033203,
+      "utc_offset_seconds": 14400,
+      "timezone": "Asia/Dubai",
+      "timezone_abbreviation": "GMT+4",
+      "elevation": -1.0,
+      "hourly_units": {
+        "time": "iso8601",
+        "temperature_2m": "\u00b0C",
+        "relative_humidity_2m": "%",
+        "wind_speed_10m": "km/h",
+        "wind_direction_10m": "\u00b0"
+      },
+      "daily_units": {
+        "time": "iso8601",
+        "uv_index_max": ""
+      },
+      "hourly_records": 48,
+      "first_hour": {
+        "time": "2026-11-30T00:00",
+        "temperature_2m": 25.9,
+        "relative_humidity_2m": 66,
+        "wind_speed_10m": 8.8,
+        "wind_direction_10m": 71
+      },
+      "last_timestamp": "2026-12-01T23:00",
+      "non_null_counts": {
+        "time": 48,
+        "temperature_2m": 48,
+        "relative_humidity_2m": 48,
+        "wind_speed_10m": 48,
+        "wind_direction_10m": 48
+      },
+      "daily": {
+        "time": [
+          "2026-11-30",
+          "2026-12-01"
+        ],
+        "uv_index_max": [
+          4.65,
+          5.15
+        ]
+      }
+    },
+    "cached": true
+  },
+  {
+    "name": "air_quality.json",
+    "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=25.19&longitude=55.267&timezone=Asia%2FDubai&forecast_days=2&hourly=dust%2Cpm10%2Cpm2_5%2Cus_aqi%2Ceuropean_aqi%2Cuv_index&domains=cams_global",
+    "final_url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=25.19&longitude=55.267&timezone=Asia%2FDubai&forecast_days=2&hourly=dust%2Cpm10%2Cpm2_5%2Cus_aqi%2Ceuropean_aqi%2Cuv_index&domains=cams_global",
+    "content_type": "application/json; charset=utf-8",
+    "status": 200,
+    "bytes": 2608,
+    "seconds": 0.6978886000579223,
+    "acquired_utc": "2026-11-30T08:32:40.519535+00:00",
+    "cached": true,
+    "summary": {
+      "latitude": 25.200005,
+      "longitude": 55.300003,
+      "generationtime_ms": 0.32532215118408203,
+      "utc_offset_seconds": 14400,
+      "timezone": "Asia/Dubai",
+      "timezone_abbreviation": "GMT+4",
+      "elevation": -1.0,
+      "hourly_units": {
+        "time": "iso8601",
+        "dust": "\u03bcg/m\u00b3",
+        "pm10": "\u03bcg/m\u00b3",
+        "pm2_5": "\u03bcg/m\u00b3",
+        "us_aqi": "USAQI",
+        "european_aqi": "EAQI",
+        "uv_index": ""
+      },
+      "hourly_records": 48,
+      "first_hour": {
+        "time": "2026-11-30T00:00",
+        "dust": 32.0,
+        "pm10": 78.5,
+        "pm2_5": 52.9,
+        "us_aqi": 152,
+        "european_aqi": 61,
+        "uv_index": 0.0
+      },
+      "last_timestamp": "2026-12-01T23:00",
+      "non_null_counts": {
+        "time": 48,
+        "dust": 48,
+        "pm10": 48,
+        "pm2_5": 48,
+        "us_aqi": 48,
+        "european_aqi": 48,
+        "uv_index": 48
+      },
+      "daily": null
+    }
+  }
+]

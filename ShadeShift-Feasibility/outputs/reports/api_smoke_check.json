@@ -1,0 +1,111 @@
+{
+  "checks": [
+    {
+      "name": "health",
+      "http_status": 200,
+      "elapsed_s": 0.0076818999368697405,
+      "result_status": null
+    },
+    {
+      "name": "coverage",
+      "http_status": 200,
+      "elapsed_s": 0.009774400037713349,
+      "result_status": null
+    },
+    {
+      "name": "district buildings",
+      "http_status": 200,
+      "elapsed_s": 0.2756095000077039,
+      "result_status": null
+    },
+    {
+      "name": "daylight shadow",
+      "http_status": 200,
+      "elapsed_s": 0.17645979998633265,
+      "result_status": null
+    },
+    {
+      "name": "night shadow",
+      "http_status": 200,
+      "elapsed_s": 0.006973200011998415,
+      "result_status": null
+    },
+    {
+      "name": "low sun",
+      "http_status": 422,
+      "elapsed_s": 0.006301100016571581,
+      "result_status": "unsupported_low_sun"
+    },
+    {
+      "name": "naive timestamp",
+      "http_status": 422,
+      "elapsed_s": 0.006554099963977933,
+      "result_status": "invalid_timestamp"
+    },
+    {
+      "name": "formerly unsupported journey",
+      "http_status": 200,
+      "elapsed_s": 7.597814499982633,
+      "result_status": "trade_off_uncertain"
+    },
+    {
+      "name": "outside district",
+      "http_status": 422,
+      "elapsed_s": 0.0068885000655427575,
+      "result_status": "out_of_coverage"
+    },
+    {
+      "name": "infeasible arrival",
+      "http_status": 200,
+      "elapsed_s": 0.28092709998600185,
+      "result_status": "no_feasible_arrival"
+    },
+    {
+      "name": "invalid request budget",
+      "http_status": 422,
+      "elapsed_s": 0.006430800072848797,
+      "result_status": "invalid_request"
+    },
+    {
+      "name": "bounded departure",
+      "http_status": 200,
+      "elapsed_s": 14.827424200018868,
+      "result_status": "departure_trade_off_uncertain"
+    },
+    {
+      "name": "OpenAPI schema",
+      "http_status": 200,
+      "elapsed_s": 0.037451199954375625,
+      "result_status": null
+    }
+  ],
+  "startup_s": 1.6847467999905348,
+  "total_s": 25.215143300010823,
+  "building_features": 957,
+  "dataset_id": "f50e9c97bd965e31b8a11302",
+  "actual_route": {
+    "origin": {
+      "name": "Volante Dubai Tower 1",
+      "osm_id": 13947882096,
+      "coordinate": [
+        55.2725768,
+        25.1823609
+      ]
+    },
+    "destination": {
+      "name": "Dubai Fountain Street 2",
+      "osm_id": 10586177999,
+      "coordinate": [
+        55.2873603,
+        25.1932614
+      ]
+    },
+    "departure": "2026-11-30T10:00:00+04:00"
+  },
+  "shadow_cache_stats": {
+    "hits": 2432,
+    "disk_hits": 14,
+    "computed": 0,
+    "compute_seconds": 0.0
+  }
+}

@@ -1,0 +1,64 @@
+Could not save font_manager cache [Errno 13] Permission denied: 'C:\\Users\\Other\\AppData\\Local\\matplotlib\\fontlist-v3.11.0.json.matplotlib-lock'
+Scenario 1 improvement_found
+Scenario 2 improvement_found
+Scenario 3 improvement_found
+Scenario 4 exposure_unavailable
+Scenario 5 exposure_unavailable
+Scenario 6 exposure_unavailable
+Scenario 7 no_improvement
+Scenario 8 no_improvement
+Scenario 9 no_improvement
+Scenario 10 exposure_unavailable
+Scenario 11 exposure_unavailable
+Scenario 12 exposure_unavailable
+Scenario 13 exposure_unavailable
+Scenario 14 exposure_unavailable
+Scenario 15 exposure_unavailable
+Scenario 16 improvement_found
+Scenario 17 improvement_found
+Scenario 18 improvement_found
+Scenario 19 exposure_unavailable
+Scenario 20 exposure_unavailable
+Scenario 21 exposure_unavailable
+Scenario 22 exposure_unavailable
+Scenario 23 exposure_unavailable
+Scenario 24 exposure_unavailable
+{
+  "dataset_id": "f50e9c97bd965e31b8a11302",
+  "real_scenarios": 24,
+  "computable_scenarios": 9,
+  "improvements": 6,
+  "no_improvement": 3,
+  "unsupported_scenarios": 15,
+  "mean_sun_reduction_s": 268.93066089598074,
+  "median_sun_reduction_s": 200.26650059676177,
+  "mean_extra_walk_s": 49.13088695082029,
+  "median_latency_s": 3.8319548000581563,
+  "max_latency_s": 97.12982059991919,
+  "shadow_cache_stats": {
+    "hits": 10467,
+    "disk_hits": 217,
+    "computed": 47,
+    "compute_seconds": 314.507390699815
+  },
+  "edge_cases": [
+    {
+      "case": "winter_low_sun",
+      "status": "unsupported_low_sun",
+      "reason": "Solar elevation 5.16\u00b0 is below the 25\u00b0 data-buffer limit"
+    },
+    {
+      "case": "night",
+      "status": "no_improvement",
+      "additional_walking_time_s": 0.0,
+      "sun_reduction_s": 0
+    },
+    {
+      "case": "zero_detour",
+      "status": "no_improvement",
+      "additional_walking_time_s": 0.0,
+      "sun_reduction_s": 0
+    }
+  ],
+  "total_runtime_s": 423.5123894000426
+}
