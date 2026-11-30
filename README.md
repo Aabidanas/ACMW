@@ -9,6 +9,7 @@ A sunlight-focused walking-journey prototype for the full mapped Business Bay di
 - [Master project/team context](CONTEXT.md): scope, three-person ownership, setup, API contracts and limitations.
 - [Map interface](ShadeShift-Feasibility/MAP_INTERFACE.md): build/run instructions and checked behavior.
 - [Backend API](ShadeShift-Feasibility/BACKEND_API.md): endpoints, requests and responses.
+- [Teammate backend/data setup](ShadeShift-Feasibility/TEAM_BACKEND_SETUP.md): install the separate local data ZIP, verify it and test a fresh backend.
 - [Current uncertainty evaluation](ShadeShift-Feasibility/PARTIAL_EXPOSURE.md).
 - [District data audit](ShadeShift-Feasibility/DISTRICT_DATA_REPORT.md) and [source attribution/licences](ShadeShift-Feasibility/DATA_SOURCES.md).
 

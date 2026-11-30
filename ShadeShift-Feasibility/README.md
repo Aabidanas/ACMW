@@ -1,5 +1,7 @@
 # ShadeShift — sunlight data feasibility audit
 
+**Fresh teammate setup:** [TEAM_BACKEND_SETUP.md](TEAM_BACKEND_SETUP.md) explains the separate local data archive, checksum verification, non-overwriting installer and actual backend smoke check.
+
 **Map interface implemented:** see [MAP_INTERFACE.md](MAP_INTERFACE.md) for setup, features, tests and remaining limits. The React/Leaflet map uses real local API results, cached geographic context and explicit unknown exposure. Production build, 74 Python tests and six Node tests pass; real route/time/departure behavior was checked in a background browser. No public deployment was made.
 
 **Current build stage:** the local backend API is implemented. Start with [BACKEND_API.md](BACKEND_API.md) for the server command, interactive documentation, endpoint contracts and real-data checks. **73 tests pass.** The sunlight engine supports partial exposure, conditional bounds and source-backed structure review; [PARTIAL_EXPOSURE.md](PARTIAL_EXPOSURE.md) records the 27-case replay, including 15 recovered partial results and no established positive reduction under separated bounds. [BUILD_STAGE_2.md](BUILD_STAGE_2.md) contains CLI commands; [ENGINE_EVALUATION.md](ENGINE_EVALUATION.md) is historical. Full Business Bay data preparation is in [DISTRICT_DATA_REPORT.md](DISTRICT_DATA_REPORT.md) and [BUILD_STAGE_1.md](BUILD_STAGE_1.md). The local map frontend is now implemented; see MAP_INTERFACE.md. Read root `CONTEXT.md` before changes; one human developer, sunlight-only scope.

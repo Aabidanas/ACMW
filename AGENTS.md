@@ -5,7 +5,7 @@ Read `CONTEXT.md` before architectural decisions, code, UI or competition delive
 Current owner decisions:
 - Build the full mapped Business Bay pilot (OSM community 346, approximately 6.57 km²), with honest unsupported-area/time handling.
 - Current features are sunlight, building shadows and pedestrian route/departure optimisation only. Weather, wind, dust and sandstorms are deferred.
-- The owner now has a group of three. Follow the proposed file ownership and coordination rules in `CONTEXT.md`; member names/final assignments are not supplied. Do not delegate to AI agents without explicit authorisation.
+- The owner has a group of three and confirmed they are Participant 1, owning backend/integration. Participant 2 is another teammate owning frontend. Participant 3's QA/pitch role remains proposed. Follow `CONTEXT.md` ownership boundaries; do not delegate to AI agents without explicit authorisation.
 - Prefer existing scripts, dependencies and cached district data. Do not repeat large downloads or broad browser investigations unnecessarily.
 - Preserve real geometry, height provenance and unknowns; never invent heights, pedestrian connections, improvements or validation.
 - Keep predicted exposure distinct from observations. Road-centre-line routes and entrance access remain unverified. Make no medical safety or globally optimal routing claim.

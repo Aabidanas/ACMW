@@ -4,6 +4,8 @@ The API calls the existing Business Bay engine and cached data. It serves real c
 
 ## Start
 
+For a teammate's fresh clone, follow [TEAM_BACKEND_SETUP.md](TEAM_BACKEND_SETUP.md): install the separate prepared-data archive with `scripts/handoff_data.py`, then run its `check` command. Source code alone does not contain the ignored district assets.
+
 Run from `ShadeShift-Feasibility/`:
 
 ```powershell

@@ -8,3 +8,4 @@ data/processed/
 outputs/.mplconfig/
 frontend/node_modules/
 frontend/dist/
+handoff/

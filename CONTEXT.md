@@ -6,7 +6,7 @@
 **Tagline:** The city changes. So should your route.  
 **Track:** Smart Cities / Urban Mobility  
 **Event:** Hack After Hours 2026 — ACM-W, BITS Pilani Dubai Campus  
-**Team:** The owner now has a group of three. Earlier solo-builder assumptions are superseded. Names and final role assignments have not been supplied; use the ownership split in section 9 as the working handoff. AI sub-agents still require explicit authorisation.  
+**Team:** Three people. The owner confirmed they are Participant 1 (backend/integration); Participant 2 is another teammate responsible for frontend. Participant 3's QA/pitch role remains proposed, and teammate names/handles have not been supplied. Earlier solo-builder assumptions are superseded. AI sub-agents still require explicit authorisation.  
 **Pilot:** Full mapped Business Bay community 346, Dubai, UAE; 6.5748 km² from OSM relation 18471755. This is a mapped reference boundary, not cadastral certification. See the executed district report for coverage and unsupported cases.  
 **Submission deadline:** December 1, 2026, 08:00 UAE time (UTC+4).
 
@@ -16,6 +16,7 @@
 
 - **Implemented:** full mapped Business Bay data package, solar/shadow engine, constrained route comparison, bounded departure search, partial exposure/uncertainty, FastAPI backend and React/Leaflet map connected to real calculations.
 - **Latest recorded checks:** 74 Python tests and six frontend Node tests passed; production build passed. Real HTTP and background browser checks passed for the cases described in `ShadeShift-Feasibility/MAP_INTERFACE.md`. Counts of 35, 46 and 73 elsewhere are historical stage results.
+- **Latest handoff checks:** the expanded Python suite now passes 83 tests, including nine new archive/integrity cases. A fresh isolated data installation loaded all 957 building features and passed real API/shadow/route smoke checks. This verifies the workflow on the owner's machine; Participant 2 must still check their own environment. Earlier stage counts remain historical evidence.
 - **Critical result:** all 15 formerly rejected route/time cases now return partial results. Across the same 27 evaluated cases: 20 uncertain trade-offs, two partial shortest fallbacks and five no-improvements. None establishes a positive sunlight reduction through separated conditional bounds.
 - **Still needed:** targeted accuracy/access verification, remaining interaction/device QA, team branch/data handoff, portable setup and pitch/submission preparation. Project source has been pushed to ACMW; no public app deployment, final pitch or organiser submission has been completed by this chat.
 - **Communication preference:** brief updates and compact tool output. Keep browser checks in the background; do not show previews or screenshots unless requested.
@@ -302,12 +303,12 @@ Where permissible, compare a small sample of heights/geometry or timestamped sha
 
 ## 9. Three-person team workflow and ownership
 
-The owner reports a group of three. The following split was recommended in the chat and is the working proposal; substitute actual names when the team confirms them. No teammates have been contacted or tasks assigned through an external service.
+The owner confirms they are Participant 1 and own backend work; another teammate owns frontend as Participant 2. Participant 3's QA/pitch assignment is still a proposal. Names/handles remain to be recorded. No teammates have been contacted or tasks assigned through an external service. Ongoing implementation in this owner's chat should focus on backend/data/integration; coordinate frontend changes with Participant 2.
 
 | Role | Primary ownership | Work to do next | Deliverable |
 | --- | --- | --- | --- |
-| Person 1: owner/integrator | `backend/`, `shadeshift_data/`, data preparation/evaluation scripts and Python tests | Resolve reported calculation/API bugs, profile latency, preserve uncertainty, prepare portable local data setup, review evidence for priority structures/heights/access | Stable API/engine, reproducible setup, integrated working version |
-| Person 2: frontend/UX | `frontend/`, including its source, tests and package lock | Check map picking and popups, mobile layout, keyboard interactions, loading/error states and readability; fix UI bugs using the existing API | Polished map and planner with honest results |
+| Participant 1: owner, confirmed backend/integration | `backend/`, `shadeshift_data/`, data preparation/evaluation scripts and Python tests | Resolve reported calculation/API bugs, profile latency, preserve uncertainty, prepare portable local data setup, review evidence for priority structures/heights/access | Stable API/engine, reproducible setup, integrated working version |
+| Participant 2: confirmed frontend teammate | `frontend/`, including its source, tests and package lock | Check map picking and popups, mobile layout, keyboard interactions, loading/error states and readability; fix UI bugs using the existing API | Polished map and planner with honest results |
 | Person 3: QA/pitch/submission preparation | Planned `team-notes/` and `/pitch/` folders; draft submission material | Independently run complete journeys, record reproducible bugs and actual evidence, prepare pitch PDF/demo script/attribution checklist and registered team details | Test report, pitch PDF and submission-ready drafts |
 
 Paths above are relative to `ShadeShift-Feasibility/` except the competition `/pitch/` requirement, which should be at the eventual repository root. `team-notes/` and `/pitch/` are proposed work locations, not claims that those artifacts already exist. Person 3 reports frontend/backend bugs to the appropriate owner instead of changing both subsystems during parallel work.
@@ -382,6 +383,8 @@ Impact: start with validated Dubai pilot coverage and expand by preparing additi
 - Architecture preference: prepared local geographic data, Python GIS engine, map-first React frontend; adapt to working repository.
 - Design preference: Living City / architectural minimalism, Sun Dial and Journey Fingerprint.
 - Team update: the owner now reports a group of three. Earlier solo-builder assumptions are superseded; section 9 records proposed subsystem ownership without inventing member names. Human team coordination does not authorise autonomous AI-agent delegation.
+- Role confirmation: the owner is Participant 1, responsible for backend/integration; a separate teammate is Participant 2, responsible for frontend. Focus this chat's future code work on the owner's backend responsibilities and coordinate shared-contract changes. Participant 3's role remains proposed.
+- Backend/data handoff implemented: local `handoff/business-bay-2026-11-30.zip` (5,066,955 bytes) plus SHA-256 sidecar, byte/hash manifest, source notices and 16 warm noon cache files. The ZIP carries seven required assets, the existing review file and notices; raw downloads and dependencies are excluded. `scripts/handoff_data.py` supports pack/verify/non-overwriting install/check. A fresh-copy smoke passed with 957 building features and unchanged uncertainty. Full Python suite: 83 passed. Setup guide: `TEAM_BACKEND_SETUP.md`. No archive was uploaded or sent; `handoff/` remains Git-ignored.
 - Environmental features: explicitly deferred by the owner; build sunlight functionality only.
 - Deadline: December 1, 2026, 08:00 UAE time. Prioritise reliable completion over breadth.
 - Build authorisation: owner explicitly approved starting development after the audit. Read current build reports rather than treating the original audit-only instruction as an outstanding approval requirement.
@@ -444,6 +447,8 @@ ShadeShift/
 The older architecture sketch in section 5 is conceptual. This tree describes the implementation to extend; do not recreate a second backend/frontend based on the earlier sketch.
 
 ### Prepared data required on each backend machine
+
+The local handoff is now implemented: `ShadeShift-Feasibility/TEAM_BACKEND_SETUP.md` and `scripts/handoff_data.py` provide `pack`, `verify`, `install` and `check`. A generated archive and SHA-256 sidecar are in the ignored `ShadeShift-Feasibility/handoff/` directory. The archive is prepared locally for the existing team workflow; no data package has been uploaded to GitHub or sent to another person. Original OSM/GBA attribution and unresolved mixed-data redistribution restrictions remain in its `NOTICES.txt`.
 
 `ShadeShift-Feasibility/data/processed/district/` contains `dataset.json`, `boundary.geojson`, `buildings.gpkg`, `walking_inside.graphml`, `walking_mapped_paths.graphml`, `water.geojson` and `pois.geojson`. These are required by the current server. Optional existing assets include `walking_halo.graphml`, diagnostic GeoJSON, `structure_review.json` and `shadow_cache/`. Preserve review evidence and overrides. Building GeoJSON is also available but the serving engine reads the GeoPackage.
 
