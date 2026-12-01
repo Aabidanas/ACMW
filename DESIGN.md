@@ -312,3 +312,5 @@ Coverage label: opaque warm white #fffdf7, dark olive #35451f,11px semibold text
 Time-availability feedback uses a dismissible warm-paper notice over the map, with a sun/moon icon, plain-language reason and a shortcut to the time slider. It does not block the planner or impersonate a browser alert. Current website tagline: Beyond the shortest route.
 
 Explorer header: a compact sun/cloud/moon icon and sky label sit beside UV max today, above the map-time column. Label the daily forecast maximum clearly and include Open-Meteo attribution. The current-day badge stays independent of the selected map time and shows unavailable rather than fabricated values if fetching fails.
+
+Normal-zoom desktop explorer: at widths>=1001px use a68px header,310px planner and342px controls column, with22px gutters and a31px planner heading. At1001-1100px use280px/300px side columns. Compact arrival form spacing keeps controls and bottom legend within a623px-tall viewport. Apply actual responsive dimensions rather than CSS zoom or scaling the map. Homepage/mobile dimensions stay unchanged.
