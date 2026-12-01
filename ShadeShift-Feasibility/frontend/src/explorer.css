@@ -253,3 +253,11 @@
 @media(min-width:1001px) and (max-height:820px){.explorer-page .journey-panel .detour-slider{margin-bottom:16px}}
 @media(prefers-reduced-motion:reduce){.explorer-page .city-map{transition:none}}
 .explorer-page .map-heading .map-coverage{display:inline-block;background:#fffdf7;color:#35451f;opacity:1;padding:5px 8px;border-radius:6px;font-size:11px;line-height:1.4;font-weight:600}
+.sunlight-time-notice{position:absolute;z-index:650;top:172px;left:50%;transform:translateX(-50%);width:min(370px,calc(100% - 32px));display:flex;align-items:flex-start;gap:12px;padding:18px;background:#fffaf0;color:#35451f;border-radius:14px;box-shadow:0 12px 32px #16232b26;font:13px/1.65 Manrope,sans-serif}
+.sunlight-time-notice>svg{flex:0 0 22px;margin-top:2px}.sunlight-time-notice>div{min-width:0}.sunlight-time-notice strong{display:block;font-size:14px;font-weight:750;line-height:1.5}.sunlight-time-notice p{font:inherit;margin:6px 0 10px;color:#4e5547}
+.sunlight-time-notice button{font:600 12px Manrope,sans-serif;color:#35451f;background:none;border:0;cursor:pointer}.sunlight-time-notice .time-notice-action{padding:0;text-decoration:underline;text-underline-offset:3px}.sunlight-time-notice .time-notice-close{display:flex;padding:3px;flex:0 0 23px}
+.sunlight-time-notice button:focus-visible{outline:2px solid #95651b;outline-offset:4px;border-radius:3px}
+@media(max-width:1000px){.sunlight-time-notice{top:125px;font-size:12px;padding:16px}}
+.header-conditions{display:flex;align-items:center;gap:10px;color:#35451f;text-decoration:none;font:12px/1.5 Manrope,sans-serif;max-width:290px}
+.header-conditions>svg{flex:0 0 21px;color:#95651b}.condition-values{display:flex;align-items:center;gap:8px}.condition-values strong{font-weight:700;white-space:nowrap}.condition-divider{color:#9b9e8a}.header-conditions small{display:block;font-size:9px;color:#64695d}.header-conditions:focus-visible{outline:2px solid #95651b;outline-offset:5px;border-radius:5px}
+@media(max-width:720px){.header-conditions{gap:6px;font-size:10px;max-width:190px}.condition-values{gap:5px}.header-conditions small{font-size:8px}}

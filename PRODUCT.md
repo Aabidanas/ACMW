@@ -12,7 +12,7 @@ People planning pedestrian journeys in Business Bay, Dubai; the immediate demons
 
 ## Product Purpose
 
-Compare mapped walking routes and departure times using predicted sunlight exposure as well as walking time. The city changes. So should your route.
+Compare mapped walking routes and departure times using predicted sunlight exposure as well as walking time. Beyond the shortest route
 
 ## Positioning
 
@@ -44,3 +44,5 @@ Existing geographic data, API reports and executed tests under ShadeShift-Feasib
 ## Accessibility & Inclusion
 
 Keyboard-accessible forms, visible focus, readable controls, responsive layouts and reduced-motion support are required by the brief.
+
+Owner-approved scope addition (December1): a small explorer-header UV/cloud-cover forecast badge for today in Business Bay. This is informational context only and independent of route/shadow computations and selected map time. Wind, dust and air-quality features remain deferred.

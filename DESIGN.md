@@ -308,3 +308,7 @@ Detour spacing: keep16px below the slider on short desktop layouts and18px other
 Header navigation: use the ShadeShift logo as the home link. The explorer has no redundant Home or Explore Routes control. The homepage retains Explore Routes. Preserve homepage content and routing controls.
 
 Coverage label: opaque warm white #fffdf7, dark olive #35451f,11px semibold text and6px corners. It remains readable on both daytime and nighttime maps.
+
+Time-availability feedback uses a dismissible warm-paper notice over the map, with a sun/moon icon, plain-language reason and a shortcut to the time slider. It does not block the planner or impersonate a browser alert. Current website tagline: Beyond the shortest route.
+
+Explorer header: a compact sun/cloud/moon icon and sky label sit beside UV max today, above the map-time column. Label the daily forecast maximum clearly and include Open-Meteo attribution. The current-day badge stays independent of the selected map time and shows unavailable rather than fabricated values if fetching fails.

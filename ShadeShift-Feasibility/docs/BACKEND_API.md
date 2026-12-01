@@ -119,3 +119,10 @@ A real Uvicorn server on `127.0.0.1:8000` also returned HTTP 200 for health, Swa
 Evidence: `outputs/reports/api_tests.xml`, `api_smoke_check.json`, `api_http_check.json`, `api_route_example.json`, `api_departure_example.json`, `api_shadow_example.json` and `api_openapi.json`. These are executed observations and retained examples, never production response fixtures. The next step is the map and journey controls using this API. The existing geometry, access and height-verification limitations remain.
 
 Access fields include `requested_coordinate`, `coordinate`, `off_network_distance_m`, `access_adjusted`, `selection`, `snap_limit_m` and `last_metre_connection`. Departure responses also retain these fields. For `no_nearby_path`, optional `error.details[]` contains `endpoint` and `suggested_access_point`; choosing that point requires an explicit user action. Suggestions are searched only within 250 m, within the boundary and without crossing mapped water.
+
+
+## Optional current-conditions badge
+
+`GET /api/conditions` returns the normal response envelope with an independent forecast result. It does not acquire the routing engine lock. `status: available` includes `date`, `timezone`, `valid_at`, `fetched_at`, `cloud_cover_percent`, `is_day`, `sky`, `uv_index_max`, `uv_kind: daily_max_forecast`, and source/licence attribution. UV may be null when the provider lacks it. `status: unavailable` contains no invented values.
+
+Source: https://api.open-meteo.com/v1/forecast, fixed reference25.1888N,55.2705E, Asia/Dubai. Request current cloud_cover/is_day and daily uv_index_max. Success caches15minutes, failures60seconds; concurrent refreshes fail fast. Current forecast steps older than60minutes or future by more than20minutes and daily dates not matching today are rejected. Labels: night from is_day=0; otherwise cloud<20% Sunny,<=50% Partly cloudy,<=80% Mostly cloudy,>80% Overcast. These are forecast context, not live sensor observations or route inputs.

@@ -5,6 +5,16 @@ import {arrivalText, assumedSunTime, buildingName, dubaiFields, dubaiISO, instan
 import {districtPlaces, searchPlaces, mapSelection, mapEndpoint} from '../src/places.js';
 import {detourMessage, hasNearbyScreeningPath, longestSunnyStretch, sameShortestPath, sunlightPercentages, sunlightShareLabel, assessWalkingTradeoff} from '../src/walk.js';
 import proj4 from 'proj4';
+import {sunlightTimeNotice} from '../src/model.js';
+
+test('time notice distinguishes night, low sun and unsupported walking samples',()=>{
+  assert.equal(sunlightTimeNotice({time:'12:00'}),null);
+  const night=sunlightTimeNotice({night:true,time:'22:00'});
+  assert.equal(night.kind,'night');assert.match(night.message,/shortest walk/);
+  const low=sunlightTimeNotice({unsupported:true,time:'17:00'});
+  assert.equal(low.kind,'low-sun');assert.match(low.message,/shadow model/);
+  assert.match(sunlightTimeNotice({unsupported:true,duringWalk:true}).message,/departure time/);
+});
 
 const tick = () => new Promise(resolve => setTimeout(resolve, 0));
 test('same-route message uses geometry, not identical rounded walking or sunlight values', () => {

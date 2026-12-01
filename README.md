@@ -1,6 +1,6 @@
 # ShadeShift · LaunchPad
 
-**The city changes. So should your route.**
+**Beyond the shortest route**
 
 Sunlight-aware walking routes for Business Bay, Dubai. Built for **Hack After Hours 2026 · Smart Cities / Urban Mobility** by **Aabid Anas and Jay Rana**.
 
@@ -10,7 +10,7 @@ Sunlight-aware walking routes for Business Bay, Dubai. Built for **Hack After Ho
 
 The shortest walk can expose someone to more direct sunlight. ShadeShift combines real building footprints, available heights and the changing sun position to compare walking routes and their estimated sunlight exposure. Choose endpoints, departure time and an acceptable detour on an interactive map.
 
-The pilot covers the full mapped **6.57 km² Business Bay community 346**. It accepts arbitrary endpoints inside that boundary, subject to access and graph connectivity. Some journeys remain unsupported. Current scope is **sunlight, building shadows and pedestrian route/departure optimisation**. Weather, wind, dust and air quality are deferred.
+The pilot covers the full mapped **6.57 km² Business Bay community 346**. It accepts arbitrary endpoints inside that boundary, subject to access and graph connectivity. Some journeys remain unsupported. Current scope is **sunlight, building shadows and pedestrian route/departure optimisation**. A small optional header badge shows today's UV/cloud-cover forecast. Weather-based routing, wind, dust and air quality remain deferred.
 
 ## Implemented features
 
@@ -18,7 +18,7 @@ The pilot covers the full mapped **6.57 km² Business Bay community 346**. It ac
 - Shortest walk versus an evaluated alternative, with walking times, estimated sunlight percentages and exposure bounds.
 - Optional walk simulation with a smooth moving figure, timed exposure state and assumed-sun counter. The figure turns amber in modelled sunlight, green in shade and charcoal for unknown exposure or night.
 - Hard detour constraints, unsupported/no-improvement states and bounded arrival/departure search in the backend.
-- Cached district vectors; no Google Maps API, live map tiles, external geocoder or LLM is required at runtime.
+- Cached district vectors; no Google Maps API, live map tiles, external geocoder or LLM is required for routing. The optional current-conditions badge uses Open-Meteo and needs internet.
 
 The compact frontend compares routes at the selected departure time. The backend exposes arrival-deadline/waiting optimisation; detailed departure-plan results are not currently displayed in the results panel. The frontend's worth-the-detour rule is a preference heuristic, separate from the backend's uncertainty-aware recommendation.
 
@@ -88,7 +88,7 @@ Runtime folders retain existing paths so local environments and scripts continue
 
 ## Validation and limits
 
-Latest executed checks: **89 Python tests, 29 frontend tests and the production build passed**. These verify implementation behavior, not field accuracy. From the application folder:
+Latest executed checks: **99 Python tests, 30 frontend tests and the production build passed**. These verify implementation behavior, not field accuracy. From the application folder:
 
 ```powershell
 & '.\.venv\Scripts\python.exe' -m pytest tests -q
@@ -112,6 +112,7 @@ Road-centre-line geometry, entrances, bridge elevations and access remain unveri
 | React, Vite, Leaflet, FastAPI, Uvicorn, Shapely | UI, map, API and geometry | MIT / BSD, as distributed |
 | Astral, GeoPandas, pyproj, NetworkX, OSMnx | Solar and geographic/graph computation | Apache 2.0 / BSD / MIT, as distributed |
 | Manrope and Newsreader | Local interface fonts | Included SIL Open Font Licence files |
+| [Open-Meteo](https://open-meteo.com/) | Optional current sky / daily max UV forecast | CC BY 4.0; cloud-cover label derived locally |
 | ReportLab | Reproducible pitch PDF | BSD; optional document-build dependency |
 
 Full attribution and dataset restrictions: [DATA_SOURCES.md](ShadeShift-Feasibility/docs/DATA_SOURCES.md). Mixed-data redistribution/commercial-use rights remain unresolved; raw/prepared geographic databases and ZIPs are excluded. Exact source dependency versions are in `requirements.txt` and `frontend/package-lock.json`. No open-source licence for original project code has been selected; third-party licences do not automatically license it.

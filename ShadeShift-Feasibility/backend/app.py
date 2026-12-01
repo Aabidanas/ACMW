@@ -20,18 +20,20 @@ from shadeshift_data.routing import RoutingError
 from shadeshift_data.solar import SunlightError
 from .models import APIError, APIResult, DepartureRequest, RouteRequest, Scenario
 from .service import DistrictService, EngineBusy, parse_bbox
+from .conditions import ConditionsService
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 logger = logging.getLogger('shadeshift.api')
 
 
-def create_app(data_dir=None, service_factory=DistrictService):
+def create_app(data_dir=None, service_factory=DistrictService, conditions_factory=ConditionsService):
     directory = pathlib.Path(data_dir or os.environ.get('SHADESHIFT_DATA_DIR', ROOT / 'data/processed/district'))
 
     @asynccontextmanager
     async def lifespan(app):
         # Startup fails clearly if the prepared local package is missing. No hidden download.
         app.state.service = await run_in_threadpool(service_factory, directory)
+        app.state.conditions = conditions_factory()
         yield
         app.state.service = None
 
@@ -94,6 +96,11 @@ def create_app(data_dir=None, service_factory=DistrictService):
     @app.get('/api/coverage', response_model=APIResult)
     def coverage(request: Request):
         return response(request, request.app.state.service.coverage())
+
+    @app.get('/api/conditions', response_model=APIResult)
+    def conditions(request: Request):
+        """Optional today/current forecast context, independent of engine busy state."""
+        return response(request, request.app.state.conditions.get())
 
     @app.get('/api/buildings', response_model=APIResult)
     def buildings(request: Request, bbox: str | None = None):

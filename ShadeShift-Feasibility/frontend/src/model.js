@@ -1,4 +1,12 @@
 export const minutes = seconds => Number.isFinite(seconds) ? `${(seconds / 60).toFixed(1)} min` : 'Unknown';
+export function sunlightTimeNotice({night=false,unsupported=false,duringWalk=false,time=''}) {
+  if(unsupported)return {kind:'low-sun',title:duringWalk?'Sun too low during this walk':'Sun too low for shade routing',
+    message:duringWalk?'This walk reaches a time our shadow model cannot support. Choose another departure time to compare shaded routes.'
+      :`At ${time} UAE, the sun is too low for our shadow model. Choose a time closer to midday to compare shaded routes.`};
+  if(night)return {kind:'night',title:'No direct sunlight at this time',
+    message:`It’s nighttime at ${time} UAE. Shade cannot reduce direct sunlight now. You can still calculate the shortest walk, or choose a daylight time.`};
+  return null;
+}
 const dubaiFormatter = new Intl.DateTimeFormat('en-GB', {
   timeZone: 'Asia/Dubai', year: 'numeric', month: '2-digit', day: '2-digit',
   hour: '2-digit', minute: '2-digit', hourCycle: 'h23',

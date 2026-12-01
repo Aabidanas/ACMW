@@ -2,9 +2,10 @@ import React, {useEffect, useMemo, useRef, useState} from 'react';
 import CityMap from './Map.jsx';
 import Home from './Home.jsx';
 import Icon from './Icons.jsx';
+import CurrentConditions from './CurrentConditions.jsx';
 import JourneyResults, {isUnsupportedDaylight, sunAssumption} from './JourneyResults.jsx';
 import {api, LatestQueue} from './api.js';
-import {arrivalText, assumedSunTime, clock, dubaiFields, dubaiISO, instantInDubai, journeyQuery, routeView, withinBoundary} from './model.js';
+import {arrivalText, assumedSunTime, clock, dubaiFields, dubaiISO, instantInDubai, journeyQuery, routeView, withinBoundary, sunlightTimeNotice} from './model.js';
 import {districtPlaces, searchPlaces, mapSelection, mapEndpoint} from './places.js';
 import {hasNearbyScreeningPath, longestSunnyStretch, sameShortestPath} from './walk.js';
 
@@ -95,6 +96,7 @@ export default function App() {
   const [focus, setFocus] = useState(null), [fitToken, setFitToken] = useState(0);
   const [about, setAbout] = useState(false), [plannerCollapsed, setPlannerCollapsed] = useState(false);
   const [dialOpen, setDialOpen] = useState(true);
+  const [dismissedTimeNotice,setDismissedTimeNotice]=useState(null);
   const [exploring, setExploring] = useState(() => location.hash === '#explore');
   useEffect(() => {
     const navigate = () => {
@@ -331,10 +333,12 @@ export default function App() {
   }
 
   const time = displayTime ? clock(displayTime) : current.time;
+  const timeNotice=sunlightTimeNotice({night:isNight,unsupported:invalidTime,duringWalk:unsupportedWalk,time});
+  const timeNoticeKey=timeNotice?`${timeNotice.kind}:${mode==='now'?'live':previewISO}:${date}`:null;
   const dialTime = previewISO ? clock(previewISO) : current.time;
   const sliderMinute = dialTime ? Number(dialTime.slice(0, 2)) * 60 + Number(dialTime.slice(3)) : 0;
   const selectionOutside = [origin, destination].some(place => place?.inCoverage === false);
-  const availabilityMessage = (unsupportedPreview || unsupportedStart) && `Daylight needs solar elevation of at least ${minimumSun}° at both the selected and sampled times. Nighttime is supported.`;
+  const availabilityMessage = (unsupportedPreview || unsupportedStart) && 'The sun is too low for our shadow model at this time. Choose a time closer to midday.';
   const recoveryResult = recovery?.for === recoveryTimestamp ? recovery : null;
   const suggestedAccess = journeyError?.details?.find(item => item.suggested_access_point && item.endpoint);
   const recoveryControls = invalidTime && <div className="solar-recovery">
@@ -357,6 +361,7 @@ export default function App() {
   return <div id="home" className={`app-shell ${exploring ? 'explorer-page' : 'landing-page'}${exploring && isNight ? ' is-night' : ''}`}>
     <a className="skip-link" href="#main-content">Skip to content</a>
     <header className="app-header"><a className="brand" href="#home" aria-label="ShadeShift home" onClick={() => setExploring(false)}>shadeshift<span className="brand-dot">.</span></a>
+      {exploring && <CurrentConditions/>}
       {!exploring && <button type="button" className="header-explore" onClick={() => openExplorer()}>Explore Routes <Icon name="arrow" size={17}/></button>}</header>
     {!exploring && <Home coverage={coverage} context={context} buildings={buildings} places={places} queue={queue} onExplore={openExplorer} onAbout={() => setAbout(true)} bootError={bootError}/>}
     <main id={exploring ? 'main-content' : undefined} tabIndex={-1} hidden={!exploring} className={`workspace${plannerCollapsed ? ' planner-collapsed' : ''}`}>
@@ -395,7 +400,7 @@ export default function App() {
               <p className="field-note">Choose the earliest time you can leave and when you need to arrive.</p>
               {invalidDeadline && <p className="field-note" role="status">The deadline must be after the earliest departure on the selected date.</p>}
             </>}
-            {availabilityMessage && <p className="field-note" role="status">{availabilityMessage}</p>}
+            {availabilityMessage && dismissedTimeNotice===timeNoticeKey && <p className="field-note" role="status">{availabilityMessage}</p>}
             {recoveryControls}
             {startStatus?.error && !unsupportedStart && <p className="field-note" role="status">Could not check the departure: {startStatus.error.message} Try another time.</p>}
             <div className="detour-label"><label htmlFor="detour">Extra walking, at most</label><strong>{detour} min</strong></div>
@@ -437,13 +442,20 @@ export default function App() {
       </div>}
       </div>
       <section className={`map-panel${dialOpen ? ' dial-open' : ''}`} aria-label="Living map">
+        {timeNotice && dismissedTimeNotice!==timeNoticeKey && <div className="sunlight-time-notice" role="status" aria-live="polite">
+          <Icon name={timeNotice.kind==='night'?'moon':'sun'} size={22}/>
+          <div><strong>{timeNotice.title}</strong><p>{timeNotice.message}</p>
+            <button type="button" className="time-notice-action" onClick={()=>{setDialOpen(true);requestAnimationFrame(()=>document.querySelector('[aria-label="Sun dial time"]')?.focus());}}>Change map time</button>
+          </div>
+          <button type="button" className="time-notice-close" aria-label="Dismiss sunlight message" onClick={()=>setDismissedTimeNotice(timeNoticeKey)}><Icon name="close" size={17}/></button>
+        </div>}
         {exploring && <CityMap night={isNight} walkerRef={walker} emphasizedRoute={routeHover && routeHover.view === view ? routeHover.key : null} coverage={coverage} context={context} buildings={buildings} labels={places} shadows={displayedShadows}
           origin={origin} destination={destination} detected={detected} picking={picking} onPick={pick} view={view} focus={focus} stretch={stretches[stretchKey]?.geometry} fitToken={fitToken}/>}
         <div className="map-heading"><h2>Business Bay<span>Dubai, United Arab Emirates</span></h2><span className="map-coverage">{coverage ? `${coverage.metadata.summary.boundary_area_km2.toFixed(2)} km² coverage` : 'Loading map…'}</span></div>
         <div className="map-actions"><button type="button" title="Fit district" aria-label="Fit Business Bay district" onClick={() => setFitToken(n => n + 1)}><Icon name="fit" size={21}/></button><span className="north" title="North up">N<Icon name="compass" size={23}/></span></div>
         {picking && <div className="pick-notice" role="status">Click to set your {picking === 'origin' ? 'start' : 'destination'}.<button onClick={() => setPicking(null)}>Cancel</button></div>}
         {pickError && <div className="map-error" role="alert">{pickError}</div>}
-        {preview?.error && !comparison?.rows && <div className="map-error shadow-error" role="status">{unsupportedPreview ? availabilityMessage : preview.error.message}</div>}
+        {preview?.error && !unsupportedPreview && !comparison?.rows && <div className="map-error shadow-error" role="status">{preview.error.message}</div>}
         <div className="map-legend"><span><i className="shade"/>Modelled shade</span><span><i className="route-dash"/>Shortest</span><span><i className="route-line"/>Alternative</span>{view && <span><i className="walking-access-key"/>Walking access</span>}<span title={sunAssumption}><i className="sun"/>Assumed sun (unknown heights)</span></div>
         <div className="map-credit">Map data: OpenStreetMap · Building heights: OSM + GBA</div>
       </section>

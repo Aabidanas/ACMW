@@ -66,6 +66,16 @@ def test_coverage_contract_and_health_remain_available_while_busy(client, servic
     assert body['result']['limits']['max_location_accuracy_m'] == 35
 
 
+def test_conditions_badge_remains_independent_of_busy_routing(client, service):
+    class FixtureConditions:
+        def get(self):return dict(status='unavailable',reason='synthetic_fixture')
+    client.app.state.conditions=FixtureConditions()
+    with service.computation():
+        response=client.get('/api/conditions')
+    assert response.status_code==200
+    assert response.json()['result']['reason']=='synthetic_fixture'
+
+
 def test_access_suggestion_survives_http_error(client, service, monkeypatch):
     from shadeshift_data.routing import RoutingError
     details = [dict(endpoint='origin', suggested_access_point=dict(coordinate=[55.26, 25.19], off_network_distance_m=120))]
@@ -215,7 +225,7 @@ def test_cors_and_openapi_contract(client):
         'Origin': 'https://unconfigured.example', 'Access-Control-Request-Method': 'POST'})
     assert 'Access-Control-Allow-Origin' not in r.headers
     schema = client.get('/openapi.json').json()
-    assert set(schema['paths']) == {'/health', '/api/coverage', '/api/buildings', '/api/map-context', '/api/shadows', '/api/routes/compare', '/api/departures/optimise'}
+    assert set(schema['paths']) == {'/health', '/api/coverage', '/api/conditions', '/api/buildings', '/api/map-context', '/api/shadows', '/api/routes/compare', '/api/departures/optimise'}
     assert schema['components']['schemas']['RouteRequest']['additionalProperties'] is False
 
 

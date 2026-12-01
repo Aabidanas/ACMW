@@ -3,16 +3,22 @@
 > Read this document before making architectural decisions, writing code, modifying the UI, or preparing competition deliverables. This is the shared source of truth for the project and its AI coding sessions. Update it when important decisions change; do not silently override it.
 
 **Project:** ShadeShift  
-**Tagline:** The city changes. So should your route.  
+**Tagline:** Beyond the shortest route  
 **Track:** Smart Cities / Urban Mobility  
 **Event:** Hack After Hours 2026 — ACM-W, BITS Pilani Dubai Campus  
 **Team:** LaunchPad: Aabid Anas (backend/integration) and Jay Rana (frontend). On December 1 the owner confirmed two members and reported that organisers accepted this exception. This supersedes earlier three-person plans; no third member is assigned. AI sub-agents still require explicit authorisation.  
 **Pilot:** Full mapped Business Bay community 346, Dubai, UAE; 6.5748 km² from OSM relation 18471755. This is a mapped reference boundary, not cadastral certification. See the executed district report for coverage and unsupported cases.  
 **Submission deadline:** December 1, 2026, 08:00 UAE time (UTC+4).
 
-**Last reconciled:** December 1, 2026, for nighttime styling, planner spacing and GitHub handoff. Earlier dated implementation records remain historical.
+**Last reconciled:** December 1, 2026, for header conditions, time notices, tagline and GitHub handoff. Earlier dated implementation records remain historical.
 
 ### Current handoff at a glance
+
+December 1 publication: owner explicitly authorised uploading the optional forecast badge, time-availability notices, Beyond the shortest route tagline, tests and source/usage documentation. Latest executed checks:99Python tests,30frontend tests, production build and background browser checks. Geographic assets, caches and dependency folders remain excluded.
+
+December 1 optional header conditions: owner explicitly requested today's UV and sunniness above map time, superseding the deferred-weather scope only for this small informational badge. Added /api/conditions with Open-Meteo current cloud_cover/is_day and today's uv_index_max at a fixed Business Bay reference point. The badge labels UV as today's forecast maximum, not instantaneous UV or observations; sky wording is a documented cloud-cover heuristic. Data follow actual Dubai date/time, independent of selected map date. Provider calls cache15minutes with60second failure backoff and a nonblocking lock separate from the routing engine. Wrong dates/stale or invalid data produce unavailable states, not invented values. Source attribution link accompanies the data. Badge is explorer-only to sit above the time panel. No wind/air quality or weather-based routing added.99Python tests,30frontend tests and build passed; real endpoint returned today's forecast and browser confirmed historical map-date independence and390px header fit with no errors. Restarted localhost as one worker to load the endpoint.
+
+December 1 time notices and tagline: owner requested a popup that explains time-related shade-routing unavailability. Added dismissible, nonmodal notices: nighttime explicitly says no direct sunlight and shortest-walk routing remains available; unsupported low-sun daylight says the shadow model cannot support that time. Unsupported samples during a walk explain departure-time changes. Change map time opens/focuses the existing slider without silently changing the time. Daylight clears the notice, live-clock minute ticks do not reopen a dismissed live-mode notice, and duplicate map warnings were removed. The owner also changed the main website tagline to Beyond the shortest route; homepage hero/footer and current product/README branding updated.30frontend tests and production build passed; background browser verified low-sun/night/daylight, dismissal and time-control focus. API/model constraints remain unchanged.
 
 December 1 partial-percentage clarification: owner reported Not enough data to judge and missing percentages on a45/50minute partial journey. Structural unmodelled_path_time_s suppresses a whole-route point estimate/reduction by design, independently of night/visual changes. Route rows now display conservative whole-walk sunlight percentage ranges from sun_time_bounds_s divided by walking duration, rounded outward; no invalid/missing bound becomes a fabricated percentage. Partial decision copy is Shade benefit unclear—keep the shortest. Existing insufficient_data decision, null API recommendations, playback fallback and no single reduction claim for incomplete coverage remain unchanged.29frontend tests and build passed; retained real partial-route report checked with percentage labels and null reduction preserved. Owner explicitly authorised publishing this update to GitHub.
 

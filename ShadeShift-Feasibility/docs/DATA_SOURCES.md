@@ -48,3 +48,10 @@ Acquisitions occurred on **November 30, 2026**. See `outputs/reports/raw_manifes
 ## Out-of-scope archived probe
 
 Before the user's sunlight-only clarification, two small Open-Meteo requests returned JSON. Raw responses and a script remain for traceability; no environmental feature or environmental feasibility claim is part of the current recommendation. Do not use these regional values as street-level conditions. There is no wind, dust, sandstorm or medical prediction implementation.
+
+
+## Open-Meteo optional header forecast
+
+Added at owner request on1December2026. [Forecast API](https://open-meteo.com/en/docs) supplies current cloud_cover/is_day and daily uv_index_max at a fixed Business Bay reference point. These are modelled forecasts, not field observations. The UI derives simple sky labels from cloud-cover thresholds and displays UV as the daily forecast maximum. This source does not modify building geometry, shadow calculations or routing.
+
+[Open-Meteo data licence](https://open-meteo.com/en/licence): CC BY4.0 attribution, with source link displayed beside the badge. API access/use terms remain separate from the data licence. No API credential is used for the present educational prototype.

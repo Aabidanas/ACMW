@@ -34,7 +34,7 @@ export default function Home({coverage,context,buildings,places,queue,onExplore,
       <div className="model-stage"><ArchitecturalModel buildings={buildings} context={context} shadows={result?.shadows} view={view}/></div>
       <div className="hero-copy">
         <p className="hero-category">SMART CITIES <span>/</span> URBAN MOBILITY <i/></p>
-        <h1 id="home-title">The city changes.<br/>So should<br className="hero-break"/> your route.</h1>
+        <h1 id="home-title">Beyond the<br/>shortest route</h1>
         <p className="hero-description">Climate-aware pedestrian routing using building shadows, sunlight exposure and smarter departure times.</p>
         <div className="hero-actions"><button className="primary-action" onClick={()=>onExplore()}>Explore Routes <Icon name="arrow" size={21}/></button><button className="secondary-action" onClick={onAbout}><Icon name="play" size={19}/> See How It Works</button></div>
         <p className="pilot-caption"><Icon name="pin" size={16}/> Business Bay, Dubai <span>6.57 km² pilot</span></p>
@@ -62,6 +62,6 @@ export default function Home({coverage,context,buildings,places,queue,onExplore,
       <article><Icon name="clock" size={42}/><div><h2>A Better Time to Leave</h2><p>Explore departure times around your arrival deadline.</p></div></article>
     </section>
     <section className="urban-impact" id="urban-impact"><div><span className="section-caption">THE BUSINESS BAY PILOT</span><h2>A new perspective<br/>on the everyday walk.</h2></div><div><p>Distance tells part of the story. ShadeShift adds the buildings around you and the sun above you, then follows their shadows through your journey.</p><p>This pilot covers 6.57 km² of mapped Business Bay. Predictions depend on the available building heights and walking network; missing data and uncertain access stay visible.</p><button className="text-action" onClick={()=>onExplore()}>Explore the district <Icon name="arrow" size={20}/></button></div></section>
-    <footer className="home-footer"><a className="brand" href="#home">shadeshift.</a><p>The city changes. So should your route.</p><small>© OpenStreetMap contributors · ODbL<br/>GBA, Zhu et al. 2025 · CC BY-NC 4.0 estimated heights</small></footer>
+    <footer className="home-footer"><a className="brand" href="#home">shadeshift.</a><p>Beyond the shortest route</p><small>© OpenStreetMap contributors · ODbL<br/>GBA, Zhu et al. 2025 · CC BY-NC 4.0 estimated heights</small></footer>
   </main>;
 }
